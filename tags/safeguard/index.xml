@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Safeguard on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/safeguard/</link>
+    <description>Recent content in Safeguard on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/safeguard/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_run_safeguard_change_map</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_change_map/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_change_map/</guid>
+      <description>&lt;p&gt;Toggles the safeguard for changing map during a run.&lt;/p&gt;&#xA;&lt;p&gt;Confirmation will be requested via a popup if set to 1 (on) and the timer is running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_chat_open</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_chat_open/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_chat_open/</guid>
+      <description>&lt;p&gt;Changes the safeguard for opening chat during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Open only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Open only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_doublepress_maxtime</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_doublepress_maxtime/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_doublepress_maxtime/</guid>
+      <description>&lt;p&gt;Controls the maximum amount time (in seconds) that a double press is registered for run safeguards with the doublepress safeguard mode active.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_practicemode</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_practicemode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_practicemode/</guid>
+      <description>&lt;p&gt;Changes the safeguard for enabling practice mode during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Enable only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Enable only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_quit_game</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_quit_game/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_quit_game/</guid>
+      <description>&lt;p&gt;Toggles the safeguard for quitting the game during a run.&lt;/p&gt;&#xA;&lt;p&gt;Confirmation will be requested via a popup if set to 1 (on) and the timer is running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_quit_map</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_quit_map/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_quit_map/</guid>
+      <description>&lt;p&gt;Toggles the safeguard for quitting to the main menu during a run.&lt;/p&gt;&#xA;&lt;p&gt;Confirmation will be requested via a popup if set to 1 (on) and the timer is running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_restart</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_restart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_restart/</guid>
+      <description>&lt;p&gt;Changes the safeguard for restarting the current run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Restart only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Restart only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_restart_stage</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_restart_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_restart_stage/</guid>
+      <description>&lt;p&gt;Changes the safeguard for teleporting to a stage during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Restart only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Restart only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_saveloc_tele</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_saveloc_tele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_saveloc_tele/</guid>
+      <description>&lt;p&gt;Changes the safeguard for teleporting to a saved location during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Teleport only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Teleport only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_warning_delay</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_warning_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_warning_delay/</guid>
+      <description>&lt;p&gt;Controls the amount of time (in seconds) between warning the player that the desired command is safeguarded.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

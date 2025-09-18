@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fade on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/fade/</link>
+    <description>Recent content in Fade on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/fade/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_hud_conc_entpanels_fade_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</guid>
+      <description>&lt;p&gt;The amount of units to linearly fade the conc ent panel over. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels fade after a certain distance. This distance is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/&#34; title=&#34;mom_hud_conc_entpanels_fade_start&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_start&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/&#34; title=&#34;mom_hud_conc_entpanels_fade_dist&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_dist&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_start</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</guid>
+      <description>&lt;p&gt;The distance (in units) at which conc entity panels start to fade. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_maxlifetime</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxlifetime/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxlifetime/</guid>
+      <description>&lt;p&gt;How long the damage indicator stays on screen at maximum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_minlifetime</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minlifetime/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minlifetime/</guid>
+      <description>&lt;p&gt;How long the damage indicator stays on screen at minimum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_fade_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_dist/</guid>
+      <description>&lt;p&gt;The amount of units to linearly fade the entity panel over. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_enable/&#34; title=&#34;mom_hud_ghost_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_ghost_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_fade_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_enable/</guid>
+      <description>&lt;p&gt;Toggles the entity panels fading out based on distance. This distance is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_start/&#34; title=&#34;mom_hud_ghost_entpanels_fade_start&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_ghost_entpanels_fade_start&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_dist/&#34; title=&#34;mom_hud_ghost_entpanels_fade_dist&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_ghost_entpanels_fade_dist&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_fade_start</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_start/</guid>
+      <description>&lt;p&gt;The distance (in units) at which entity panels start to fade. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_enable/&#34; title=&#34;mom_hud_ghost_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_ghost_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

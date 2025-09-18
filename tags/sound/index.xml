@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sound on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/sound/</link>
+    <description>Recent content in Sound on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/sound/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_ahop_sound_sprint_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ahop_sound_sprint_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ahop_sound_sprint_enable/</guid>
+      <description>&lt;p&gt;Toggles the sound made when enabling sprint.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_bhop_playblocksound</title>
+      <link>https://docs.momentum-mod.org/var/mom_bhop_playblocksound/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_bhop_playblocksound/</guid>
+      <description>&lt;p&gt;Toggles the door bhop block sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_chat_sound_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_chat_sound_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_chat_sound_enable/</guid>
+      <description>&lt;p&gt;Toggles playing a sound on sending or recieving a chat message.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_delay</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_delay/</guid>
+      <description>&lt;p&gt;Control the minimum time in seconds between a conc grenade&amp;rsquo;s bounce sounds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_enable/</guid>
+      <description>&lt;p&gt;Toggle whether the conc makes a sound when it bounces. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_min_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_dist/</guid>
+      <description>&lt;p&gt;Control the minimum distance in units that a conc must be from its previous bounce location to trigger a bounce sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_min_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_speed/</guid>
+      <description>&lt;p&gt;Control the minimum speed a conc must be traveling to trigger a bounce sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc explosion sound. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_fizzle_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_fizzle_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_fizzle_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc makes a sound when it fizzles. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc timer sound. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_sounds</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_sounds/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_sounds/</guid>
+      <description>&lt;p&gt;Toggle other player&amp;rsquo;s flashlight sounds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_fail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_fail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_fail_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer fail.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_finish_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_finish_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_finish_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer finish.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_start_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_start_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_start_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer start.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_stop_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_stop_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_stop_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer stop.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_weaponselection_sound_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_weaponselection_sound_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_weaponselection_sound_enable/</guid>
+      <description>&lt;p&gt;Toggles playing the weapon switch sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_paint_apply_sound</title>
+      <link>https://docs.momentum-mod.org/var/mom_paint_apply_sound/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_paint_apply_sound/</guid>
+      <description>&lt;p&gt;Toggles the paint apply sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket explosion sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_shoot_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_shoot_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_shoot_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket shooting sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket trail sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_charge_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher charging sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_detonate_fail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_fail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_fail_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher detonate fail sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_detonate_success_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_success_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_success_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher detonate success sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb explosion sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_shot_charged_threshold</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_shot_charged_threshold/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_shot_charged_threshold/</guid>
+      <description>&lt;p&gt;Controls the amount of time (in seconds) a stickybomb needs to be charged before playing a more powerful version of the sticky shot sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_shot_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_shot_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_shot_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb launcher firing sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_ambient</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_ambient/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_ambient/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/ambient/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_footsteps</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_footsteps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_footsteps/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/footsteps/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_menumusic</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_menumusic/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_menumusic/</guid>
+      <description>&lt;p&gt;Set the volume for sounds with the &lt;code&gt;mainmenu&lt;/code&gt; substring.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_music</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_music/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_music/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/music/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_physics</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_physics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_physics/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/physics/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_ui</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_ui/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_ui/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/ui/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_weapon_overall</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_weapon_overall/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_weapon_overall/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Unlike &lt;a href=&#34;https://docs.momentum-mod.org/var/snd_volume_weapon_player&#34;&gt;&lt;code&gt;snd_volume_weapon_player&lt;/code&gt;&lt;/a&gt;, this cvar is for &lt;em&gt;any&lt;/em&gt; weapon sounds&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/weapons/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_weapon_player</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_weapon_player/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_weapon_player/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Note that these sounds originate from the local player&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/weapons/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

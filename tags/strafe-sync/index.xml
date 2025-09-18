@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Strafe Sync on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/strafe-sync/</link>
+    <description>Recent content in Strafe Sync on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/strafe-sync/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_hud_strafesync_colorize</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_colorize/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_colorize/</guid>
+      <description>&lt;p&gt;Toggles strafesync data colorization type. Off = &lt;code&gt;0&lt;/code&gt;, On (Based on acceleration) = &lt;code&gt;1&lt;/code&gt;, On (Based on percentage) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_draw</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_draw/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_draw/</guid>
+      <description>&lt;p&gt;Toggles displaying strafesync data. Off = &lt;code&gt;0&lt;/code&gt;, Only timer = &lt;code&gt;1&lt;/code&gt;, Always (apart from practice mode) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_drawbar</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_drawbar/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_drawbar/</guid>
+      <description>&lt;p&gt;Toggles displaying the visual strafe sync bar.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_type/</guid>
+      <description>&lt;p&gt;Toggles the strafe sync type. Sync1 (perfect strafe ticks / total strafe ticks) = &lt;code&gt;1&lt;/code&gt;, Sync2 (accel ticks / total strafe ticks) = &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_strafesync_reset</title>
+      <link>https://docs.momentum-mod.org/command/mom_strafesync_reset/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_strafesync_reset/</guid>
+      <description>&lt;p&gt;If the timer is disabled, this command resets the strafe sync.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

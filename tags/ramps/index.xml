@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ramps on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/ramps/</link>
+    <description>Recent content in Ramps on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/ramps/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Creating Surf Ramps</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/create_surf_ramps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/create_surf_ramps/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/guide_headers/guide_create_surf_ramps.jpg&#34; alt=&#34;Ramp Guide Header&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Note: This guide assumes that you have a basic working knowledge of the hammer editor and the tools used.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;h2 id=&#34;basic-surf-ramps&#34;&gt;&#xD;&#xA;  Basic Surf Ramps&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#basic-surf-ramps&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;h3 id=&#34;planning&#34;&gt;&#xD;&#xA;  Planning&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#planning&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/ramps_guide/headers/devstage.jpg&#34; alt=&#34;devstage header&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;Before you start to create your ramps in hammer, there are a few factors you should consider:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;How steep do I want the ramps to be?&#xA;&lt;ul&gt;&#xA;&lt;li&gt;A ramp that is too steep / wide may be considered awkward to board.&lt;/li&gt;&#xA;&lt;li&gt;People tend to use a &lt;a href=&#34;https://docs.google.com/spreadsheets/d/1-K8c2F3EVhTpeyzDAoIfdjmWr1s6H8bEtUQy5cfKEJg/edit?usp=sharing&#34;&gt;5:4 ratio&lt;/a&gt; for the dimensions of their ramps&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;What size do I want for my ramps?&#xA;&lt;ul&gt;&#xA;&lt;li&gt;People may find themselves sliding off the bottoms of small ramps.&lt;/li&gt;&#xA;&lt;li&gt;They may feel like they are going slow on oversized ramps, it is important to find a balance.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;How do I want to detail my ramps?&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Will models be needed to achieve the visual style, or can it be brushes?&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;These characteristics of your ramps will inevitably be refined through testing, but it is a good idea to start off with a plan for how you want the surf to feel.&#xA;Look at different surf maps that you enjoy and try to get an idea of how exactly you want yours to pan out.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_downhill_slopes</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_downhill_slopes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_downhill_slopes/</guid>
+      <description>&lt;p&gt;Fixes RNG in which the player would hit slopes in a downhill direction and not gain any horizontal speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_uphill_slopes</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_uphill_slopes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_uphill_slopes/</guid>
+      <description>&lt;p&gt;Removes RNG in which the player would hit a slope in an uphill direction and either land or cause a slide.&#xA;1 is to land and 2 is to slide.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

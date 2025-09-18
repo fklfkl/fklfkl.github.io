@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rocket Jump on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/rocket-jump/</link>
+    <description>Recent content in Rocket Jump on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/rocket-jump/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/rocket_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/rocket_jump/</guid>
+      <description>&lt;h2 id=&#34;what-is-rocket-jump&#34;&gt;&#xD;&#xA;  What is Rocket Jump?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-rocket-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Based on the Soldier class from Team Fortress 2, players shoot unidirectional, fixed-speed rockets and take advantage of the explosion they create to propel themselves throughout maps.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-rocket-jump&#34;&gt;&#xD;&#xA;  History of Rocket Jump&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-rocket-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The origins of rocket jumping can be traced all the way back to the release of Doom in 1993. Players could sacrifice health to cross gaps not originally intended to be crossed by firing a rocket at a wall nearby and use the outward horizontal velocity emitted by the explosion of the rocket (sometimes called the &amp;ldquo;splash&amp;rdquo; or &amp;ldquo;splash damage&amp;rdquo;) to strafe across a gap. Other games, like Rise of the Triad (1994) and Marathon (1995), also had similar mechanics, leading to the rise of Rocket Jumping as a &amp;ldquo;Pro Strategy&amp;rdquo; for beating certain levels fast or showing off in deathmatch. This was refined in Quake, where the verticality offered by the Quake Engine allowed for players to be able to launch themselves upwards using the rocket launcher, skipping parts of levels, finding secrets, or gaining height advantages in classic Deathmatch gamemodes. Quake is arguably the true beginning of Rocket Jumping as we know it, as it was the most popular early example of rocket jumping, and the first to truly demonstrate how large the skill ceiling for rocket jumping could be due to it utilizing a full true 3D environment. This is also the beginning of players making maps specifically dedicated to practicing rocket jumping.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>func_nogrenades</title>
+      <link>https://docs.momentum-mod.org/entity/func_nogrenades/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/func_nogrenades/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Rockets, stickybombs, conc grenades, and other explosives will not detonate/explode inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;method-of-explosive-prevention-explosion_prevention_typechoices&#34;&gt;&#xD;&#xA;  Method of explosive prevention. (&lt;code&gt;explosion_prevention_type&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#method-of-explosive-prevention-explosion_prevention_typechoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;[Default] Fizzle explosives upon detonation.&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle only airborne (handheld concs included) explosives upon detonation.&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle upon landing instead of on attempted detonation.&lt;/td&gt;&#xA;          &lt;td&gt;2&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle explosive immediately upon it entering the trigger.&lt;/td&gt;&#xA;          &lt;td&gt;3&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;[Default] Fizzle explosives upon detonation. (0)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_ramp_bumpcount</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_ramp_bumpcount/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_ramp_bumpcount/</guid>
+      <description>&lt;p&gt;Helps with fixing some surf/ramp bugs.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_decals_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_decals_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_decals_enable/</guid>
+      <description>&lt;p&gt;Toggles creating decals on rocket explosion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_fire_angle</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_fire_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_fire_angle/</guid>
+      <description>&lt;p&gt;Decides where rockets are fired from, 0 is The Original (center), 1 is Stock (side), and 2 is the Cow Mangler (hybrid).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_particle_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_particle_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_particle_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the particles for rocket explosions.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_particle_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_particle_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_particle_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket trail particle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_rocket_drawdelay</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_rocket_drawdelay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_rocket_drawdelay/</guid>
+      <description>&lt;p&gt;Determines how long it takes for rockets to start being drawn after spawning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket explosion sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_shoot_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_shoot_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_shoot_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket shooting sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket trail sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_stick_explosive</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_stick_explosive/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_stick_explosive/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Conc grenades, stickybombs, and other explosives will stick to or inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;method-of-explosive-stick-stick_typechoices&#34;&gt;&#xD;&#xA;  Method of explosive stick. (&lt;code&gt;stick_type&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#method-of-explosive-stick-stick_typechoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Stick on collision inside this area.&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Stick on entering this area.&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;Stick on collision inside this area. (0)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

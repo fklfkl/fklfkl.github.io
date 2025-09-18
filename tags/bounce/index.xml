@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Bounce on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/bounce/</link>
+    <description>Recent content in Bounce on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/bounce/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_conc_sound_bounce_delay</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_delay/</guid>
+      <description>&lt;p&gt;Control the minimum time in seconds between a conc grenade&amp;rsquo;s bounce sounds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_min_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_dist/</guid>
+      <description>&lt;p&gt;Control the minimum distance in units that a conc must be from its previous bounce location to trigger a bounce sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_min_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_speed/</guid>
+      <description>&lt;p&gt;Control the minimum speed a conc must be traveling to trigger a bounce sound.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

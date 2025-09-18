@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sj on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/sj/</link>
+    <description>Recent content in Sj on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/sj/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/sticky_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/sticky_jump/</guid>
+      <description>&lt;h2 id=&#34;what-is-sticky-jump&#34;&gt;&#xD;&#xA;  What is Sticky Jump?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-sticky-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Based on the Demoman class from Team Fortress 2, players shoot explosives that stick to surfaces and must be detonated manually, which players can then use to propel themselves around the map. Up to 3 of these arcing bombs can be used at once to go at extremely high speeds, or used in alternation to &amp;ldquo;pogo&amp;rdquo; on the floor, walls, or even in the air.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

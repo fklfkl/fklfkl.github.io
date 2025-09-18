@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Zones on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/zones/</link>
+    <description>Recent content in Zones on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/zones/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_zone_auto_make_stage</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_auto_make_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_auto_make_stage/</guid>
+      <description>&lt;p&gt;Whether the &amp;ldquo;auto&amp;rdquo; setting for &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_type/&#34; title=&#34;mom_zone_type&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_type&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; should create a stage zone or an end zone (after initial start zone).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_back</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_back/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_back/</guid>
+      <description>&lt;p&gt;Goes back a step when zone building.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_cancel</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_cancel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_cancel/</guid>
+      <description>&lt;p&gt;Cancels the building of the current zone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_checkpoint_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</guid>
+      <description>&lt;p&gt;Color of the checkpoint zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_checkpoint_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the checkpoint zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_create/</guid>
+      <description>&lt;p&gt;Creates the zone that you are done building.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_crosshair</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_crosshair/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_crosshair/</guid>
+      <description>&lt;p&gt;Toggles the draw of the zoning crosshair/reticle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_debug</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_debug/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_debug/</guid>
+      <description>&lt;p&gt;Toggles debugging mode for zoning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_delete</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_delete/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_delete/</guid>
+      <description>&lt;p&gt;Deletes zone types. Accepts start/stop/stage/checkpoint or an entity index.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete start&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the start zone.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete stop&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the end zone.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete stage&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes all stage zones.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete checkpoint&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes all checkpoint zones.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete 5&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the entity with index of 5 if it is a zone entity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_draw_alpha_override_toggle</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/</guid>
+      <description>&lt;p&gt;Toggles the alpha override for drawing zone faces (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/&#34; title=&#34;mom_zone_draw_faces_alpha_override&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_draw_faces_alpha_override&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_draw_faces_alpha_override</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/</guid>
+      <description>&lt;p&gt;Alpha override for drawing zone faces.&#xA;To enable, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/&#34; title=&#34;mom_zone_draw_alpha_override_toggle&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_draw_alpha_override_toggle&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_edit</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_edit/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_edit/</guid>
+      <description>&lt;p&gt;Toggles zone editing&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_edit_existing</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_edit_existing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_edit_existing/</guid>
+      <description>&lt;p&gt;Edits an existing zone. Only accepts an entity index.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_end_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</guid>
+      <description>&lt;p&gt;Color of the end zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_end_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the end zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_generate</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_generate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_generate/</guid>
+      <description>&lt;p&gt;Generates the .zon file for map zones.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_grid</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_grid/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_grid/</guid>
+      <description>&lt;p&gt;The grid size used to create zones.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_ignorewarning</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_ignorewarning/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_ignorewarning/</guid>
+      <description>&lt;p&gt;Toggles letting you create zones despite map already having both start and end zone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_mark</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_mark/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_mark/</guid>
+      <description>&lt;p&gt;Starts building a zone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_outline_subdiv_count</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_outline_subdiv_count/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_outline_subdiv_count/</guid>
+      <description>&lt;p&gt;Controls how many sides each 3D zone line has.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_outline_thickness</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_outline_thickness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_outline_thickness/</guid>
+      <description>&lt;p&gt;Controls thickness of zone outlines.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_showmenu</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_showmenu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_showmenu/</guid>
+      <description>&lt;p&gt;Shows the zoning menu.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</guid>
+      <description>&lt;p&gt;Color of the stage zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the stage zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_draw_color/</guid>
+      <description>&lt;p&gt;Color of the start zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the start zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_limitspdmethod</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_limitspdmethod/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_limitspdmethod/</guid>
+      <description>&lt;p&gt;Changes the limit speed method used in the start zone. Take into account player z-velocity = &lt;code&gt;0&lt;/code&gt;, Ignore z-velocity = &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_maxleavespeed</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_maxleavespeed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_maxleavespeed/</guid>
+      <description>&lt;p&gt;Max leave speed for the start trigger. &lt;code&gt;0&lt;/code&gt; to disable.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_setlook</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_start_setlook/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_start_setlook/</guid>
+      <description>&lt;p&gt;Sets the angle the player is looking towards when teleporting to the start zone. Takes in yaw in degrees or uses your current looking angle.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_start_setlook&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Uses the yaw of your current looking angle.&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_start_setlook 10&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Uses the yaw of 10 degrees.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_track</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_track/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_track/</guid>
+      <description>&lt;p&gt;What track to create the zone for. Main track = &lt;code&gt;0&lt;/code&gt;, above &lt;code&gt;0&lt;/code&gt; is a bonus track.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_type/</guid>
+      <description>&lt;p&gt;Changes the type of zone to be created when using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_mark/&#34; title=&#34;mom_zone_mark&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_mark&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; / &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_create/&#34; title=&#34;mom_zone_create&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_create&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;ldquo;auto&amp;rdquo; - Creates a start zone unless one already exists, in which case an end zone is created.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;start&amp;rdquo; - Start zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;end&amp;rdquo; - End zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;stage&amp;rdquo; - Stage zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;checkpoint&amp;rdquo; - Checkpoint zone.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_usenewmethod</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_usenewmethod/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_usenewmethod/</guid>
+      <description>&lt;p&gt;Toggles using new point-based zoning method by Mehis.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zonenum</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_zonenum/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_zonenum/</guid>
+      <description>&lt;p&gt;Sets the zone number. Use &lt;code&gt;0&lt;/code&gt; to automatically determine one, otherwise start from &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zoomin</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_zoomin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_zoomin/</guid>
+      <description>&lt;p&gt;Decreases the maximum distance of the zoning reticle. The amount decreased is equivalent to the grid size (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_grid/&#34; title=&#34;mom_zone_grid&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_grid&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zoomout</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_zoomout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_zoomout/</guid>
+      <description>&lt;p&gt;Increases the maximum distance of the zoning reticle. The amount increased is equivalent to the grid size (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_grid/&#34; title=&#34;mom_zone_grid&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_grid&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Slide on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/slide/</link>
+    <description>Recent content in Slide on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/slide/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>func_slide</title>
+      <link>https://docs.momentum-mod.org/entity/func_slide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/func_slide/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; A brush entity the player will slide on like a surf ramp, even at shallow angles. Ducking and unducking while sliding work the same as when on normal ground.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;keep-player-on-slide-surface-stayonslideboolean&#34;&gt;&#xD;&#xA;  Keep player on slide surface (&lt;code&gt;stayonslide&amp;lt;boolean&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keep-player-on-slide-surface-stayonslideboolean&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Keep the player attached to the slide surface (for example, when sliding down ground of increasing steepness).&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;No&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;allow-jumping-allowjumpboolean&#34;&gt;&#xD;&#xA;  Allow jumping (&lt;code&gt;allowjump&amp;lt;boolean&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#allow-jumping-allowjumpboolean&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Allow the player to jump while sliding. The player is still required to be on a surface that is not too steep to stand on in order to jump.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

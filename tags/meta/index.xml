@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Meta on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/meta/</link>
+    <description>Recent content in Meta on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/meta/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Creating Docs Pages</title>
+      <link>https://docs.momentum-mod.org/guide/create_docs_page/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/create_docs_page/</guid>
+      <description>&lt;p&gt;All pages on this site are hosted in the &lt;a href=&#34;https://github.com/momentum-mod/docs&#34;&gt;Momentum Mod docs GitHub repository&lt;/a&gt;. The site uses &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt; with the &lt;a href=&#34;https://github.com/alex-shpak/hugo-book&#34;&gt;Hugo Book&lt;/a&gt;, and is entirely open source.&lt;/p&gt;&#xA;&lt;p&gt;Content on the site is written using &lt;a href=&#34;https://www.markdownguide.org/&#34;&gt;Markdown&lt;/a&gt;, a simple and lightweight markup language. This allows docs pages to be written in a much more accessible format than HTML.&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  If you&amp;rsquo;re having trouble with any parts of this guide, please feel free to ask for help in the &lt;code&gt;#docs&lt;/code&gt; channel on our &lt;a href=&#34;https://discord.gg/momentummod&#34;&gt;Discord&lt;/a&gt;. It&amp;rsquo;s completely fine if you&amp;rsquo;ve not used a command line or Git before, we&amp;rsquo;re happy to help you through the process.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;h2 id=&#34;setting-up-locally&#34;&gt;&#xD;&#xA;  Setting up Locally&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#setting-up-locally&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The two prerequisites for local development are:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

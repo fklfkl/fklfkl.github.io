@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Parkour on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/parkour/</link>
+    <description>Recent content in Parkour on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/parkour/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/parkour/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/parkour/</guid>
+      <description>&lt;h2 id=&#34;what-is-parkour&#34;&gt;&#xD;&#xA;  What is Parkour?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-parkour&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Parkour is the movement from Titanfall 2, which sees players slide jumping, wallrunning and preserving speed.&lt;/p&gt;&#xA;&lt;p&gt;Momentum Mod&amp;rsquo;s implementation of Parkour comes from &lt;a href=&#34;https://www.moddb.com/mods/mobility-mod-for-half-life-2&#34;&gt;the implementation found in Half-Life 2 Mobility Mod&lt;/a&gt;, with adjustments from feedback from the Titanfall 2 speedrunning community.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-parkour&#34;&gt;&#xD;&#xA;  History of Parkour&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-parkour&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Parkour is an athletic pursuit originating in France in the 20th century. Originally it began as a form of athletic training for soldiers called the &amp;ldquo;méthode naturelle&amp;rdquo; (natural method). These exercises were very effective at training balance, strength, and agility. The courses they would run were known as &amp;ldquo;parcours du combant&amp;rdquo;, from which the word &amp;ldquo;parkour&amp;rdquo; originates. This information has nothing to do with video games, however, and is therefore worthless.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_airjump_delta</title>
+      <link>https://docs.momentum-mod.org/var/sv_airjump_delta/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_airjump_delta/</guid>
+      <description>&lt;p&gt;Changes the velocity scaling amount for changing direction during an airjump.&#xA;Higher values allow the player to retain more speed when airjumping at angles further away from the direction of the player&amp;rsquo;s current velocity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_coyote_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_coyote_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_coyote_time/</guid>
+      <description>&lt;p&gt;Changes the time after leaving a surface that jumps are still allowed, in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_lock</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_lock/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_lock/</guid>
+      <description>&lt;p&gt;Changes whether to lock your move direction when sliding.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_speed_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_speed_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_speed_boost/</guid>
+      <description>&lt;p&gt;Changes the powerslide&amp;rsquo;s speed boost.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_time/</guid>
+      <description>&lt;p&gt;Changes the max powerslide time, in milliseconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_accel</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_accel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_accel/</guid>
+      <description>&lt;p&gt;Changes the wallrun acceleration.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_anticipation</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_anticipation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_anticipation/</guid>
+      <description>&lt;p&gt;Changes the anticipation logic for wallrunning, 0 = None; 1 = Eye roll only, 2 - Full (bumps).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_boost/</guid>
+      <description>&lt;p&gt;Changes the wallrun speed boost.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_corner_stick_angle</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_corner_stick_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_corner_stick_angle/</guid>
+      <description>&lt;p&gt;Changes the max angle of the wall normal to end a wallrun. Higher values allow the player to wallrun across sharper turns.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_feet_z</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_feet_z/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_feet_z/</guid>
+      <description>&lt;p&gt;Changes the player&amp;rsquo;s min Z (up/down) position for starting a wallrun with the player&amp;rsquo;s feet below the bottom edge of the wall.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_inness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_inness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_inness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for how much to steer inward toward the wall when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_jump_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_jump_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_jump_boost/</guid>
+      <description>&lt;p&gt;Changes the fraction of wallrun speed to add to jump speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_jump_push</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_jump_push/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_jump_push/</guid>
+      <description>&lt;p&gt;Changes the fraction of player speed when they push off a wall.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_look_delay</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_look_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_look_delay/</guid>
+      <description>&lt;p&gt;Changes how long to wait before aligning the player&amp;rsquo;s view with their move direction when wallrunning, in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_lookahead</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_lookahead/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_lookahead/</guid>
+      <description>&lt;p&gt;Changes the amount of time (in seconds) to lookahead for bumps or corners when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_lookness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_lookness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_lookness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for adjusting the player&amp;rsquo;s view to look where they&amp;rsquo;re going when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_max_rise</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_max_rise/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_max_rise/</guid>
+      <description>&lt;p&gt;Changes the limit on upward velocity for wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_min_rise</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_min_rise/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_min_rise/</guid>
+      <description>&lt;p&gt;Changes the limit on downward velocity for wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_outness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_outness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_outness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for how much to steer outward around obstacles when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_roll</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_roll/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_roll/</guid>
+      <description>&lt;p&gt;Changes the roll of the wallrun view angle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_scramble_z</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_scramble_z/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_scramble_z/</guid>
+      <description>&lt;p&gt;Changes the max height the player can climb to.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_speed</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_speed/</guid>
+      <description>&lt;p&gt;Changes the wallrun speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_stick_angle</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_stick_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_stick_angle/</guid>
+      <description>&lt;p&gt;Changes the min angle away from the wall normal for the player to wallrun.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_time/</guid>
+      <description>&lt;p&gt;Changes the max wallrun duration, in milliseconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_jump</title>
+      <link>https://docs.momentum-mod.org/command/toggle_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_jump/</guid>
+      <description>&lt;p&gt;Toggles jump input for gamemodes with autohop.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_speed</title>
+      <link>https://docs.momentum-mod.org/command/toggle_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_speed/</guid>
+      <description>&lt;p&gt;Toggles sprint input for gamemodes with the ability to &lt;code&gt;+speed&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

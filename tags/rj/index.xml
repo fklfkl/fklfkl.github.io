@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rj on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/rj/</link>
+    <description>Recent content in Rj on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/rj/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/rocket_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/rocket_jump/</guid>
+      <description>&lt;h2 id=&#34;what-is-rocket-jump&#34;&gt;&#xD;&#xA;  What is Rocket Jump?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-rocket-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Based on the Soldier class from Team Fortress 2, players shoot unidirectional, fixed-speed rockets and take advantage of the explosion they create to propel themselves throughout maps.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-rocket-jump&#34;&gt;&#xD;&#xA;  History of Rocket Jump&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-rocket-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The origins of rocket jumping can be traced all the way back to the release of Doom in 1993. Players could sacrifice health to cross gaps not originally intended to be crossed by firing a rocket at a wall nearby and use the outward horizontal velocity emitted by the explosion of the rocket (sometimes called the &amp;ldquo;splash&amp;rdquo; or &amp;ldquo;splash damage&amp;rdquo;) to strafe across a gap. Other games, like Rise of the Triad (1994) and Marathon (1995), also had similar mechanics, leading to the rise of Rocket Jumping as a &amp;ldquo;Pro Strategy&amp;rdquo; for beating certain levels fast or showing off in deathmatch. This was refined in Quake, where the verticality offered by the Quake Engine allowed for players to be able to launch themselves upwards using the rocket launcher, skipping parts of levels, finding secrets, or gaining height advantages in classic Deathmatch gamemodes. Quake is arguably the true beginning of Rocket Jumping as we know it, as it was the most popular early example of rocket jumping, and the first to truly demonstrate how large the skill ceiling for rocket jumping could be due to it utilizing a full true 3D environment. This is also the beginning of players making maps specifically dedicated to practicing rocket jumping.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

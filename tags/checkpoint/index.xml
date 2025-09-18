@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Checkpoint on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/checkpoint/</link>
+    <description>Recent content in Checkpoint on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/checkpoint/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_zone_checkpoint_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</guid>
+      <description>&lt;p&gt;Color of the checkpoint zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_checkpoint_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the checkpoint zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_type/</guid>
+      <description>&lt;p&gt;Changes the type of zone to be created when using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_mark/&#34; title=&#34;mom_zone_mark&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_mark&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; / &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_create/&#34; title=&#34;mom_zone_create&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_create&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;ldquo;auto&amp;rdquo; - Creates a start zone unless one already exists, in which case an end zone is created.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;start&amp;rdquo; - Start zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;end&amp;rdquo; - End zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;stage&amp;rdquo; - Stage zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;checkpoint&amp;rdquo; - Checkpoint zone.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_checkpoint</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_checkpoint/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_checkpoint/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Zone used to denote progress in a linear map. zone_timer_start is automatically checkpoint (zone number) 1!&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;track-number-track_numberinteger&#34;&gt;&#xD;&#xA;  Track Number (&lt;code&gt;track_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#track-number-track_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Track number that this entity belongs to. 0 = main map, 1+ = bonus (of that number).&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage this checkpoint is part of. If this track has no stages, leave this as Stage 1.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

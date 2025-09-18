@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/docs/shaders/</link>
+    <description>Recent content on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/docs/shaders/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/shaders/modulate_shader/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/shaders/modulate_shader/</guid>
+      <description>&lt;p&gt;This shader adds an &lt;code&gt;$hdrscale&lt;/code&gt; parameter that functions as a multiplier for the final result, so an &lt;code&gt;$hdrscale&lt;/code&gt; of &lt;code&gt;2&lt;/code&gt; is equivalent to having &lt;code&gt;$mod2x&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Examples:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;$hdrscale 1&lt;/code&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/modulate_shader_guide/hdrscale_1.jpg&#34; alt=&#34;hdrscale_1&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;$hdrscale 2&lt;/code&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/modulate_shader_guide/hdrscale_2.jpg&#34; alt=&#34;hdrscale_2&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;$hdrscale 10&lt;/code&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/modulate_shader_guide/hdrscale_10.jpg&#34; alt=&#34;hdrscale_10&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Parallax Corrected Cubemaps</title>
+      <link>https://docs.momentum-mod.org/shaders/parallax_corrected_cubemaps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/shaders/parallax_corrected_cubemaps/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/guide_headers/guide_parallax_cubemaps.jpg&#34; alt=&#34;Cubemap Guide&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;This page covers Momentum&amp;rsquo;s implementation of Parallax-Corrected Cubemaps, created with a combination of custom entities and materials.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Thanks to Brian Charles for his work on this feature.&lt;br&gt;&#xA;More technical information can be found on the &lt;a href=&#34;https://developer.valvesoftware.com/wiki/Parallax_Corrected_Cubemaps&#34;&gt;Valve Developer Wiki Page&lt;/a&gt;.&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;prerequisites&#34;&gt;&#xD;&#xA;  Prerequisites&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#prerequisites&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;To make use of this page, you should:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Be proficient in using the Hammer Editor&lt;/li&gt;&#xA;&lt;li&gt;Have the &lt;code&gt;momentum.fgd&lt;/code&gt; in your Hammer configuration&lt;/li&gt;&#xA;&lt;li&gt;Know how to use the developer console&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;components-of-a-parallax-corrected-cubemap&#34;&gt;&#xD;&#xA;  Components of a Parallax-Corrected Cubemap&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#components-of-a-parallax-corrected-cubemap&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;In Hammer, Parallax-Corrected Cubemaps need two entities to function correctly:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The PBR Shader</title>
+      <link>https://docs.momentum-mod.org/shaders/physically_based_rendering/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/shaders/physically_based_rendering/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/guide_headers/guide_pbr_shader.jpg&#34; alt=&#34;PBR Guide&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;The Physically Based Rendering (PBR) shader is a powerful new shader that provides more realistic and versatile rendering of brushes and models within Momentum Mod whilst using fewer textures and needing fewer VMT tweaks.&lt;/p&gt;&#xA;&lt;p&gt;PBR extends Source&amp;rsquo;s shading capacity by storing additional Metalness, Roughness and Ambient Occlusion maps in independent channels of an additional texture called the MRAO.&lt;/p&gt;&#xA;&lt;p&gt;Additionally, it uses the alpha channel of the normal map as a height input for parallax maps.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

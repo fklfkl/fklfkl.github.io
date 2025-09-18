@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ladder on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/ladder/</link>
+    <description>Recent content in Ladder on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/ladder/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_mv_ladder_edge_grabbing</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_ladder_edge_grabbing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_ladder_edge_grabbing/</guid>
+      <description>&lt;p&gt;Enables automatically attaching to ladders when walking off a floor above them.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

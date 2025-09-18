@@ -1,0 +1,5975 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="
+  What is Climb?
+  #
+
+Climb, also known as Kreedz (KZ) in CS 1.6 and CSGO, or Xtreme Climb (XC) in CSS, is a popular community game mode found in every Counter-Strike game.
+Climb is a series of platforming challenges that can be best simplified as &ldquo;trick jumps&rdquo; which pull from the big 3 movement disciplines in source:
+Strafe, Bunnyhop (Bhop), and Surf to challenge players in scaling its maps as fast as possible.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#343a40">
+<meta name="color-scheme" content="light dark"><meta property="og:url" content="https://docs.momentum-mod.org/guide/gamemodes/climb/">
+  <meta property="og:site_name" content="Momentum Mod Documentation">
+  <meta property="og:title" content="Momentum Mod Documentation">
+  <meta property="og:description" content="What is Climb?#Climb, also known as Kreedz (KZ) in CS 1.6 and CSGO, or Xtreme Climb (XC) in CSS, is a popular community game mode found in every Counter-Strike game.
+Climb is a series of platforming challenges that can be best simplified as “trick jumps” which pull from the big 3 movement disciplines in source:
+Strafe, Bunnyhop (Bhop), and Surf to challenge players in scaling its maps as fast as possible.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="docs">
+    <meta property="article:modified_time" content="2025-02-13T00:02:20-06:00">
+    <meta property="article:tag" content="Game Mode">
+    <meta property="article:tag" content="Climb">
+    <meta property="article:tag" content="Kz">
+    <meta property="article:tag" content="Xc">
+<title>
+	Gamemode Guide: Climb | Momentum Mod Documentation
+
+</title>
+<link rel="icon" href="/favicon.png" >
+<link rel="manifest" href="/manifest.json">
+<link rel="canonical" href="https://docs.momentum-mod.org/guide/gamemodes/climb/">
+<link rel="stylesheet" href="/book.min.164d12e3456310a29e89d16f47e2d17ae8d5952db3b24642c9f7bd0820e30599.css" integrity="sha256-Fk0S40VjEKKeidFvR&#43;LReujVlS2zskZCyfe9CCDjBZk=" crossorigin="anonymous">
+  <script defer src="/fuse.min.js"></script>
+  <script defer src="/en.search.min.28dadae9e0a0b6cc570d1908729cfbe34cbf44746afe53043d8c0de40b0627a4.js" integrity="sha256-KNra6eCgtsxXDRkIcpz740y/RHRq/lMEPYwN5AsGJ6Q=" crossorigin="anonymous"></script>
+<!--
+Made with Book Theme
+https://github.com/alex-shpak/hugo-book
+-->
+  
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+            delimiters: [
+                {left: "$$", right: "$$", display: true},
+                {left: "$", right: "$", display: false}
+            ]
+        });
+    });
+</script>
+</head>
+<body dir="ltr">
+  <input type="checkbox" class="hidden toggle" id="menu-control" />
+  <input type="checkbox" class="hidden toggle" id="toc-control" />
+  <main class="container flex">
+    <aside class="book-menu">
+      <div class="book-menu-content">
+        
+  <nav>
+
+<h2 class="book-brand">
+  <a
+    class="flex align-center"
+    href="/"
+  ><img src="/images/masthead.png" alt="Logo" /><span>Documentation</span>
+  </a>
+</h2>
+
+
+<div class="book-search hidden">
+  <input type="text" id="book-search-input" placeholder="Search" aria-label="Search" maxlength="64" data-hotkeys="s/" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <ul>
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-a1ffee8c29a00afe4a3aebde3c00a3b0" class="toggle" checked />
+    <label for="section-a1ffee8c29a00afe4a3aebde3c00a3b0" class="flex justify-between">
+      <a role="button" class="">Guide</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Map Submission</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_submission/" class="">Map Submission</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_porting/" class="">Map Porting</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_zoning/" class="">Map Zoning</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Mapping</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/adding_slick_to_your_map/" class="">Adding Slick to Your Map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/ammo_system/" class="">Ammo System</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/create_surf_ramps/" class="">Creating Surf Ramps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/giving_players_powerups/" class="">Giving Players Powerups</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/hammer_plus_plus_setup/" class="">Hammer&#43;&#43; Setup</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/porting_goldsrc_to_source/" class="">Porting Goldsrc maps to Source</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/porting_quake3_to_source/" class="">Porting Quake 3 maps to Source</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/weapon_system/" class="">Weapon System</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/using_portals/" class="">World Portals</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Gamemodes</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/ahop/" class="">Ahop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/bhop/" class="">Bhop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/climb/" class="active">Climb</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/conc/" class="">Conc</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/defrag/" class="">Defrag</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/parkour/" class="">Parkour</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/rocket_jump/" class="">Rocket Jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/sticky_jump/" class="">Sticky Jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/surf/" class="">Surf</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/tricksurf/" class="">Tricksurf</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/chat_commands/" class="">Chat Commands</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/collectibles/" class="">Collectibles</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/create_docs_page/" class="">Creating Docs Pages</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemode_specific_cfgs/" class="">Gamemode Specific CFGs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/localization/" class="">Localization</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/override_custom_assets/" class="">Overriding Custom Assets</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/custom_hud_menus/" class="">Static HUD Menus</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/ranking_cosmetic_xp/" class="">XP Systems</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-76dcf2c03301ceb9c12315e20f2bd3a9" class="toggle"  />
+    <label for="section-76dcf2c03301ceb9c12315e20f2bd3a9" class="flex justify-between">
+      <a role="button" class="">Shaders</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/modulate_shader/" class="">Modulate Shader</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/parallax_corrected_cubemaps/" class="">Parallax Corrected Cubemaps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/physically_based_rendering/" class="">The PBR Shader</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-11731ca07f86c1f83edcda0b4c1ef161" class="toggle"  />
+    <label for="section-11731ca07f86c1f83edcda0b4c1ef161" class="flex justify-between">
+      <a role="button" class="">Commands</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/chat_open/" class="">chat_open</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_hide/" class="">hud_menu_hide</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_reload/" class="">hud_menu_reload</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_show/" class="">hud_menu_show</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_reloadcontrols/" class="">hud_reloadcontrols</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_discord_debug/" class="">mom_discord_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_eyetele/" class="">mom_eyetele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_hud_speedometer_loadcfg/" class="">mom_hud_speedometer_loadcfg</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_create/" class="">mom_lobby_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_invite/" class="">mom_lobby_invite</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_leave/" class="">mom_lobby_leave</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_teleport/" class="">mom_lobby_teleport</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_add/" class="">mom_mapcfg_add</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_clear/" class="">mom_mapcfg_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_print/" class="">mom_mapcfg_print</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_practice/" class="">mom_practice</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_print_gamemode_vars/" class="">mom_print_gamemode_vars</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_prog_tele/" class="">mom_prog_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_goto/" class="">mom_replay_goto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_goto_end/" class="">mom_replay_goto_end</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_pause/" class="">mom_replay_pause</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play/" class="">mom_replay_play</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play_ghost/" class="">mom_replay_play_ghost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play_loaded/" class="">mom_replay_play_loaded</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_restart/" class="">mom_replay_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_stop/" class="">mom_replay_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_restart/" class="">mom_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_restart_stage/" class="">mom_restart_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_close/" class="">mom_saveloc_close</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_create/" class="">mom_saveloc_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_current/" class="">mom_saveloc_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_import/" class="">mom_saveloc_import</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_first/" class="">mom_saveloc_nav_first</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_goto/" class="">mom_saveloc_nav_goto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_last/" class="">mom_saveloc_nav_last</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_next/" class="">mom_saveloc_nav_next</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_prev/" class="">mom_saveloc_nav_prev</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_remove_all/" class="">mom_saveloc_remove_all</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_remove_current/" class="">mom_saveloc_remove_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_spectate/" class="">mom_spectate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_spectate_stop/" class="">mom_spectate_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_stage_mark_clear/" class="">mom_stage_mark_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_start_mark_clear/" class="">mom_start_mark_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_start_mark_create/" class="">mom_start_mark_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_strafesync_reset/" class="">mom_strafesync_reset</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_timer_stop/" class="">mom_timer_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_map_tele/" class="">mom_tricks_map_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_map_tele_create/" class="">mom_tricks_map_tele_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_record/" class="">mom_tricks_record</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_record_stop/" class="">mom_tricks_record_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_tele_to_trick/" class="">mom_tricks_tele_to_trick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_track_trick/" class="">mom_tricks_track_trick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_version/" class="">mom_version</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_back/" class="">mom_zone_back</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_cancel/" class="">mom_zone_cancel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_create/" class="">mom_zone_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_delete/" class="">mom_zone_delete</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_edit_existing/" class="">mom_zone_edit_existing</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_generate/" class="">mom_zone_generate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_mark/" class="">mom_zone_mark</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_showmenu/" class="">mom_zone_showmenu</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_start_setlook/" class="">mom_zone_start_setlook</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_zoomin/" class="">mom_zone_zoomin</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_zoomout/" class="">mom_zone_zoomout</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_duck/" class="">toggle_duck</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_jump/" class="">toggle_jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_speed/" class="">toggle_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_walk/" class="">toggle_walk</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/weapon_reload_script_current/" class="">weapon_reload_script_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/weapon_reload_scripts/" class="">weapon_reload_scripts</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-cd7bcff6f02e91b55b7a23cc0ef2f60f" class="toggle"  />
+    <label for="section-cd7bcff6f02e91b55b7a23cc0ef2f60f" class="flex justify-between">
+      <a role="button" class="">Console Variables</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_alpha_enable/" class="">cl_crosshair_alpha_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_color/" class="">cl_crosshair_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dot/" class="">cl_crosshair_dot</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dynamic_fire/" class="">cl_crosshair_dynamic_fire</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dynamic_move/" class="">cl_crosshair_dynamic_move</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_file/" class="">cl_crosshair_file</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_gap/" class="">cl_crosshair_gap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_gap_use_weapon_value/" class="">cl_crosshair_gap_use_weapon_value</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_outline_enable/" class="">cl_crosshair_outline_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_outline_thickness/" class="">cl_crosshair_outline_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_scale/" class="">cl_crosshair_scale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_scale_enable/" class="">cl_crosshair_scale_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_size/" class="">cl_crosshair_size</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_style/" class="">cl_crosshair_style</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_t/" class="">cl_crosshair_t</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_thickness/" class="">cl_crosshair_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_advanced/" class="">mat_error_texture_advanced</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_advanced_basetexture/" class="">mat_error_texture_advanced_basetexture</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_replace/" class="">mat_error_texture_replace</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_type/" class="">mat_error_texture_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_type_cubemap/" class="">mat_error_texture_type_cubemap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ahop_sound_sprint_enable/" class="">mom_ahop_sound_sprint_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_base_url/" class="">mom_api_base_url</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_log_requests/" class="">mom_api_log_requests</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_log_requests_sensitive/" class="">mom_api_log_requests_sensitive</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_bhop_playblocksound/" class="">mom_bhop_playblocksound</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_sound_enable/" class="">mom_chat_sound_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_spectate_tag/" class="">mom_chat_spectate_tag</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_timestamps_enable/" class="">mom_chat_timestamps_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_typing_status_enable/" class="">mom_chat_typing_status_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_debug_show_radius/" class="">mom_conc_debug_show_radius</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_particle_explosion_enable/" class="">mom_conc_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_particle_trail_enable/" class="">mom_conc_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_delay/" class="">mom_conc_sound_bounce_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_enable/" class="">mom_conc_sound_bounce_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_min_dist/" class="">mom_conc_sound_bounce_min_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_min_speed/" class="">mom_conc_sound_bounce_min_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_explosion_enable/" class="">mom_conc_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_fizzle_enable/" class="">mom_conc_sound_fizzle_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_timer_enable/" class="">mom_conc_sound_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_df_autoswitch/" class="">mom_df_autoswitch</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_df_physics/" class="">mom_df_physics</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_discord_enable/" class="">mom_discord_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_enable_overlapping_keys/" class="">mom_enable_overlapping_keys</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_gamemode_override/" class="">mom_gamemode_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_bodygroup/" class="">mom_ghost_bodygroup</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_color/" class="">mom_ghost_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_interp_ticks/" class="">mom_ghost_interp_ticks</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_alpha_override/" class="">mom_ghost_online_alpha_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_alpha_override_enable/" class="">mom_ghost_online_alpha_override_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_conc_alpha/" class="">mom_ghost_online_conc_alpha</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_flashlights_enable/" class="">mom_ghost_online_flashlights_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_lerp/" class="">mom_ghost_online_lerp</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_rotations/" class="">mom_ghost_online_rotations</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_sounds/" class="">mom_ghost_online_sounds</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_sticky_alpha/" class="">mom_ghost_online_sticky_alpha</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_trail_enable/" class="">mom_ghost_online_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_comparisons_enable/" class="">mom_hud_comparisons_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_enable/" class="">mom_hud_conc_entpanels_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_dist/" class="">mom_hud_conc_entpanels_fade_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_enable/" class="">mom_hud_conc_entpanels_fade_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_start/" class="">mom_hud_conc_entpanels_fade_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_label_enable/" class="">mom_hud_conc_entpanels_label_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_panel_enable/" class="">mom_hud_conc_entpanels_panel_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_timer_countdown/" class="">mom_hud_conc_timer_countdown</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_timer_enable/" class="">mom_hud_conc_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_color/" class="">mom_hud_damageindicator_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_enable/" class="">mom_hud_damageindicator_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxheight/" class="">mom_hud_damageindicator_maxheight</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxlifetime/" class="">mom_hud_damageindicator_maxlifetime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxwidth/" class="">mom_hud_damageindicator_maxwidth</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minheight/" class="">mom_hud_damageindicator_minheight</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minlifetime/" class="">mom_hud_damageindicator_minlifetime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minwidth/" class="">mom_hud_damageindicator_minwidth</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_radius/" class="">mom_hud_damageindicator_radius</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_avatars_enable/" class="">mom_hud_ghost_entpanels_avatars_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_enable/" class="">mom_hud_ghost_entpanels_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_dist/" class="">mom_hud_ghost_entpanels_fade_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_enable/" class="">mom_hud_ghost_entpanels_fade_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_start/" class="">mom_hud_ghost_entpanels_fade_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_names_enable/" class="">mom_hud_ghost_entpanels_names_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_opacity/" class="">mom_hud_ghost_entpanels_opacity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_author_enable/" class="">mom_hud_mapinfo_author_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_enable/" class="">mom_hud_mapinfo_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_mapname_enable/" class="">mom_hud_mapinfo_mapname_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_numzones_enable/" class="">mom_hud_mapinfo_numzones_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_tier_enable/" class="">mom_hud_mapinfo_tier_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_zonetype_enable/" class="">mom_hud_mapinfo_zonetype_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_chargemeter_enable/" class="">mom_hud_sj_chargemeter_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_chargemeter_units/" class="">mom_hud_sj_chargemeter_units</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_stickycount_enable/" class="">mom_hud_sj_stickycount_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_name_count/" class="">mom_hud_spectator_info_name_count</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_show/" class="">mom_hud_spectator_info_show</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_show_names/" class="">mom_hud_spectator_info_show_names</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_speedometer_enable/" class="">mom_hud_speedometer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_speedometer_fps/" class="">mom_hud_speedometer_fps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_status_enable/" class="">mom_hud_status_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_colorize/" class="">mom_hud_strafesync_colorize</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_draw/" class="">mom_hud_strafesync_draw</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_drawbar/" class="">mom_hud_strafesync_drawbar</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_type/" class="">mom_hud_strafesync_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_enable/" class="">mom_hud_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_fail_enable/" class="">mom_hud_timer_sound_fail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_finish_enable/" class="">mom_hud_timer_sound_finish_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_start_enable/" class="">mom_hud_timer_sound_start_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_stop_enable/" class="">mom_hud_timer_sound_stop_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_versioninfo_enable/" class="">mom_hud_versioninfo_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_weaponselection_sound_enable/" class="">mom_hud_weaponselection_sound_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_lobby_max_players/" class="">mom_lobby_max_players</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_lobby_type/" class="">mom_lobby_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_delete_queue/" class="">mom_map_delete_queue</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_auto/" class="">mom_map_download_auto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_cancel_confirm/" class="">mom_map_download_cancel_confirm</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_queue/" class="">mom_map_download_queue</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_queue_parallel/" class="">mom_map_download_queue_parallel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mapfinished_movement_enable/" class="">mom_mapfinished_movement_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_enable/" class="">mom_menu_model_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_path/" class="">mom_menu_model_path</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_rotation_speed/" class="">mom_menu_model_rotation_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_allow_zero_gravity/" class="">mom_mv_allow_zero_gravity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_cap/" class="">mom_mv_conc_bhop_cap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_friction/" class="">mom_mv_conc_bhop_friction</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_friction_speed/" class="">mom_mv_conc_bhop_friction_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_cap_bhops_on_ramps/" class="">mom_mv_conc_cap_bhops_on_ramps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_accelerate/" class="">mom_mv_conc_crouchslide_accelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_friction/" class="">mom_mv_conc_crouchslide_friction</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_speed/" class="">mom_mv_conc_crouchslide_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_use_airaccel/" class="">mom_mv_conc_crouchslide_use_airaccel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_fast_ramps_enable/" class="">mom_mv_conc_fast_ramps_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_considered_on_ground/" class="">mom_mv_considered_on_ground</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_disable_impact_view_punch/" class="">mom_mv_disable_impact_view_punch</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_downhill_slopes/" class="">mom_mv_fix_downhill_slopes</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_collision/" class="">mom_mv_fix_duck_collision</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_key_desync/" class="">mom_mv_fix_duck_key_desync</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_transitions/" class="">mom_mv_fix_duck_transitions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_edges/" class="">mom_mv_fix_edges</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_nojump_slope_boosts/" class="">mom_mv_fix_nojump_slope_boosts</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_ramp_bugs/" class="">mom_mv_fix_ramp_bugs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_trigger_jumping/" class="">mom_mv_fix_trigger_jumping</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_unduck_instant_land/" class="">mom_mv_fix_unduck_instant_land</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_uphill_slopes/" class="">mom_mv_fix_uphill_slopes</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_jump_z_offset/" class="">mom_mv_jump_z_offset</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_key_movement_ignores_roll/" class="">mom_mv_key_movement_ignores_roll</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ladder_edge_grabbing/" class="">mom_mv_ladder_edge_grabbing</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_normalize_jump_height/" class="">mom_mv_normalize_jump_height</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ramp_bumpcount/" class="">mom_mv_ramp_bumpcount</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ramp_initial_retrace_length/" class="">mom_mv_ramp_initial_retrace_length</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_use_old_gamemovement/" class="">mom_mv_use_old_gamemovement</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_apply_sound/" class="">mom_paint_apply_sound</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_color/" class="">mom_paint_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_limit_to_world/" class="">mom_paint_limit_to_world</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_scale/" class="">mom_paint_scale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_player_weapon_spawn_desirability/" class="">mom_player_weapon_spawn_desirability</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_practice_warning_enable/" class="">mom_practice_warning_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_release_forward_on_jump/" class="">mom_release_forward_on_jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_debug/" class="">mom_replay_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_selection/" class="">mom_replay_selection</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_timescale/" class="">mom_replay_timescale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_trail_enable/" class="">mom_replay_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_decals_enable/" class="">mom_rj_decals_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_fire_angle/" class="">mom_rj_fire_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_particle_explosion_enable/" class="">mom_rj_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_particle_trail_enable/" class="">mom_rj_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_rocket_drawdelay/" class="">mom_rj_rocket_drawdelay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_explosion_enable/" class="">mom_rj_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_shoot_enable/" class="">mom_rj_sound_shoot_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_trail_enable/" class="">mom_rj_sound_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_duration/" class="">mom_ruler_duration</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_maxlength/" class="">mom_ruler_maxlength</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_width/" class="">mom_ruler_width</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_change_map/" class="">mom_run_safeguard_change_map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_chat_open/" class="">mom_run_safeguard_chat_open</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_doublepress_maxtime/" class="">mom_run_safeguard_doublepress_maxtime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_practicemode/" class="">mom_run_safeguard_practicemode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_quit_game/" class="">mom_run_safeguard_quit_game</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_quit_map/" class="">mom_run_safeguard_quit_map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_restart/" class="">mom_run_safeguard_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_restart_stage/" class="">mom_run_safeguard_restart_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_saveloc_tele/" class="">mom_run_safeguard_saveloc_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_warning_delay/" class="">mom_run_safeguard_warning_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_saveloc_save_between_sessions/" class="">mom_saveloc_save_between_sessions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_showkeypresses/" class="">mom_showkeypresses</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_decals_enable/" class="">mom_sj_decals_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_particle_explosion_enable/" class="">mom_sj_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_particle_trail_enable/" class="">mom_sj_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_charge_enable/" class="">mom_sj_sound_charge_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_detonate_fail_enable/" class="">mom_sj_sound_detonate_fail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_detonate_success_enable/" class="">mom_sj_sound_detonate_success_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_explosion_enable/" class="">mom_sj_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_shot_charged_threshold/" class="">mom_sj_sound_shot_charged_threshold</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_shot_enable/" class="">mom_sj_sound_shot_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_stickybomb_drawdelay/" class="">mom_sj_stickybomb_drawdelay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_steam_rich_presence/" class="">mom_steam_rich_presence</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_color/" class="">mom_teledests_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_dimensions/" class="">mom_teledests_dimensions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_draw/" class="">mom_teledests_draw</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_color/" class="">mom_trail_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_enable/" class="">mom_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_length/" class="">mom_trail_length</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ui_time_default_precision/" class="">mom_ui_time_default_precision</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_weapon_speed_lower/" class="">mom_weapon_speed_lower</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_weapon_speed_lower_enable/" class="">mom_weapon_speed_lower_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_auto_make_stage/" class="">mom_zone_auto_make_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_checkpoint_draw_color/" class="">mom_zone_checkpoint_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_checkpoint_draw_mode/" class="">mom_zone_checkpoint_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_crosshair/" class="">mom_zone_crosshair</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_debug/" class="">mom_zone_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_draw_alpha_override_toggle/" class="">mom_zone_draw_alpha_override_toggle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_draw_faces_alpha_override/" class="">mom_zone_draw_faces_alpha_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_edit/" class="">mom_zone_edit</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_end_draw_color/" class="">mom_zone_end_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_end_draw_mode/" class="">mom_zone_end_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_grid/" class="">mom_zone_grid</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_ignorewarning/" class="">mom_zone_ignorewarning</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_outline_subdiv_count/" class="">mom_zone_outline_subdiv_count</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_outline_thickness/" class="">mom_zone_outline_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_stage_draw_color/" class="">mom_zone_stage_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_stage_draw_mode/" class="">mom_zone_stage_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_draw_color/" class="">mom_zone_start_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_draw_mode/" class="">mom_zone_start_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_limitspdmethod/" class="">mom_zone_start_limitspdmethod</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_maxleavespeed/" class="">mom_zone_start_maxleavespeed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_track/" class="">mom_zone_track</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_type/" class="">mom_zone_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_usenewmethod/" class="">mom_zone_usenewmethod</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_zonenum/" class="">mom_zone_zonenum</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/r_viewmodel_opacity/" class="">r_viewmodel_opacity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sleep_when_meeting_framerate/" class="">sleep_when_meeting_framerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_ambient/" class="">snd_volume_ambient</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_footsteps/" class="">snd_volume_footsteps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_menumusic/" class="">snd_volume_menumusic</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_music/" class="">snd_volume_music</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_physics/" class="">snd_volume_physics</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_ui/" class="">snd_volume_ui</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_weapon_overall/" class="">snd_volume_weapon_overall</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_weapon_player/" class="">snd_volume_weapon_player</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_airdecelerate/" class="">sv_airdecelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_airjump_delta/" class="">sv_airjump_delta</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_coyote_time/" class="">sv_coyote_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_aircontrol/" class="">sv_df_aircontrol</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_aircontrolpower/" class="">sv_df_aircontrolpower</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_airstrafeaccelerate/" class="">sv_df_airstrafeaccelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_noclipspeed_duck_multiplier/" class="">sv_noclipspeed_duck_multiplier</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_noclipspeed_sprint_multiplier/" class="">sv_noclipspeed_sprint_multiplier</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_lock/" class="">sv_slide_lock</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_speed_boost/" class="">sv_slide_speed_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_time/" class="">sv_slide_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_accel/" class="">sv_wallrun_accel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_anticipation/" class="">sv_wallrun_anticipation</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_boost/" class="">sv_wallrun_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_corner_stick_angle/" class="">sv_wallrun_corner_stick_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_feet_z/" class="">sv_wallrun_feet_z</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_inness/" class="">sv_wallrun_inness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_jump_boost/" class="">sv_wallrun_jump_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_jump_push/" class="">sv_wallrun_jump_push</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_look_delay/" class="">sv_wallrun_look_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_lookahead/" class="">sv_wallrun_lookahead</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_lookness/" class="">sv_wallrun_lookness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_max_rise/" class="">sv_wallrun_max_rise</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_min_rise/" class="">sv_wallrun_min_rise</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_outness/" class="">sv_wallrun_outness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_roll/" class="">sv_wallrun_roll</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_scramble_z/" class="">sv_wallrun_scramble_z</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_speed/" class="">sv_wallrun_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_stick_angle/" class="">sv_wallrun_stick_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_time/" class="">sv_wallrun_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_x/" class="">viewmodel_offset_x</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_y/" class="">viewmodel_offset_y</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_z/" class="">viewmodel_offset_z</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-14de23a5f6557a30a89685daa80b2a91" class="toggle"  />
+    <label for="section-14de23a5f6557a30a89685daa80b2a91" class="flex justify-between">
+      <a role="button" class="">Entities</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_collectibles/" class="">filter_momentum_collectibles</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_player_state/" class="">filter_momentum_player_state</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_progress/" class="">filter_momentum_progress</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_track_number/" class="">filter_momentum_track_number</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_velocity/" class="">filter_velocity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_bhop/" class="">func_bhop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_nogrenades/" class="">func_nogrenades</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_slick/" class="">func_slick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_slide/" class="">func_slide</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/mapbase_enhancements/" class="">mapbase_enhancements</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_generic_bomb/" class="">momentum_generic_bomb</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_pickup_ammo/" class="">momentum_pickup_ammo</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_powerup_damage_boost/" class="">momentum_powerup_damage_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_powerup_haste/" class="">momentum_powerup_haste</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_weapon_spawner/" class="">momentum_weapon_spawner</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_bounce_stickybombs/" class="">trigger_bounce_stickybombs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_catapult/" class="">trigger_catapult</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_limitmovement/" class="">trigger_momentum_limitmovement</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_progress/" class="">trigger_momentum_progress</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_promptinput/" class="">trigger_momentum_promptinput</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_push/" class="">trigger_push</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_setspeed/" class="">trigger_setspeed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_stick_explosive/" class="">trigger_stick_explosive</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_stickybomb_limit/" class="">trigger_stickybomb_limit</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_teleport/" class="">trigger_teleport</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_userinput/" class="">trigger_userinput</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_cancel/" class="">zone_timer_cancel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_checkpoint/" class="">zone_timer_checkpoint</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_stage/" class="">zone_timer_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_start/" class="">zone_timer_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_stop/" class="">zone_timer_stop</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-c5ab09ac7c308207c6322ee60dfc6442" class="toggle"  />
+    <label for="section-c5ab09ac7c308207c6322ee60dfc6442" class="flex justify-between">
+      <a role="button" class="">Angelscript (Strata Hammer)</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/anglescript/anglescript/" class="">Anglescript</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+  </ul>
+
+
+
+
+
+
+
+
+
+
+  
+<ul>
+  
+  <li>
+    <a href="/tags/"  >
+        Tags
+      </a>
+  </li>
+  
+  <li>
+    <a href="/categories/"  >
+        Categories
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://momentum-mod.org"  target="_blank" rel="noopener">
+        Main Site
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://github.com/momentum-mod"  target="_blank" rel="noopener">
+        Github
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://discord.gg/momentummod"  target="_blank" rel="noopener">
+        Discord
+      </a>
+  </li>
+  
+</ul>
+
+
+
+
+
+
+</nav>
+
+
+
+
+  <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
+
+
+ 
+      </div>
+    </aside>
+
+    <div class="book-page">
+      <header class="book-header">
+        
+  <div class="flex align-center justify-between">
+  <label for="menu-control">
+    <img src="/svg/menu.svg" class="book-icon" alt="Menu" />
+  </label>
+
+  <h3>Climb</h3>
+
+  <label for="toc-control">
+    
+    <img src="/svg/toc.svg" class="book-icon" alt="Table of Contents" />
+    
+  </label>
+</div>
+
+
+  
+  <aside class="hidden clearfix">
+    
+  
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#what-is-climb">What is Climb?</a></li>
+        <li><a href="#history-of-climb">History of Climb</a></li>
+        <li><a href="#how-climb-works">How Climb Works</a>
+          <ul>
+            <li><a href="#strafe">Strafe</a></li>
+            <li><a href="#bunnyhop-bhop">Bunnyhop (Bhop)</a></li>
+            <li><a href="#surf">Surf</a></li>
+            <li><a href="#stamina-jump-land-penalty-16-climb-only">Stamina (Jump-Land Penalty) [1.6 Climb Only]</a></li>
+          </ul>
+        </li>
+        <li><a href="#advanced-techniques">Advanced Techniques</a>
+          <ul>
+            <li><a href="#fast-ladder-climbing">Fast Ladder Climbing</a></li>
+            <li><a href="#ladder-jump">Ladder Jump</a></li>
+            <li><a href="#crouch-bhop">Crouch Bhop</a></li>
+            <li><a href="#standup-16-climb-only">Standup (1.6 Climb Only)</a></li>
+            <li><a href="#standup-bhop-16-climb-only">Standup Bhop (1.6 Climb Only)</a></li>
+            <li><a href="#double-duck-16-climb-only">Double Duck [1.6 Climb only]</a></li>
+            <li><a href="#count-jump-16-climb-only">Count Jump [1.6 Climb only]</a></li>
+            <li><a href="#duck-roll-16-climb-only">Duck Roll [1.6 Climb only]</a></li>
+            <li><a href="#high-jump-16-climb-only">High Jump [1.6 Climb only]</a></li>
+            <li><a href="#comboing">Comboing</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+
+
+  </aside>
+  
+ 
+      </header>
+
+      
+
+	
+
+
+	
+
+
+
+	<h1 class="page-title">Gamemode Guide: Climb</h1>
+
+	<div class="horizontal-separator"></div>
+
+	
+
+
+      
+  <article class="markdown book-article"><h2 id="what-is-climb">
+  What is Climb?
+  <a class="anchor" href="#what-is-climb">#</a>
+</h2>
+<p>Climb, also known as <strong>Kreedz</strong> (KZ) in CS 1.6 and CSGO, or <strong>Xtreme Climb</strong> (XC) in CSS, is a popular community game mode found in every Counter-Strike game.<br>
+Climb is a series of platforming challenges that can be best simplified as &ldquo;trick jumps&rdquo; which pull from the big 3 movement disciplines in source:<br>
+<strong>Strafe</strong>, <strong>Bunnyhop</strong> (Bhop), and <strong>Surf</strong> to challenge players in scaling its maps as fast as possible.</p>
+<h2 id="history-of-climb">
+  History of Climb
+  <a class="anchor" href="#history-of-climb">#</a>
+</h2>
+<p>Climb started in Counter-Strike 1.1. A mapper named Kreedz decided to make a fun, mess-around map called <strong>kz_hauntedhouse</strong> that did not have the usual defuse objective for his friends. Kreedz named all his maps with a <strong>kz_</strong> tag as a sort of signature. Kreedz enjoys climbing as a hobby, so he felt that there should be some trees you could climb.  Kreedz found this aspect of the map to be particularly fun and so did others. He started making more mess-around maps with this climbing aspect sprinkled in and eventually made <strong>kz_giantbean</strong> which was entirely focused on climbing and featured a built-in timer made by Kreedz. With the popularity of kz_giantbean and Kreedz making the first timer entity that could be placed into maps, Kreedz formed a community around these climb maps. Mappers would approach Kreedz to have their maps evaluated and if it was deemed to be up to standard, Kreedz would give them the timer entity and allow it to have the <strong>kz_</strong> tag as a seal of approval. Even after Kreedz&rsquo;s departure from mapping, the popularity of these climbing maps was enough to go on to other Counter-Strike games and keep Kreedz as its namesake.</p>
+<h2 id="how-climb-works">
+  How Climb Works
+  <a class="anchor" href="#how-climb-works">#</a>
+</h2>
+<h3 id="strafe">
+  Strafe
+  <a class="anchor" href="#strafe">#</a>
+</h3>
+<p>Strafe is the most common focus for maps. Strafing can come in the form of Long Jumps and taking indirect lines.<br>
+<strong>Airstrafing</strong> works in the same way as in the Bhop and Surf game modes; using a strafe key (A or D) while guiding the mouse off in that direction causes the player to receive more speed.<br>
+A <strong>Prestrafe</strong> is a technique that has been patched out of Counter-Strike since CSGO but has been re-added for the Climb game mode. While on the ground, players hold <strong>both</strong> the W and strafe keys and guide the mouse into the direction they are moving, right for W+D and left for W+A. Performing a Prestrafe correctly will let you gain speed on the ground. Gaining speed before the jump and while in the air lets you travel further. This is called a <strong>Long Jump</strong>.
+Note that since Airstrafing causes the player to deviate from their intended destination (assuming it is straight in front of them), Long Jumps typically incorporates multiple left and right Airstrafes into a jump which counteract each other and keep the player close to a straight line. These multiple strafes in opposite directions gives the appearance of a &ldquo;flicky&rdquo; or &ldquo;jittery&rdquo; Airstrafe but a lot of practice goes into syncing the A and D keys with quick but smooth mouse movements.</p>
+<p>Sometimes you may not be able to take a direct line due to an obstruction.<br>
+The two most common forms of this are rounding a corner (often without being able to see the next platform) and 2 platforms separated by a thin wall.
+In this case, air strafing is not used to gain speed but as a form of air control. The principle is the same but typically smooth turns that stay close to the wall are needed (don&rsquo;t bump into the wall or else you will take out all your speed and fall straight down!).</p>
+<h3 id="bunnyhop-bhop">
+  Bunnyhop (Bhop)
+  <a class="anchor" href="#bunnyhop-bhop">#</a>
+</h3>
+<p>Bhop has reduced potential compared to the Bhop game mode.<br>
+Bhopping has its own speed cap: <strong>TBD (Momkz)</strong>.      <strong>380 (KZT)</strong>,      <strong>300 (1.6 Climb)</strong>. The default running speed in all Climb modes is 250.<br>
+This cap is separate from the <strong>max velocity</strong> cap (how fast the engine lets you go before not bothering to give any more speed 3500 by default).<br>
+Any time you jump the Bhop speed cap will be used meaning even if the player gained speed purely through falling or surfing,<br>
+as soon as they try to jump off the ground with this speed, the cap will activate. If the player reaches this cap and tries to jump again,<br>
+their speed will be reset to:  <strong>TBD (MomClimb)</strong>,     <strong>380 (KZT)</strong>,       <strong>240 (1.6 Climb)</strong>.<br>
+<blockquote class="book-hint info">
+  Friction is applied after the Bhop speed cap, so an imperfect Bhop will reduce your speed starting from the reset amount
+</blockquote>
+</p>
+<p>However, this Bhop cap still allows the player to gain more speed than a Prestrafe hence, Bhopping has the potential to go further than a Long Jump. Useful to remember when dealing with difficult Long Jumps (although this may form a bad habit if relied upon).<br>
+Bhop jumps can also be required by the mapper by using &ldquo;Bhop Blocks&rdquo; that teleport you back if you try standing on them, same as the Bhop game mode. Conversely, mappers can also add triggers that disable Bhops inside an area.</p>
+<h3 id="surf">
+  Surf
+  <a class="anchor" href="#surf">#</a>
+</h3>
+<p>Surf is very similar to its game mode counterpart. KZT  is 128 tick, MomClimb and 1.6 Climb are 100 tick while the Surf game mode is 66 tick. This means gaining speed is quicker and losing speed is harder in Climb compared to Surf.<br>
+Maps made with MomClimb and KZT in mind can have traditional surf sections. The length and difficulty of these sections are entirely up to the map. Usually they are much shorter (sometimes only 1 ramp) compared to dedicated Surf maps.<br>
+1.6 Climb has a special version of Surf called <strong>Slide</strong>.<br>
+1.6 Climb has much lower air acceleration (10aa compared to MomClimb and KZT&rsquo;s 100aa). This means players can&rsquo;t as easily flick onto a ramp (&ldquo;board&rdquo;) and generate speed or flick off a ramp and generate height. <br>
+Because of this &ldquo;Slide&rdquo; sections are usually brief and focus on keeping on the board rather than gaining enough speed to fly off.</p>
+<p>Remember that in any movement mode you can always slide up gentle slopes with just &lsquo;W&rsquo; while looking at the slope!</p>
+<h3 id="stamina-jump-land-penalty-16-climb-only">
+  Stamina (Jump-Land Penalty) [1.6 Climb Only]
+  <a class="anchor" href="#stamina-jump-land-penalty-16-climb-only">#</a>
+</h3>
+<p>Any time the player jumps (not when they are in the air for any other reason such as falling off something) a timer starts for about 1.31 seconds.
+Whenever the player lands, they will be slowed for however much time is left on the timer. The severity of the slowdown is also proportional to how much time is left on the timer, so you will move slower at the beginning of the timer compared to near the end of the timer.
+For reference, if a player jumps and lands on flat ground about 0.66 seconds or about half the time is taken.
+This means that jumping up to something slows you down longer and harder since you land earlier while jumping to something beneath will slow you less for a shorter duration or not at all if the timer completely expires.<br>
+<blockquote class="book-hint warning">
+  The slowdown affects both horizontal and vertical movement: running is slower but also your jump height is reduced
+</blockquote>
+
+A Bhop, even a perfect one, does not circumvent the vertical movement penalty: Bhops will always get smaller height compared to a normal jump, unless the Bhop was done after falling long enough to expire the stamina timer, or the Bhop was done after walking off a platform rather than jumping off.<br>
+Thus, Bhops may not always give you the best distance or be able to reach high places, but it is important to keep the exceptions in mind.<br>
+<a href="https://kzguide.gitlab.io/techniques/stamina/">for more technical details and exact values, refer to this doc</a>.</p>
+<hr>
+<h2 id="advanced-techniques">
+  Advanced Techniques
+  <a class="anchor" href="#advanced-techniques">#</a>
+</h2>
+<p>Climb has some techniques of its own rarely seen outside of its game mode.</p>
+<h3 id="fast-ladder-climbing">
+  Fast Ladder Climbing
+  <a class="anchor" href="#fast-ladder-climbing">#</a>
+</h3>
+<p>Ladders can be climbed by &ldquo;walking into them&rdquo;. If you are directly facing the ladder hold W, if sideways A/D. If you face the ladder diagonally you can climb the ladder both ways. If you hold W and A/D the speeds add onto each other resulting in a much faster climb.</p>
+<h3 id="ladder-jump">
+  Ladder Jump
+  <a class="anchor" href="#ladder-jump">#</a>
+</h3>
+<p>The speed you gain from fast ladder climbing is enough to fling you into the air! This technique does not have anything to do with inputting jump (which just pushes you off the ladder) and is more like surfing. The way you flick off dictates your trajectory, and whether you trade speed for height and vice versa.  However, unlike surfing there is no acceleration or deceleration on ladders, so speed changes instantly when you move your mouse or change inputs.</p>
+<h3 id="crouch-bhop">
+  Crouch Bhop
+  <a class="anchor" href="#crouch-bhop">#</a>
+</h3>
+<p>Bhopping starting in a crouch position. If a jump is started from a standing position, crouching in the air will raise your collision box up 18 units (you tuck in your legs). If you start in a crouched position and jump you will not be able to get this extra 18 units of height.<br>
+This is great when trying to avoid map hazards like low ceilings, since you stay low to the ground while keeping a small collision box if you choose to stay crouched.  <p style="text-align: center;">
+	<img src="/images/climb/Crouch_Bhop.png" alt="crouch bhop">
+</p>
+<blockquote class="book-hint info">
+  Crouching will also limit your ability to turn in the air and thus gain speed as well.
+</blockquote>
+</p>
+<h3 id="standup-16-climb-only">
+  Standup (1.6 Climb Only)
+  <a class="anchor" href="#standup-16-climb-only">#</a>
+</h3>
+<p>For maximum airtime, it is best to stay crouched as you are about to land, but what if you need airtime but want to land in a standing position? If you are in a crouching position close enough to the ground (less than 18 units away) the engine will not let you uncrouch since you&rsquo;ll clip into the floor, instead it waits until the moment you&rsquo;ve hit the ground or more space has opened beneath you and uncrouches. This behavior gives you a grace period to execute a normally frame-perfect (or tick-perfect) outcome of being in a standing position as soon as you land.
+<blockquote class="book-hint info">
+  The faster you are falling, the shorter the grace period is
+</blockquote>
+</p>
+<h3 id="standup-bhop-16-climb-only">
+  Standup Bhop (1.6 Climb Only)
+  <a class="anchor" href="#standup-bhop-16-climb-only">#</a>
+</h3>
+<p>Combines a Standup with a Bhop. The result is you gain extra airtime and distance with your crouch, but your next jump is in the standing position meaning you can “tuck in your legs” again and get the extra 18 units of height. This technique is especially useful in 1.6 Climb since you will also bleed slightly more time off stamina by staying in the air longer.<br>
+Standup Bhops are not a replacement for regular Bhops or Crouch Bhops, since you may prefer to land sooner and jump sooner or need to avoid map hazards.</p>
+<h3 id="double-duck-16-climb-only">
+  Double Duck [1.6 Climb only]
+  <a class="anchor" href="#double-duck-16-climb-only">#</a>
+</h3>
+<p>In 1.6 Climb, while on the ground pressing crouch and releasing it before you are fully crouched will cause the game to uncrouch you prematurely, the result is that you pop 18 units off the ground (very small compared to a jump) you can improve this height by crouching again in the air resulting in being 36 units off the ground (better but still small compared to a jump).  Binding crouch to the scroll wheel makes these rapid crouches easier.
+you can use Double Ducks to climb small humps without wasting time overshooting with a jump, but in addition to this they have one big advantage over jumps:
+<strong>crouching is not considered a jump, so the jump-land penalty does not activate.</strong><br>
+This means you can gain speed with air strafing without worrying about slowing down upon landing. This is used in Count Jumps.  If you wish to perform a Standup version that will give the most airtime it is better to have another bind for crouch on a keyboard so that it can be held.</p>
+<h3 id="count-jump-16-climb-only">
+  Count Jump [1.6 Climb only]
+  <a class="anchor" href="#count-jump-16-climb-only">#</a>
+</h3>
+<p>Done by first gaining speed with a Prestrafe then Double Ducking to gain more speed in the air, land then finally jump. It can also be used in a Bhop sequence where doing another jump would result in over/under shooting the next platform, in this case the double duck is used as a &ldquo;mini-jump&rdquo; in the sequence and must be timed just like a Bhop. This is also sometimes called a <strong>Count Jump</strong>.</p>
+<h3 id="duck-roll-16-climb-only">
+  Duck Roll [1.6 Climb only]
+  <a class="anchor" href="#duck-roll-16-climb-only">#</a>
+</h3>
+<p>Sometimes called Ground Strafing or G-Strafing  in Counter-Strike, Duck Roll is its given name in Half-life so for consistency&rsquo;s sake It will be called Duck Roll.<br>
+It is a &ldquo;Bhop&rdquo; sequence comprised entirely of rapid Double Ducks. This lets you get past the Bhop speed cap since it is not considered a jump. It is very hard to maintain Duck Rolls given how much more frequently you must crouch compared to jumps in a Bhop sequence. Duck Rolls are vertically limited, so even with more speed they may not reach a place a Bhop can. In Climb it is usually used after landing from a surf or slide to maintain high speed. Since Duck Rolls are just many Double Ducks, it is possible to perform a Standup version that requires holding crouch for a little bit after doing a Double Duck which preserves speed a little better.
+Duck Roll’s effectiveness heavily depends on the map.</p>
+<h3 id="high-jump-16-climb-only">
+  High Jump [1.6 Climb only]
+  <a class="anchor" href="#high-jump-16-climb-only">#</a>
+</h3>
+<p>In Source and Goldsrc there exists a property called <strong>edge friction</strong> it decides what factor that &ldquo;normal&rdquo; friction will be multiplied by when a player is close to an edge. If it is set higher than 1, you will slow down every time you are close to the edge of a platform. These are the edge frictions for each Climb mode:  <strong>TBD (MomClimb)</strong>,     <strong>1 (KZT)</strong>,       <strong>2 (1.6 Climb)</strong>.
+<blockquote class="book-hint info">
+  Currently, 1.6 Climb is the only Climb mode whose edge friction is different than the normal friction
+</blockquote>
+
+<blockquote class="book-hint warning">
+  You are considered to be next to an edge if:<br>
+In the direction you are moving (not facing), 36/18 units down and 16 units forward from the player’s origin<br>
+(This works out to be the bottom edge of your collision box) spawn a box of identical dimensions to the player’s collision box<br>
+(32 unit width, 32 unit depth, 72/36 unit height) whose origin is from that point,
+move the box down 34 units while checking if it intersects with anything. If there was nothing in its path, the player is next to an edge.<br>
+<strong>[unit/unit -&gt; units if standing/units if crouching]</strong>.
+</blockquote>
+
+To simplify, if the player were to move an additional 16 units in their current direction, then fall straight down 70 units would they, at any time, collide with anything from the waist down?  If not, edge friction is enabled
+<p style="text-align: center;">
+	<img src="/images/climb/High_Jump.png" alt="high jump">
+</p><br>
+In most cases this works as intended; two examples that were not considered edges had platforms/walls so close that the player would not have fell or would need to be precisely placed so that the edge check is initially true but fails at some point after. It is not very feasible to detect exactly how far away a platform is nor is it useful to negate edge friction for a platform that is that close. Most players would naturally jump a bit before the edge to land on a platform that close. This is where the High Jump comes in.<br>
+There is a way to &ldquo;trick&rdquo; the game into thinking you are not next to an edge even when you are on a high up platform with nothing close. Remember the engine only checks in the direction you are moving, so if you are moving in a direction that causes the “edge check box” to touch something, you are not considered &ldquo;next to an edge&rdquo; regardless of how close you actually are to one. We can use this to maintain a normal speed. High Jumps are typically done by moving perpendicular to the edge you want to jump from while sticking very close it, and then only turning towards the edge for your pre-strafe. This minimizes the amount of time you are slowed down due to edge friction while still gaining some speed from the pre-strafe. The shape of the platform plays a big role in High Jumps, a small square platform can&rsquo;t really be taken advantage of by this trick.</p>
+<h3 id="comboing">
+  Comboing
+  <a class="anchor" href="#comboing">#</a>
+</h3>
+<p>More of a general term, this describes chaining jumps together in a fluid motion, which just like in fighting games, is not obligatory for casual play but is a cornerstone skill built off the fundamentals and is required to be competitive.</p>
+</article>
+ 
+      
+
+
+
+
+
+<div class="horizontal-separator"></div>
+
+
+  <div class="tags">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>tag-outline</title><path d="M21.41 11.58L12.41 2.58A2 2 0 0 0 11 2H4A2 2 0 0 0 2 4V11A2 2 0 0 0 2.59 12.42L11.59 21.42A2 2 0 0 0 13 22A2 2 0 0 0 14.41 21.41L21.41 14.41A2 2 0 0 0 22 13A2 2 0 0 0 21.41 11.58M13 20L4 11V4H11L20 13M6.5 5A1.5 1.5 0 1 1 5 6.5A1.5 1.5 0 0 1 6.5 5Z" /></svg>
+    <span>Tags:</span>
+    
+      <a href="/tags/game-mode">
+        game mode
+      </a>
+    
+      <a href="/tags/climb">
+        climb
+      </a>
+    
+      <a href="/tags/kz">
+        kz
+      </a>
+    
+      <a href="/tags/xc">
+        xc
+      </a>
+    
+  </div>
+  <div class="categories">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>folder-open-outline</title><path d="M6.1,10L4,18V8H21A2,2 0 0,0 19,6H12L10,4H4A2,2 0 0,0 2,6V18A2,2 0 0,0 4,20H19C19.9,20 20.7,19.4 20.9,18.5L23.2,10H6.1M19,18H6L7.6,12H20.6L19,18Z" /></svg>
+    <span>Categories:</span>
+    
+      <a href="/categories/guide">
+        guide
+      </a>
+    
+  </div>
+
+
+
+      <footer class="book-footer">
+        
+  <div class="flex flex-wrap justify-between">
+
+
+  <div><a class="flex align-center" href="https://github.com/momentum-mod/docs/commit/05eb2124d15002e5f750e9c68bbd9e96160965a7" title='Last modified by i3green | Feb 13, 2025' target="_blank" rel="noopener">
+      <img src="/svg/calendar.svg" class="book-icon" alt="" />
+      <span>Feb 13, 2025</span>
+    </a>
+  </div>
+
+
+
+  <div>
+    <a class="flex align-center" href="https://github.com/momentum-mod/docs/edit/master/content/docs/guide/gamemodes/climb.md" target="_blank" rel="noopener">
+      <img src="/svg/edit.svg" class="book-icon" alt="" />
+      <span>Edit this page</span>
+    </a>
+  </div>
+
+
+</div>
+
+
+
+  <script>(function(){function e(e){const t=window.getSelection(),n=document.createRange();n.selectNodeContents(e),t.removeAllRanges(),t.addRange(n)}document.querySelectorAll("pre code").forEach(t=>{t.addEventListener("click",function(){if(window.getSelection().toString())return;e(t.parentElement),navigator.clipboard&&navigator.clipboard.writeText(t.parentElement.textContent)})})})()</script>
+
+
+ 
+        
+      </footer>
+
+      
+  
+ 
+
+      <label for="menu-control" class="hidden book-menu-overlay"></label>
+    </div>
+
+    
+    <aside class="book-toc">
+      <div class="book-toc-content">
+        
+  
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#what-is-climb">What is Climb?</a></li>
+        <li><a href="#history-of-climb">History of Climb</a></li>
+        <li><a href="#how-climb-works">How Climb Works</a>
+          <ul>
+            <li><a href="#strafe">Strafe</a></li>
+            <li><a href="#bunnyhop-bhop">Bunnyhop (Bhop)</a></li>
+            <li><a href="#surf">Surf</a></li>
+            <li><a href="#stamina-jump-land-penalty-16-climb-only">Stamina (Jump-Land Penalty) [1.6 Climb Only]</a></li>
+          </ul>
+        </li>
+        <li><a href="#advanced-techniques">Advanced Techniques</a>
+          <ul>
+            <li><a href="#fast-ladder-climbing">Fast Ladder Climbing</a></li>
+            <li><a href="#ladder-jump">Ladder Jump</a></li>
+            <li><a href="#crouch-bhop">Crouch Bhop</a></li>
+            <li><a href="#standup-16-climb-only">Standup (1.6 Climb Only)</a></li>
+            <li><a href="#standup-bhop-16-climb-only">Standup Bhop (1.6 Climb Only)</a></li>
+            <li><a href="#double-duck-16-climb-only">Double Duck [1.6 Climb only]</a></li>
+            <li><a href="#count-jump-16-climb-only">Count Jump [1.6 Climb only]</a></li>
+            <li><a href="#duck-roll-16-climb-only">Duck Roll [1.6 Climb only]</a></li>
+            <li><a href="#high-jump-16-climb-only">High Jump [1.6 Climb only]</a></li>
+            <li><a href="#comboing">Comboing</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+
+ 
+      </div>
+    </aside>
+    
+  </main>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

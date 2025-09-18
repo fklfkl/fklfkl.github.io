@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Defrag on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/defrag/</link>
+    <description>Recent content in Defrag on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/defrag/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/defrag/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/defrag/</guid>
+      <description>&lt;h2 id=&#34;what-is-defrag&#34;&gt;&#xD;&#xA;  What is Defrag?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-defrag&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Defrag is considered the grandfather mode for all of Momentum Mod&amp;rsquo;s supported modes. Defrag is based on the movement found in Quake, specifically Quake 3 Arena, and is broken into two modes, &amp;ldquo;VQ3&amp;rdquo; and &amp;ldquo;CPM&amp;rdquo;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-defrag&#34;&gt;&#xD;&#xA;  History of Defrag&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-defrag&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;TODO gotta whip out the VCR tapes&lt;/p&gt;&#xA;&lt;h2 id=&#34;how-defrag-works&#34;&gt;&#xD;&#xA;  How Defrag Works&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#how-defrag-works&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;TODO&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Adding Slick to Your Map</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/adding_slick_to_your_map/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/adding_slick_to_your_map/</guid>
+      <description>&lt;p&gt;Slick is a defrag mechanic that gives frictionless ground movement. Slick is distinct from the slide mechanic that &lt;a href=&#34;https://docs.momentum-mod.org/entity/func_slide/&#34;&gt;&lt;code&gt;func_slide&lt;/code&gt;&lt;/a&gt; provides. There are three ways to add slick to a map: the &lt;a href=&#34;https://docs.momentum-mod.org/entity/func_slick/&#34;&gt;&lt;code&gt;func_slick&lt;/code&gt;&lt;/a&gt; brush entity, the &lt;code&gt;%compileSlick&lt;/code&gt; material paramater, and the &lt;code&gt;SetSlick&lt;/code&gt; player input.&lt;/p&gt;&#xA;&lt;h1 id=&#34;func_slick&#34;&gt;&#xD;&#xA;  &lt;code&gt;func_slick&lt;/code&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#func_slick&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;The &lt;a href=&#34;https://docs.momentum-mod.org/entity/func_slick/&#34;&gt;&lt;code&gt;func_slick&lt;/code&gt;&lt;/a&gt; entity is a brush entity that will give the slick effect to the player when they stand on it. This entity has no special properties.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>func_slick</title>
+      <link>https://docs.momentum-mod.org/entity/func_slick/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/func_slick/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; An entity that enables defrag&#39;s slick mechanic on selected brushes.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Giving Players Powerups</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/giving_players_powerups/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/giving_players_powerups/</guid>
+      <description>&lt;p&gt;Two powerups are implemented: Haste and Damage Boost. They can be given or removed with these inputs:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;SetHaste (time in seconds)&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;SetDamageBoost (time in seconds)&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;If time = 0, the effect will be removed. If time &amp;lt; 0, then the effect will last indefinitely until removed.&lt;/p&gt;&#xA;&lt;p&gt;There are also powerup entities: &lt;a href=&#34;https://docs.momentum-mod.org/entity/momentum_powerup_haste&#34;&gt;&lt;code&gt;momentum_powerup_haste&lt;/code&gt;&lt;/a&gt; and &lt;a href=&#34;https://docs.momentum-mod.org/entity/momentum_powerup_damage_boost&#34;&gt;&lt;code&gt;momentum_powerup_damage_boost&lt;/code&gt;&lt;/a&gt;. They both take a &lt;code&gt;ResetTime&lt;/code&gt; key like the weapon spawner entity. The haste powerup takes a &lt;code&gt;HasteTime&lt;/code&gt; key, and the damage boost powerup takes a &lt;code&gt;DamageBoostTime&lt;/code&gt; key. They are both specified in seconds the same way as the inputs.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_df_physics</title>
+      <link>https://docs.momentum-mod.org/var/mom_df_physics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_df_physics/</guid>
+      <description>&lt;p&gt;Defrag physics mode (0 = VQ3, 1 = CPM).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>momentum_powerup_damage_boost</title>
+      <link>https://docs.momentum-mod.org/entity/momentum_powerup_damage_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/momentum_powerup_damage_boost/</guid>
+      <description>&lt;p&gt;&lt;code&gt;POINT&lt;/code&gt; Damage Boost Powerup&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;damage-boost-time-damageboosttimefloat&#34;&gt;&#xD;&#xA;  Damage Boost Time (&lt;code&gt;DamageBoostTime&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#damage-boost-time-damageboosttimefloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The amount of time in seconds the damage boost effect lasts. Any negative value is infinite duration.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;30&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>momentum_powerup_haste</title>
+      <link>https://docs.momentum-mod.org/entity/momentum_powerup_haste/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/momentum_powerup_haste/</guid>
+      <description>&lt;p&gt;&lt;code&gt;POINT&lt;/code&gt; Haste Powerup&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;haste-time-hastetimefloat&#34;&gt;&#xD;&#xA;  Haste Time (&lt;code&gt;HasteTime&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#haste-time-hastetimefloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The amount of time in seconds the haste effect lasts. Any negative value is infinite duration.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;30&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Porting Quake 3 maps to Source</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/porting_quake3_to_source/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/porting_quake3_to_source/</guid>
+      <description>&lt;p&gt;Before you start, you should know that maps with simple geometry work best for porting. Complex geometry can cause invalid solids as vertices tend to shift around if they are off grid, and you will be forced to recreate a lot of the brushes manually. Patches and props cannot be ported across either, so choose maps without those or you will have to spend a lot of time manually replacing them in Hammer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_aircontrol</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_aircontrol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_aircontrol/</guid>
+      <description>&lt;p&gt;Defrag CPM aircontrol multiplier.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_aircontrolpower</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_aircontrolpower/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_aircontrolpower/</guid>
+      <description>&lt;p&gt;Defrag CPM airstrafe acceleration for A/D movement.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_airstrafeaccelerate</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_airstrafeaccelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_airstrafeaccelerate/</guid>
+      <description>&lt;p&gt;Defrag CPM airstrafe acceleration for A/D movement.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Localization on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/localization/</link>
+    <description>Recent content in Localization on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/localization/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Localization</title>
+      <link>https://docs.momentum-mod.org/guide/localization/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/localization/</guid>
+      <description>&lt;p&gt;As Momentum Mod aims to be a global platform for everyone around the world to enjoy, it only makes sense that we offer support for the various languages players may know. Unfortunately however, nobody on the Momentum Mod team knows every language, so we need your help!&lt;/p&gt;&#xA;&lt;h2 id=&#34;translating-on-poeditor&#34;&gt;&#xD;&#xA;  Translating on POEditor&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#translating-on-poeditor&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;To help with bringing Momentum Mod to your language, first &lt;strong&gt;&lt;a href=&#34;https://poeditor.com/join/project/LZnIxNDkJ4&#34;&gt;join our POEditor project&lt;/a&gt;&lt;/strong&gt; and join any languages with which you are comfortable helping out in.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

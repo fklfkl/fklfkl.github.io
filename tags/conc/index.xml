@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Conc on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/conc/</link>
+    <description>Recent content in Conc on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/conc/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/conc/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/conc/</guid>
+      <description>&lt;h2 id=&#34;what-is-conc&#34;&gt;&#xD;&#xA;  What is Conc?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-conc&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Conc, short for &amp;ldquo;&lt;strong&gt;Conc&lt;/strong&gt;ussion Grenade Jumping&amp;rdquo;, is a classic game mode from the classic Team Fortress, involving priming a concussion grenade to explode at just the right time to propel the player throughout the map.&lt;/p&gt;&#xA;&lt;p&gt;Momentum Mod&amp;rsquo;s implementation of Conc comes from a mix of &lt;a href=&#34;https://github.com/fortressforever/fortressforever&#34;&gt;Fortress Forever&amp;rsquo;s implementation&lt;/a&gt; combined with reverse engineering specific values from Team Fortress Classic.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-conc&#34;&gt;&#xD;&#xA;  History of Conc&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-conc&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Conc comes from Team Fortress Classic, which was based on the Quake mod &amp;ldquo;Quake Fortress&amp;rdquo; by the same developers. Team Fortress Classic is the precursor to the beloved Team Fortress 2, but runs on Valve&amp;rsquo;s Goldsrc engine.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>func_nogrenades</title>
+      <link>https://docs.momentum-mod.org/entity/func_nogrenades/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/func_nogrenades/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Rockets, stickybombs, conc grenades, and other explosives will not detonate/explode inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;method-of-explosive-prevention-explosion_prevention_typechoices&#34;&gt;&#xD;&#xA;  Method of explosive prevention. (&lt;code&gt;explosion_prevention_type&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#method-of-explosive-prevention-explosion_prevention_typechoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;[Default] Fizzle explosives upon detonation.&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle only airborne (handheld concs included) explosives upon detonation.&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle upon landing instead of on attempted detonation.&lt;/td&gt;&#xA;          &lt;td&gt;2&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle explosive immediately upon it entering the trigger.&lt;/td&gt;&#xA;          &lt;td&gt;3&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;[Default] Fizzle explosives upon detonation. (0)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_debug_show_radius</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_debug_show_radius/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_debug_show_radius/</guid>
+      <description>&lt;p&gt;Toggles showing the conc grenade&amp;rsquo;s explosion radius after detonation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_particle_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_particle_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_particle_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the particles for conc explosions. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_particle_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_particle_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_particle_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc grenade has a trail particle or not. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_delay</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_delay/</guid>
+      <description>&lt;p&gt;Control the minimum time in seconds between a conc grenade&amp;rsquo;s bounce sounds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_enable/</guid>
+      <description>&lt;p&gt;Toggle whether the conc makes a sound when it bounces. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_min_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_dist/</guid>
+      <description>&lt;p&gt;Control the minimum distance in units that a conc must be from its previous bounce location to trigger a bounce sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_min_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_speed/</guid>
+      <description>&lt;p&gt;Control the minimum speed a conc must be traveling to trigger a bounce sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc explosion sound. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_fizzle_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_fizzle_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_fizzle_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc makes a sound when it fizzles. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc timer sound. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_conc_alpha</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_conc_alpha/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_conc_alpha/</guid>
+      <description>&lt;p&gt;Sets the ghost conc grenade alpha value. 10 = more transparent, 255 = opaque.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_enable/</guid>
+      <description>&lt;p&gt;Toggles whether concs have their fuse timer displayed above them as an entity panel.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</guid>
+      <description>&lt;p&gt;The amount of units to linearly fade the conc ent panel over. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels fade after a certain distance. This distance is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/&#34; title=&#34;mom_hud_conc_entpanels_fade_start&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_start&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/&#34; title=&#34;mom_hud_conc_entpanels_fade_dist&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_dist&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_start</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</guid>
+      <description>&lt;p&gt;The distance (in units) at which conc entity panels start to fade. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_label_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_label_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_label_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels display a label with the remaining fuse timer in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_panel_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_panel_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_panel_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the cont entity panels display the panel with the remaining fuse timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_countdown</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</guid>
+      <description>&lt;p&gt;Toggles whether the countdown for the conc timer is shown.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_cap</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_cap/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_cap/</guid>
+      <description>&lt;p&gt;The max horizontal speed the player can keep after a jump in conc. 0 is no speed cap.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_friction</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction/</guid>
+      <description>&lt;p&gt;The amount of friction to apply when jumping in conc, if over the minimum speed set in&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed&#34;&gt;&lt;code&gt;mom_mv_conc_bhop_friction_speed&lt;/code&gt;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_friction_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed/</guid>
+      <description>&lt;p&gt;Minimum horizontal speed before friction starts applying while jumping in conc. 0 = no friction applied.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_cap_bhops_on_ramps</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_cap_bhops_on_ramps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_cap_bhops_on_ramps/</guid>
+      <description>&lt;p&gt;If bhop capping is enabled, this caps jump speed on ramps as well. 1 = ON, 0 = OFF.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_accelerate</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_accelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_accelerate/</guid>
+      <description>&lt;p&gt;The amount of ground acceleration to apply while crouchsliding in conc.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_friction</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_friction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_friction/</guid>
+      <description>&lt;p&gt;The amount of friction to apply in conc while crouchsliding.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_speed/</guid>
+      <description>&lt;p&gt;Minimum speed to initiate a crouchslide in conc. 0 = OFF.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_use_airaccel</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_use_airaccel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_use_airaccel/</guid>
+      <description>&lt;p&gt;The type of acceleration to use when crouchsliding in conc. 0 = Ground, 1 = Air.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_fast_ramps_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_fast_ramps_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_fast_ramps_enable/</guid>
+      <description>&lt;p&gt;Enables fast Quake 2-like rampslides in conc. 1 = ON, 0 = OFF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Porting Goldsrc maps to Source</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/porting_goldsrc_to_source/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/porting_goldsrc_to_source/</guid>
+      <description>&lt;h2 id=&#34;before-you-start&#34;&gt;&#xD;&#xA;  Before you start&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#before-you-start&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Porting maps from Goldsrc to Source is not easy. Depending on the complexity of the map, be prepared to invest anywhere from 3 to 50+ hours into a single port. Prior experience with Valve&amp;rsquo;s Hammer Editor is helpful, however porting maps is entirely doable without ever having used Hammer before.&lt;/p&gt;&#xA;&lt;p&gt;This guide was primarily written in July of 2025. There is a small number of people who occasionally work on tools for the GoldSrc porting process, so depending on when you are reading this there may be some new ways to make the process easier. Search the web or ask in the Momentum Mod discord and you might find something useful.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_airdecelerate</title>
+      <link>https://docs.momentum-mod.org/var/sv_airdecelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_airdecelerate/</guid>
+      <description>&lt;p&gt;Like &lt;code&gt;sv_airaccelerate&lt;/code&gt;, but for air slowdown only (&lt;code&gt;+back&lt;/code&gt;).&lt;/p&gt;&#xA;&lt;p&gt;Default value is the same as the mode&amp;rsquo;s default &lt;code&gt;sv_airaccelerate&lt;/code&gt; value in all gamemodes except for Conc, where it is set to &lt;code&gt;10&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_stick_explosive</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_stick_explosive/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_stick_explosive/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Conc grenades, stickybombs, and other explosives will stick to or inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;method-of-explosive-stick-stick_typechoices&#34;&gt;&#xD;&#xA;  Method of explosive stick. (&lt;code&gt;stick_type&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#method-of-explosive-stick-stick_typechoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Stick on collision inside this area.&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Stick on entering this area.&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;Stick on collision inside this area. (0)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

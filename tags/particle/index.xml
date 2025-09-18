@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Particle on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/particle/</link>
+    <description>Recent content in Particle on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/particle/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_rj_particle_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_particle_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_particle_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the particles for rocket explosions.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_particle_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_particle_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_particle_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket trail particle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_particle_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_particle_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_particle_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the particles for stickybomb explosion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_particle_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_particle_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_particle_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb trail particle.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

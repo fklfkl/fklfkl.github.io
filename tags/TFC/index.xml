@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TFC on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/TFC/</link>
+    <description>Recent content in TFC on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/TFC/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/conc/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/conc/</guid>
+      <description>&lt;h2 id=&#34;what-is-conc&#34;&gt;&#xD;&#xA;  What is Conc?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-conc&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Conc, short for &amp;ldquo;&lt;strong&gt;Conc&lt;/strong&gt;ussion Grenade Jumping&amp;rdquo;, is a classic game mode from the classic Team Fortress, involving priming a concussion grenade to explode at just the right time to propel the player throughout the map.&lt;/p&gt;&#xA;&lt;p&gt;Momentum Mod&amp;rsquo;s implementation of Conc comes from a mix of &lt;a href=&#34;https://github.com/fortressforever/fortressforever&#34;&gt;Fortress Forever&amp;rsquo;s implementation&lt;/a&gt; combined with reverse engineering specific values from Team Fortress Classic.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-conc&#34;&gt;&#xD;&#xA;  History of Conc&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-conc&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Conc comes from Team Fortress Classic, which was based on the Quake mod &amp;ldquo;Quake Fortress&amp;rdquo; by the same developers. Team Fortress Classic is the precursor to the beloved Team Fortress 2, but runs on Valve&amp;rsquo;s Goldsrc engine.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

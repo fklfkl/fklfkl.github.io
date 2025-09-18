@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Portals on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/portals/</link>
+    <description>Recent content in Portals on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/portals/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>World Portals</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/using_portals/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/using_portals/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/using-portals_guide/header.jpg&#34; alt=&#34;Portal Guide Header&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;This page covers Momentum Mod&amp;rsquo;s implementation of world portals, how they work, how to add them into a map, as well as the limitations associated with the technology.&lt;/p&gt;&#xA;&lt;h2 id=&#34;prerequisites&#34;&gt;&#xD;&#xA;  Prerequisites&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#prerequisites&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;In order to easily follow along with this guide it is recommended to have the following:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;A basic knowledge of the Hammer editor and how to create functional, playable maps using it&lt;/li&gt;&#xA;&lt;li&gt;A version of Momentum Mod from version 0.8.8 or onwards&lt;/li&gt;&#xA;&lt;li&gt;The &lt;code&gt;momentum.fgd&lt;/code&gt; file in your Hammer configuration&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;introduction&#34;&gt;&#xD;&#xA;  Introduction&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#introduction&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;h3 id=&#34;what-are-portals&#34;&gt;&#xD;&#xA;  What Are Portals?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-are-portals&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;World portals are placeable entities that emulate a connection between two points, such as the example pictured below. Portals can have many uses for mappers attempting to push their creativity or for those stuck in Hammer-related corners.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

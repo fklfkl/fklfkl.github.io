@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Color on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/color/</link>
+    <description>Recent content in Color on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/color/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>cl_crosshair_color</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_color/</guid>
+      <description>&lt;p&gt;Set the crosshair&amp;rsquo;s color. Accepts color value in format RGBA. If RGB is supplied, alpha is set to 255.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_color/</guid>
+      <description>&lt;p&gt;The color &amp;amp; alpha of the player&amp;rsquo;s ghost. Accepts color value in format RGBA. If RGB is supplied, the alpha is set to 255.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_color/</guid>
+      <description>&lt;p&gt;RGB color of the damage indicator. Alpha is ignored.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_colorize</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_colorize/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_colorize/</guid>
+      <description>&lt;p&gt;Toggles strafesync data colorization type. Off = &lt;code&gt;0&lt;/code&gt;, On (Based on acceleration) = &lt;code&gt;1&lt;/code&gt;, On (Based on percentage) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_paint_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_paint_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_paint_color/</guid>
+      <description>&lt;p&gt;Paint decal color in RGBA.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_teledests_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_teledests_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_teledests_color/</guid>
+      <description>&lt;p&gt;Changes the color of drawn teleport destinations in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_trail_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_trail_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_trail_color/</guid>
+      <description>&lt;p&gt;The player&amp;rsquo;s trail color. Accepts color value in format RGBA.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_checkpoint_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</guid>
+      <description>&lt;p&gt;Color of the checkpoint zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_end_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</guid>
+      <description>&lt;p&gt;Color of the end zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</guid>
+      <description>&lt;p&gt;Color of the stage zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_draw_color/</guid>
+      <description>&lt;p&gt;Color of the start zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

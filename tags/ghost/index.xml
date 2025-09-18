@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ghost on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/ghost/</link>
+    <description>Recent content in Ghost on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/ghost/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_ghost_bodygroup</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_bodygroup/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_bodygroup/</guid>
+      <description>&lt;p&gt;Changes the appearance bodygroup (shape).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_color/</guid>
+      <description>&lt;p&gt;The color &amp;amp; alpha of the player&amp;rsquo;s ghost. Accepts color value in format RGBA. If RGB is supplied, the alpha is set to 255.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_interp_ticks</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_interp_ticks/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_interp_ticks/</guid>
+      <description>&lt;p&gt;Interpolation ticks to add to rendering online ghosts.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_alpha_override</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/</guid>
+      <description>&lt;p&gt;Overrides ghost alphas to be this value if &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/&#34; title=&#34;mom_ghost_online_alpha_override_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_ghost_online_alpha_override_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_alpha_override_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/</guid>
+      <description>&lt;p&gt;Toggle overriding other player&amp;rsquo;s ghost alpha values to the one defined in &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/&#34; title=&#34;mom_ghost_online_alpha_override&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_ghost_online_alpha_override&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_conc_alpha</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_conc_alpha/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_conc_alpha/</guid>
+      <description>&lt;p&gt;Sets the ghost conc grenade alpha value. 10 = more transparent, 255 = opaque.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_flashlights_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_flashlights_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_flashlights_enable/</guid>
+      <description>&lt;p&gt;Toggles drawing other ghosts&amp;rsquo; flashlights.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_lerp</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_lerp/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_lerp/</guid>
+      <description>&lt;p&gt;The amount of time to render in the past (in seconds).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_rotations</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_rotations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_rotations/</guid>
+      <description>&lt;p&gt;Toggles wonky rotations of ghosts.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_sounds</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_sounds/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_sounds/</guid>
+      <description>&lt;p&gt;Toggle other player&amp;rsquo;s flashlight sounds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_sticky_alpha</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_sticky_alpha/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_sticky_alpha/</guid>
+      <description>&lt;p&gt;Sets the ghost stickybomb alpha value.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles drawing other ghost&amp;rsquo;s trails.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_goto</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_goto/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_goto/</guid>
+      <description>&lt;p&gt;Goes to the specified tick in the currently spectated replay.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_goto_end</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_goto_end/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_goto_end/</guid>
+      <description>&lt;p&gt;Goes to the end of the currently spectated replay.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_pause</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_pause/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_pause/</guid>
+      <description>&lt;p&gt;Toggles pausing and playing of the currently spectated replay.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_play</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_play/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_play/</guid>
+      <description>&lt;p&gt;Begins playback of a specified replay in first-person mode.&lt;/p&gt;&#xA;&lt;p&gt;This accepts an &lt;code&gt;mrf&lt;/code&gt; file. Eg:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_replay_play gamemode_mapname-hash&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_play_ghost</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_play_ghost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_play_ghost/</guid>
+      <description>&lt;p&gt;Begins playback of a replay as a ghost.&lt;/p&gt;&#xA;&lt;p&gt;This accepts an &lt;code&gt;mrf&lt;/code&gt; file. Eg:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_replay_play_ghost gamemode_mapname-hash&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_play_loaded</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_play_loaded/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_play_loaded/</guid>
+      <description>&lt;p&gt;Begins playback of a loaded replay in first person, if there is one.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_restart</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_restart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_restart/</guid>
+      <description>&lt;p&gt;Restarts the current spectated replay, if there is one.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_stop</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_stop/</guid>
+      <description>&lt;p&gt;Stops playing the current replay.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

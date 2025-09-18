@@ -1,0 +1,6351 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="
+  Before you start
+  #
+
+Porting maps from Goldsrc to Source is not easy. Depending on the complexity of the map, be prepared to invest anywhere from 3 to 50&#43; hours into a single port. Prior experience with Valve&rsquo;s Hammer Editor is helpful, however porting maps is entirely doable without ever having used Hammer before.
+This guide was primarily written in July of 2025. There is a small number of people who occasionally work on tools for the GoldSrc porting process, so depending on when you are reading this there may be some new ways to make the process easier. Search the web or ask in the Momentum Mod discord and you might find something useful.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#343a40">
+<meta name="color-scheme" content="light dark"><meta property="og:url" content="https://docs.momentum-mod.org/guide/mapping/porting_goldsrc_to_source/">
+  <meta property="og:site_name" content="Momentum Mod Documentation">
+  <meta property="og:title" content="Porting Goldsrc maps to Source">
+  <meta property="og:description" content="Before you start#Porting maps from Goldsrc to Source is not easy. Depending on the complexity of the map, be prepared to invest anywhere from 3 to 50&#43; hours into a single port. Prior experience with Valve’s Hammer Editor is helpful, however porting maps is entirely doable without ever having used Hammer before.
+This guide was primarily written in July of 2025. There is a small number of people who occasionally work on tools for the GoldSrc porting process, so depending on when you are reading this there may be some new ways to make the process easier. Search the web or ask in the Momentum Mod discord and you might find something useful.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="docs">
+    <meta property="article:modified_time" content="2025-08-03T01:00:44+01:00">
+    <meta property="article:tag" content="Bhop">
+    <meta property="article:tag" content="Climb">
+    <meta property="article:tag" content="Conc">
+    <meta property="article:tag" content="Mapping">
+    <meta property="article:tag" content="Porting">
+<title>
+  Porting Goldsrc maps to Source | Momentum Mod Documentation
+
+</title>
+<link rel="icon" href="/favicon.png" >
+<link rel="manifest" href="/manifest.json">
+<link rel="canonical" href="https://docs.momentum-mod.org/guide/mapping/porting_goldsrc_to_source/">
+<link rel="stylesheet" href="/book.min.164d12e3456310a29e89d16f47e2d17ae8d5952db3b24642c9f7bd0820e30599.css" integrity="sha256-Fk0S40VjEKKeidFvR&#43;LReujVlS2zskZCyfe9CCDjBZk=" crossorigin="anonymous">
+  <script defer src="/fuse.min.js"></script>
+  <script defer src="/en.search.min.28dadae9e0a0b6cc570d1908729cfbe34cbf44746afe53043d8c0de40b0627a4.js" integrity="sha256-KNra6eCgtsxXDRkIcpz740y/RHRq/lMEPYwN5AsGJ6Q=" crossorigin="anonymous"></script>
+<!--
+Made with Book Theme
+https://github.com/alex-shpak/hugo-book
+-->
+  
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+            delimiters: [
+                {left: "$$", right: "$$", display: true},
+                {left: "$", right: "$", display: false}
+            ]
+        });
+    });
+</script>
+</head>
+<body dir="ltr">
+  <input type="checkbox" class="hidden toggle" id="menu-control" />
+  <input type="checkbox" class="hidden toggle" id="toc-control" />
+  <main class="container flex">
+    <aside class="book-menu">
+      <div class="book-menu-content">
+        
+  <nav>
+
+<h2 class="book-brand">
+  <a
+    class="flex align-center"
+    href="/"
+  ><img src="/images/masthead.png" alt="Logo" /><span>Documentation</span>
+  </a>
+</h2>
+
+
+<div class="book-search hidden">
+  <input type="text" id="book-search-input" placeholder="Search" aria-label="Search" maxlength="64" data-hotkeys="s/" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <ul>
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-a1ffee8c29a00afe4a3aebde3c00a3b0" class="toggle" checked />
+    <label for="section-a1ffee8c29a00afe4a3aebde3c00a3b0" class="flex justify-between">
+      <a role="button" class="">Guide</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Map Submission</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_submission/" class="">Map Submission</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_porting/" class="">Map Porting</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_zoning/" class="">Map Zoning</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Mapping</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/adding_slick_to_your_map/" class="">Adding Slick to Your Map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/ammo_system/" class="">Ammo System</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/create_surf_ramps/" class="">Creating Surf Ramps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/giving_players_powerups/" class="">Giving Players Powerups</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/hammer_plus_plus_setup/" class="">Hammer&#43;&#43; Setup</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/porting_goldsrc_to_source/" class="active">Porting Goldsrc maps to Source</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/porting_quake3_to_source/" class="">Porting Quake 3 maps to Source</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/weapon_system/" class="">Weapon System</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/using_portals/" class="">World Portals</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Gamemodes</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/ahop/" class="">Ahop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/bhop/" class="">Bhop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/climb/" class="">Climb</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/conc/" class="">Conc</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/defrag/" class="">Defrag</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/parkour/" class="">Parkour</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/rocket_jump/" class="">Rocket Jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/sticky_jump/" class="">Sticky Jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/surf/" class="">Surf</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/tricksurf/" class="">Tricksurf</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/chat_commands/" class="">Chat Commands</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/collectibles/" class="">Collectibles</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/create_docs_page/" class="">Creating Docs Pages</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemode_specific_cfgs/" class="">Gamemode Specific CFGs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/localization/" class="">Localization</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/override_custom_assets/" class="">Overriding Custom Assets</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/custom_hud_menus/" class="">Static HUD Menus</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/ranking_cosmetic_xp/" class="">XP Systems</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-76dcf2c03301ceb9c12315e20f2bd3a9" class="toggle"  />
+    <label for="section-76dcf2c03301ceb9c12315e20f2bd3a9" class="flex justify-between">
+      <a role="button" class="">Shaders</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/modulate_shader/" class="">Modulate Shader</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/parallax_corrected_cubemaps/" class="">Parallax Corrected Cubemaps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/physically_based_rendering/" class="">The PBR Shader</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-11731ca07f86c1f83edcda0b4c1ef161" class="toggle"  />
+    <label for="section-11731ca07f86c1f83edcda0b4c1ef161" class="flex justify-between">
+      <a role="button" class="">Commands</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/chat_open/" class="">chat_open</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_hide/" class="">hud_menu_hide</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_reload/" class="">hud_menu_reload</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_show/" class="">hud_menu_show</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_reloadcontrols/" class="">hud_reloadcontrols</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_discord_debug/" class="">mom_discord_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_eyetele/" class="">mom_eyetele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_hud_speedometer_loadcfg/" class="">mom_hud_speedometer_loadcfg</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_create/" class="">mom_lobby_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_invite/" class="">mom_lobby_invite</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_leave/" class="">mom_lobby_leave</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_teleport/" class="">mom_lobby_teleport</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_add/" class="">mom_mapcfg_add</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_clear/" class="">mom_mapcfg_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_print/" class="">mom_mapcfg_print</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_practice/" class="">mom_practice</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_print_gamemode_vars/" class="">mom_print_gamemode_vars</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_prog_tele/" class="">mom_prog_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_goto/" class="">mom_replay_goto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_goto_end/" class="">mom_replay_goto_end</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_pause/" class="">mom_replay_pause</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play/" class="">mom_replay_play</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play_ghost/" class="">mom_replay_play_ghost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play_loaded/" class="">mom_replay_play_loaded</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_restart/" class="">mom_replay_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_stop/" class="">mom_replay_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_restart/" class="">mom_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_restart_stage/" class="">mom_restart_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_close/" class="">mom_saveloc_close</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_create/" class="">mom_saveloc_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_current/" class="">mom_saveloc_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_import/" class="">mom_saveloc_import</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_first/" class="">mom_saveloc_nav_first</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_goto/" class="">mom_saveloc_nav_goto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_last/" class="">mom_saveloc_nav_last</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_next/" class="">mom_saveloc_nav_next</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_prev/" class="">mom_saveloc_nav_prev</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_remove_all/" class="">mom_saveloc_remove_all</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_remove_current/" class="">mom_saveloc_remove_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_spectate/" class="">mom_spectate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_spectate_stop/" class="">mom_spectate_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_stage_mark_clear/" class="">mom_stage_mark_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_start_mark_clear/" class="">mom_start_mark_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_start_mark_create/" class="">mom_start_mark_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_strafesync_reset/" class="">mom_strafesync_reset</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_timer_stop/" class="">mom_timer_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_map_tele/" class="">mom_tricks_map_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_map_tele_create/" class="">mom_tricks_map_tele_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_record/" class="">mom_tricks_record</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_record_stop/" class="">mom_tricks_record_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_tele_to_trick/" class="">mom_tricks_tele_to_trick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_track_trick/" class="">mom_tricks_track_trick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_version/" class="">mom_version</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_back/" class="">mom_zone_back</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_cancel/" class="">mom_zone_cancel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_create/" class="">mom_zone_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_delete/" class="">mom_zone_delete</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_edit_existing/" class="">mom_zone_edit_existing</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_generate/" class="">mom_zone_generate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_mark/" class="">mom_zone_mark</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_showmenu/" class="">mom_zone_showmenu</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_start_setlook/" class="">mom_zone_start_setlook</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_zoomin/" class="">mom_zone_zoomin</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_zoomout/" class="">mom_zone_zoomout</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_duck/" class="">toggle_duck</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_jump/" class="">toggle_jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_speed/" class="">toggle_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_walk/" class="">toggle_walk</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/weapon_reload_script_current/" class="">weapon_reload_script_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/weapon_reload_scripts/" class="">weapon_reload_scripts</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-cd7bcff6f02e91b55b7a23cc0ef2f60f" class="toggle"  />
+    <label for="section-cd7bcff6f02e91b55b7a23cc0ef2f60f" class="flex justify-between">
+      <a role="button" class="">Console Variables</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_alpha_enable/" class="">cl_crosshair_alpha_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_color/" class="">cl_crosshair_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dot/" class="">cl_crosshair_dot</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dynamic_fire/" class="">cl_crosshair_dynamic_fire</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dynamic_move/" class="">cl_crosshair_dynamic_move</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_file/" class="">cl_crosshair_file</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_gap/" class="">cl_crosshair_gap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_gap_use_weapon_value/" class="">cl_crosshair_gap_use_weapon_value</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_outline_enable/" class="">cl_crosshair_outline_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_outline_thickness/" class="">cl_crosshair_outline_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_scale/" class="">cl_crosshair_scale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_scale_enable/" class="">cl_crosshair_scale_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_size/" class="">cl_crosshair_size</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_style/" class="">cl_crosshair_style</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_t/" class="">cl_crosshair_t</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_thickness/" class="">cl_crosshair_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_advanced/" class="">mat_error_texture_advanced</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_advanced_basetexture/" class="">mat_error_texture_advanced_basetexture</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_replace/" class="">mat_error_texture_replace</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_type/" class="">mat_error_texture_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_type_cubemap/" class="">mat_error_texture_type_cubemap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ahop_sound_sprint_enable/" class="">mom_ahop_sound_sprint_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_base_url/" class="">mom_api_base_url</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_log_requests/" class="">mom_api_log_requests</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_log_requests_sensitive/" class="">mom_api_log_requests_sensitive</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_bhop_playblocksound/" class="">mom_bhop_playblocksound</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_sound_enable/" class="">mom_chat_sound_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_spectate_tag/" class="">mom_chat_spectate_tag</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_timestamps_enable/" class="">mom_chat_timestamps_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_typing_status_enable/" class="">mom_chat_typing_status_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_debug_show_radius/" class="">mom_conc_debug_show_radius</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_particle_explosion_enable/" class="">mom_conc_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_particle_trail_enable/" class="">mom_conc_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_delay/" class="">mom_conc_sound_bounce_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_enable/" class="">mom_conc_sound_bounce_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_min_dist/" class="">mom_conc_sound_bounce_min_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_min_speed/" class="">mom_conc_sound_bounce_min_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_explosion_enable/" class="">mom_conc_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_fizzle_enable/" class="">mom_conc_sound_fizzle_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_timer_enable/" class="">mom_conc_sound_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_df_autoswitch/" class="">mom_df_autoswitch</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_df_physics/" class="">mom_df_physics</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_discord_enable/" class="">mom_discord_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_enable_overlapping_keys/" class="">mom_enable_overlapping_keys</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_gamemode_override/" class="">mom_gamemode_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_bodygroup/" class="">mom_ghost_bodygroup</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_color/" class="">mom_ghost_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_interp_ticks/" class="">mom_ghost_interp_ticks</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_alpha_override/" class="">mom_ghost_online_alpha_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_alpha_override_enable/" class="">mom_ghost_online_alpha_override_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_conc_alpha/" class="">mom_ghost_online_conc_alpha</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_flashlights_enable/" class="">mom_ghost_online_flashlights_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_lerp/" class="">mom_ghost_online_lerp</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_rotations/" class="">mom_ghost_online_rotations</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_sounds/" class="">mom_ghost_online_sounds</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_sticky_alpha/" class="">mom_ghost_online_sticky_alpha</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_trail_enable/" class="">mom_ghost_online_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_comparisons_enable/" class="">mom_hud_comparisons_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_enable/" class="">mom_hud_conc_entpanels_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_dist/" class="">mom_hud_conc_entpanels_fade_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_enable/" class="">mom_hud_conc_entpanels_fade_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_start/" class="">mom_hud_conc_entpanels_fade_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_label_enable/" class="">mom_hud_conc_entpanels_label_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_panel_enable/" class="">mom_hud_conc_entpanels_panel_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_timer_countdown/" class="">mom_hud_conc_timer_countdown</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_timer_enable/" class="">mom_hud_conc_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_color/" class="">mom_hud_damageindicator_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_enable/" class="">mom_hud_damageindicator_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxheight/" class="">mom_hud_damageindicator_maxheight</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxlifetime/" class="">mom_hud_damageindicator_maxlifetime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxwidth/" class="">mom_hud_damageindicator_maxwidth</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minheight/" class="">mom_hud_damageindicator_minheight</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minlifetime/" class="">mom_hud_damageindicator_minlifetime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minwidth/" class="">mom_hud_damageindicator_minwidth</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_radius/" class="">mom_hud_damageindicator_radius</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_avatars_enable/" class="">mom_hud_ghost_entpanels_avatars_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_enable/" class="">mom_hud_ghost_entpanels_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_dist/" class="">mom_hud_ghost_entpanels_fade_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_enable/" class="">mom_hud_ghost_entpanels_fade_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_start/" class="">mom_hud_ghost_entpanels_fade_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_names_enable/" class="">mom_hud_ghost_entpanels_names_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_opacity/" class="">mom_hud_ghost_entpanels_opacity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_author_enable/" class="">mom_hud_mapinfo_author_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_enable/" class="">mom_hud_mapinfo_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_mapname_enable/" class="">mom_hud_mapinfo_mapname_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_numzones_enable/" class="">mom_hud_mapinfo_numzones_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_tier_enable/" class="">mom_hud_mapinfo_tier_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_zonetype_enable/" class="">mom_hud_mapinfo_zonetype_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_chargemeter_enable/" class="">mom_hud_sj_chargemeter_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_chargemeter_units/" class="">mom_hud_sj_chargemeter_units</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_stickycount_enable/" class="">mom_hud_sj_stickycount_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_name_count/" class="">mom_hud_spectator_info_name_count</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_show/" class="">mom_hud_spectator_info_show</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_show_names/" class="">mom_hud_spectator_info_show_names</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_speedometer_enable/" class="">mom_hud_speedometer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_speedometer_fps/" class="">mom_hud_speedometer_fps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_status_enable/" class="">mom_hud_status_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_colorize/" class="">mom_hud_strafesync_colorize</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_draw/" class="">mom_hud_strafesync_draw</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_drawbar/" class="">mom_hud_strafesync_drawbar</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_type/" class="">mom_hud_strafesync_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_enable/" class="">mom_hud_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_fail_enable/" class="">mom_hud_timer_sound_fail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_finish_enable/" class="">mom_hud_timer_sound_finish_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_start_enable/" class="">mom_hud_timer_sound_start_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_stop_enable/" class="">mom_hud_timer_sound_stop_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_versioninfo_enable/" class="">mom_hud_versioninfo_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_weaponselection_sound_enable/" class="">mom_hud_weaponselection_sound_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_lobby_max_players/" class="">mom_lobby_max_players</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_lobby_type/" class="">mom_lobby_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_delete_queue/" class="">mom_map_delete_queue</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_auto/" class="">mom_map_download_auto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_cancel_confirm/" class="">mom_map_download_cancel_confirm</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_queue/" class="">mom_map_download_queue</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_queue_parallel/" class="">mom_map_download_queue_parallel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mapfinished_movement_enable/" class="">mom_mapfinished_movement_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_enable/" class="">mom_menu_model_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_path/" class="">mom_menu_model_path</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_rotation_speed/" class="">mom_menu_model_rotation_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_allow_zero_gravity/" class="">mom_mv_allow_zero_gravity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_cap/" class="">mom_mv_conc_bhop_cap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_friction/" class="">mom_mv_conc_bhop_friction</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_friction_speed/" class="">mom_mv_conc_bhop_friction_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_cap_bhops_on_ramps/" class="">mom_mv_conc_cap_bhops_on_ramps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_accelerate/" class="">mom_mv_conc_crouchslide_accelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_friction/" class="">mom_mv_conc_crouchslide_friction</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_speed/" class="">mom_mv_conc_crouchslide_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_use_airaccel/" class="">mom_mv_conc_crouchslide_use_airaccel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_fast_ramps_enable/" class="">mom_mv_conc_fast_ramps_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_considered_on_ground/" class="">mom_mv_considered_on_ground</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_disable_impact_view_punch/" class="">mom_mv_disable_impact_view_punch</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_downhill_slopes/" class="">mom_mv_fix_downhill_slopes</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_collision/" class="">mom_mv_fix_duck_collision</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_key_desync/" class="">mom_mv_fix_duck_key_desync</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_transitions/" class="">mom_mv_fix_duck_transitions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_edges/" class="">mom_mv_fix_edges</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_nojump_slope_boosts/" class="">mom_mv_fix_nojump_slope_boosts</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_ramp_bugs/" class="">mom_mv_fix_ramp_bugs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_trigger_jumping/" class="">mom_mv_fix_trigger_jumping</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_unduck_instant_land/" class="">mom_mv_fix_unduck_instant_land</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_uphill_slopes/" class="">mom_mv_fix_uphill_slopes</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_jump_z_offset/" class="">mom_mv_jump_z_offset</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_key_movement_ignores_roll/" class="">mom_mv_key_movement_ignores_roll</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ladder_edge_grabbing/" class="">mom_mv_ladder_edge_grabbing</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_normalize_jump_height/" class="">mom_mv_normalize_jump_height</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ramp_bumpcount/" class="">mom_mv_ramp_bumpcount</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ramp_initial_retrace_length/" class="">mom_mv_ramp_initial_retrace_length</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_use_old_gamemovement/" class="">mom_mv_use_old_gamemovement</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_apply_sound/" class="">mom_paint_apply_sound</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_color/" class="">mom_paint_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_limit_to_world/" class="">mom_paint_limit_to_world</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_scale/" class="">mom_paint_scale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_player_weapon_spawn_desirability/" class="">mom_player_weapon_spawn_desirability</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_practice_warning_enable/" class="">mom_practice_warning_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_release_forward_on_jump/" class="">mom_release_forward_on_jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_debug/" class="">mom_replay_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_selection/" class="">mom_replay_selection</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_timescale/" class="">mom_replay_timescale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_trail_enable/" class="">mom_replay_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_decals_enable/" class="">mom_rj_decals_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_fire_angle/" class="">mom_rj_fire_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_particle_explosion_enable/" class="">mom_rj_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_particle_trail_enable/" class="">mom_rj_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_rocket_drawdelay/" class="">mom_rj_rocket_drawdelay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_explosion_enable/" class="">mom_rj_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_shoot_enable/" class="">mom_rj_sound_shoot_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_trail_enable/" class="">mom_rj_sound_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_duration/" class="">mom_ruler_duration</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_maxlength/" class="">mom_ruler_maxlength</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_width/" class="">mom_ruler_width</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_change_map/" class="">mom_run_safeguard_change_map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_chat_open/" class="">mom_run_safeguard_chat_open</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_doublepress_maxtime/" class="">mom_run_safeguard_doublepress_maxtime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_practicemode/" class="">mom_run_safeguard_practicemode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_quit_game/" class="">mom_run_safeguard_quit_game</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_quit_map/" class="">mom_run_safeguard_quit_map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_restart/" class="">mom_run_safeguard_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_restart_stage/" class="">mom_run_safeguard_restart_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_saveloc_tele/" class="">mom_run_safeguard_saveloc_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_warning_delay/" class="">mom_run_safeguard_warning_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_saveloc_save_between_sessions/" class="">mom_saveloc_save_between_sessions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_showkeypresses/" class="">mom_showkeypresses</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_decals_enable/" class="">mom_sj_decals_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_particle_explosion_enable/" class="">mom_sj_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_particle_trail_enable/" class="">mom_sj_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_charge_enable/" class="">mom_sj_sound_charge_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_detonate_fail_enable/" class="">mom_sj_sound_detonate_fail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_detonate_success_enable/" class="">mom_sj_sound_detonate_success_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_explosion_enable/" class="">mom_sj_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_shot_charged_threshold/" class="">mom_sj_sound_shot_charged_threshold</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_shot_enable/" class="">mom_sj_sound_shot_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_stickybomb_drawdelay/" class="">mom_sj_stickybomb_drawdelay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_steam_rich_presence/" class="">mom_steam_rich_presence</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_color/" class="">mom_teledests_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_dimensions/" class="">mom_teledests_dimensions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_draw/" class="">mom_teledests_draw</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_color/" class="">mom_trail_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_enable/" class="">mom_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_length/" class="">mom_trail_length</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ui_time_default_precision/" class="">mom_ui_time_default_precision</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_weapon_speed_lower/" class="">mom_weapon_speed_lower</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_weapon_speed_lower_enable/" class="">mom_weapon_speed_lower_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_auto_make_stage/" class="">mom_zone_auto_make_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_checkpoint_draw_color/" class="">mom_zone_checkpoint_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_checkpoint_draw_mode/" class="">mom_zone_checkpoint_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_crosshair/" class="">mom_zone_crosshair</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_debug/" class="">mom_zone_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_draw_alpha_override_toggle/" class="">mom_zone_draw_alpha_override_toggle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_draw_faces_alpha_override/" class="">mom_zone_draw_faces_alpha_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_edit/" class="">mom_zone_edit</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_end_draw_color/" class="">mom_zone_end_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_end_draw_mode/" class="">mom_zone_end_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_grid/" class="">mom_zone_grid</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_ignorewarning/" class="">mom_zone_ignorewarning</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_outline_subdiv_count/" class="">mom_zone_outline_subdiv_count</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_outline_thickness/" class="">mom_zone_outline_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_stage_draw_color/" class="">mom_zone_stage_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_stage_draw_mode/" class="">mom_zone_stage_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_draw_color/" class="">mom_zone_start_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_draw_mode/" class="">mom_zone_start_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_limitspdmethod/" class="">mom_zone_start_limitspdmethod</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_maxleavespeed/" class="">mom_zone_start_maxleavespeed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_track/" class="">mom_zone_track</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_type/" class="">mom_zone_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_usenewmethod/" class="">mom_zone_usenewmethod</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_zonenum/" class="">mom_zone_zonenum</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/r_viewmodel_opacity/" class="">r_viewmodel_opacity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sleep_when_meeting_framerate/" class="">sleep_when_meeting_framerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_ambient/" class="">snd_volume_ambient</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_footsteps/" class="">snd_volume_footsteps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_menumusic/" class="">snd_volume_menumusic</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_music/" class="">snd_volume_music</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_physics/" class="">snd_volume_physics</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_ui/" class="">snd_volume_ui</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_weapon_overall/" class="">snd_volume_weapon_overall</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_weapon_player/" class="">snd_volume_weapon_player</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_airdecelerate/" class="">sv_airdecelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_airjump_delta/" class="">sv_airjump_delta</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_coyote_time/" class="">sv_coyote_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_aircontrol/" class="">sv_df_aircontrol</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_aircontrolpower/" class="">sv_df_aircontrolpower</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_airstrafeaccelerate/" class="">sv_df_airstrafeaccelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_noclipspeed_duck_multiplier/" class="">sv_noclipspeed_duck_multiplier</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_noclipspeed_sprint_multiplier/" class="">sv_noclipspeed_sprint_multiplier</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_lock/" class="">sv_slide_lock</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_speed_boost/" class="">sv_slide_speed_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_time/" class="">sv_slide_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_accel/" class="">sv_wallrun_accel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_anticipation/" class="">sv_wallrun_anticipation</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_boost/" class="">sv_wallrun_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_corner_stick_angle/" class="">sv_wallrun_corner_stick_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_feet_z/" class="">sv_wallrun_feet_z</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_inness/" class="">sv_wallrun_inness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_jump_boost/" class="">sv_wallrun_jump_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_jump_push/" class="">sv_wallrun_jump_push</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_look_delay/" class="">sv_wallrun_look_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_lookahead/" class="">sv_wallrun_lookahead</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_lookness/" class="">sv_wallrun_lookness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_max_rise/" class="">sv_wallrun_max_rise</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_min_rise/" class="">sv_wallrun_min_rise</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_outness/" class="">sv_wallrun_outness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_roll/" class="">sv_wallrun_roll</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_scramble_z/" class="">sv_wallrun_scramble_z</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_speed/" class="">sv_wallrun_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_stick_angle/" class="">sv_wallrun_stick_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_time/" class="">sv_wallrun_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_x/" class="">viewmodel_offset_x</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_y/" class="">viewmodel_offset_y</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_z/" class="">viewmodel_offset_z</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-14de23a5f6557a30a89685daa80b2a91" class="toggle"  />
+    <label for="section-14de23a5f6557a30a89685daa80b2a91" class="flex justify-between">
+      <a role="button" class="">Entities</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_collectibles/" class="">filter_momentum_collectibles</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_player_state/" class="">filter_momentum_player_state</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_progress/" class="">filter_momentum_progress</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_track_number/" class="">filter_momentum_track_number</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_velocity/" class="">filter_velocity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_bhop/" class="">func_bhop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_nogrenades/" class="">func_nogrenades</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_slick/" class="">func_slick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_slide/" class="">func_slide</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/mapbase_enhancements/" class="">mapbase_enhancements</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_generic_bomb/" class="">momentum_generic_bomb</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_pickup_ammo/" class="">momentum_pickup_ammo</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_powerup_damage_boost/" class="">momentum_powerup_damage_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_powerup_haste/" class="">momentum_powerup_haste</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_weapon_spawner/" class="">momentum_weapon_spawner</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_bounce_stickybombs/" class="">trigger_bounce_stickybombs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_catapult/" class="">trigger_catapult</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_limitmovement/" class="">trigger_momentum_limitmovement</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_progress/" class="">trigger_momentum_progress</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_promptinput/" class="">trigger_momentum_promptinput</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_push/" class="">trigger_push</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_setspeed/" class="">trigger_setspeed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_stick_explosive/" class="">trigger_stick_explosive</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_stickybomb_limit/" class="">trigger_stickybomb_limit</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_teleport/" class="">trigger_teleport</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_userinput/" class="">trigger_userinput</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_cancel/" class="">zone_timer_cancel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_checkpoint/" class="">zone_timer_checkpoint</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_stage/" class="">zone_timer_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_start/" class="">zone_timer_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_stop/" class="">zone_timer_stop</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-c5ab09ac7c308207c6322ee60dfc6442" class="toggle"  />
+    <label for="section-c5ab09ac7c308207c6322ee60dfc6442" class="flex justify-between">
+      <a role="button" class="">Angelscript (Strata Hammer)</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/anglescript/anglescript/" class="">Anglescript</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+  </ul>
+
+
+
+
+
+
+
+
+
+
+  
+<ul>
+  
+  <li>
+    <a href="/tags/"  >
+        Tags
+      </a>
+  </li>
+  
+  <li>
+    <a href="/categories/"  >
+        Categories
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://momentum-mod.org"  target="_blank" rel="noopener">
+        Main Site
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://github.com/momentum-mod"  target="_blank" rel="noopener">
+        Github
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://discord.gg/momentummod"  target="_blank" rel="noopener">
+        Discord
+      </a>
+  </li>
+  
+</ul>
+
+
+
+
+
+
+</nav>
+
+
+
+
+  <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
+
+
+ 
+      </div>
+    </aside>
+
+    <div class="book-page">
+      <header class="book-header">
+        
+  <div class="flex align-center justify-between">
+  <label for="menu-control">
+    <img src="/svg/menu.svg" class="book-icon" alt="Menu" />
+  </label>
+
+  <h3>Porting Goldsrc maps to Source</h3>
+
+  <label for="toc-control">
+    
+    <img src="/svg/toc.svg" class="book-icon" alt="Table of Contents" />
+    
+  </label>
+</div>
+
+
+  
+  <aside class="hidden clearfix">
+    
+  
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#before-you-start">Before you start</a></li>
+        <li><a href="#necessary-software">Necessary software</a>
+          <ul>
+            <li><a href="#hammer">Hammer++</a></li>
+            <li><a href="#jack">J.A.C.K.</a></li>
+            <li><a href="#vtfedit">VTFedit</a></li>
+          </ul>
+        </li>
+        <li><a href="#optional-software">Optional software</a>
+          <ul>
+            <li><a href="#slade">SLADE</a></li>
+            <li><a href="#compilepal">CompilePal</a></li>
+            <li><a href="#crowbar">Crowbar</a></li>
+            <li><a href="#goldsrc2source---map-fixer">GoldSrc2Source - Map Fixer</a></li>
+            <li><a href="#half-life-texture-tools">Half-Life Texture Tools</a></li>
+            <li><a href="#bsptexrm">BSPTexRM</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li><a href="#starting-the-port">Starting the port</a>
+      <ul>
+        <li><a href="#download-the-bsp-and-in-some-cases-the-wad">Download the .bsp and (in some cases) the .wad</a></li>
+        <li><a href="#obtaining-the-map-file">Obtaining the .map file</a>
+          <ul>
+            <li><a href="#what-decompiler-to-use">What decompiler to use?</a></li>
+            <li><a href="#half-life-unified-sdk-map-decompiler-husk-md">Half Life Unified SDK Map Decompiler (HUSK MD)</a></li>
+            <li><a href="#modified-bsp-converter-mbspc">Modified BSP Converter (MBSPC)</a></li>
+            <li><a href="#windows-bsp-convert-winbspc">Windows BSP Convert (WinBSPC)</a></li>
+            <li><a href="#bsp-viewer-bspv">BSP Viewer (BSPV)</a></li>
+            <li><a href="#bsp2map">BSP2MAP</a></li>
+            <li><a href="#decompiling-with-husk-md">Decompiling with HUSK MD</a></li>
+          </ul>
+        </li>
+        <li><a href="#converting-the-textures">Converting the textures</a>
+          <ul>
+            <li><a href="#converting-textures-with-vtfedit">Converting textures with VTFEdit</a></li>
+            <li><a href="#converting-texture-with-xwad">Converting texture with Xwad</a></li>
+          </ul>
+        </li>
+        <li><a href="#converting-map-to-vmf">Converting .map to .vmf</a></li>
+        <li><a href="#applying-textures-to-the-vmf">Applying textures to the .vmf</a></li>
+        <li><a href="#converting-entities">Converting entities</a>
+          <ul>
+            <li><a href="#func_illusionary">func_illusionary</a></li>
+            <li><a href="#func_wall">func_wall</a></li>
+            <li><a href="#light-light_environment">light, light_environment</a></li>
+            <li><a href="#light_spot">light_spot</a></li>
+            <li><a href="#trigger_push">trigger_push</a></li>
+            <li><a href="#trigger_teleport-info_teleport_destination">trigger_teleport, info_teleport_destination</a></li>
+            <li><a href="#info_player_start-info_player_teamspawn">info_player_start, info_player_teamspawn</a></li>
+            <li><a href="#func_water">func_water</a></li>
+            <li><a href="#i_t_g-info_tfgoal-health-ammo">i_t_g, info_tfgoal, health, ammo</a></li>
+            <li><a href="#env_sprite">env_sprite</a></li>
+            <li><a href="#func_rotating-func_door_rotating">func_rotating, func_door_rotating</a></li>
+            <li><a href="#ambient_generic">ambient_generic</a></li>
+            <li><a href="#models-and-props">models and props</a></li>
+          </ul>
+        </li>
+        <li><a href="#other-common-issues">Other common issues</a>
+          <ul>
+            <li><a href="#using-slade-to-fix-wad-files-for-vtfedit-conversion">Using SLADE to fix .wad files for VTFEdit conversion</a></li>
+            <li><a href="#vtfedit-grayed-out-convert-button">VTFEdit grayed out convert button</a></li>
+            <li><a href="#missing-clip-brushesinvisible-walls">Missing clip brushes/invisible walls</a></li>
+            <li><a href="#tiny-holes-in-geometry">Tiny holes in geometry</a></li>
+            <li><a href="#brushes-with-a-light-texture-used-for-texture-lights-look-too-dark">Brushes with a light texture used for texture lights look too dark</a></li>
+            <li><a href="#random-black-brush-faces">Random black brush faces</a></li>
+            <li><a href="#map-is-dark-or-otherwise-unlit">Map is dark or otherwise unlit</a></li>
+            <li><a href="#blue-outlines-on-semi-transparent-textures">Blue outlines on semi-transparent textures</a></li>
+            <li><a href="#excessive-compile-time">Excessive compile time</a></li>
+          </ul>
+        </li>
+        <li><a href="#finishing-up">Finishing up</a></li>
+      </ul>
+    </li>
+    <li><a href="#credits">Credits</a></li>
+  </ul>
+</nav>
+
+
+
+  </aside>
+  
+ 
+      </header>
+
+      
+
+	
+
+
+	
+
+
+
+	<h1 class="page-title">Porting Goldsrc maps to Source</h1>
+
+	<div class="horizontal-separator"></div>
+
+	
+
+
+      
+  <article class="markdown book-article"><h2 id="before-you-start">
+  Before you start
+  <a class="anchor" href="#before-you-start">#</a>
+</h2>
+<p>Porting maps from Goldsrc to Source is not easy. Depending on the complexity of the map, be prepared to invest anywhere from 3 to 50+ hours into a single port. Prior experience with Valve&rsquo;s Hammer Editor is helpful, however porting maps is entirely doable without ever having used Hammer before.</p>
+<p>This guide was primarily written in July of 2025. There is a small number of people who occasionally work on tools for the GoldSrc porting process, so depending on when you are reading this there may be some new ways to make the process easier. Search the web or ask in the Momentum Mod discord and you might find something useful.</p>
+<h2 id="necessary-software">
+  Necessary software
+  <a class="anchor" href="#necessary-software">#</a>
+</h2>
+<h3 id="hammer">
+  Hammer++
+  <a class="anchor" href="#hammer">#</a>
+</h3>
+<p>Download: <a href="https://ficool2.github.io/HammerPlusPlus-Website/">https://ficool2.github.io/HammerPlusPlus-Website/</a> <!-- raw HTML omitted -->
+While technically any version of Source Hammer can be used, Hammer++ is recommended as it offers tools to speed up the porting process (e.g. brush merging, names of entities in the entity report).</p>
+<h3 id="jack">
+  J.A.C.K.
+  <a class="anchor" href="#jack">#</a>
+</h3>
+<p>Download: <a href="http://jack.hlfx.ru/en/features.html">http://jack.hlfx.ru/en/features.html</a> <!-- raw HTML omitted -->
+J.A.C.K. is an alternative to GoldSrc Hammer with new features and abilities. You likely will not need these, but J.A.C.K. is still preferred over default GoldSrc Hammer as J.A.C.K. is able to open .map files that default GoldSrc Hammer cannot.</p>
+<h3 id="vtfedit">
+  VTFedit
+  <a class="anchor" href="#vtfedit">#</a>
+</h3>
+<p>Download: <a href="https://github.com/NeilJed/VTFLib">https://github.com/NeilJed/VTFLib</a> <!-- raw HTML omitted -->
+VTFedit is a texture editing program that is generally useful for Source mapping. This is the primary tool for converting GoldSrc textures into a format compatible with Source.</p>
+<blockquote class="book-hint info">
+  Make sure you are using version 1.3.3 or older of VTFedit! While no longer maintained by its original author, newer forks of VTFedit have removed to ability the convert .wad files.
+</blockquote>
+
+<h2 id="optional-software">
+  Optional software
+  <a class="anchor" href="#optional-software">#</a>
+</h2>
+<h3 id="slade">
+  SLADE
+  <a class="anchor" href="#slade">#</a>
+</h3>
+<p>Download: <a href="https://slade.mancubus.net/index.php?page=downloads">https://slade.mancubus.net/index.php?page=downloads</a> <!-- raw HTML omitted -->
+SLADE is a software primarily used for DOOM modding, but it is useful for porting as it lets you remove individual textures from a .wad file. This is important as occasionally when attempting to convert a .wad file the conversion will stall on a certain texture. If this happens SLADE allows you to remove the problematic texture.</p>
+<h3 id="compilepal">
+  CompilePal
+  <a class="anchor" href="#compilepal">#</a>
+</h3>
+<p>Download: <a href="https://github.com/ruarai/CompilePal/releases">https://github.com/ruarai/CompilePal/releases</a> <!-- raw HTML omitted -->
+While not necessary for porting, if you are new to Source mapping this is the best way to compile your .vmf files into playable maps. Compiling through CompilePal allows you to keep working on the .vmf file while compiling, and this tool also automatically handles packing textures, models, and other custom content the map uses.</p>
+<h3 id="crowbar">
+  Crowbar
+  <a class="anchor" href="#crowbar">#</a>
+</h3>
+<p>Download: <a href="https://steamcommunity.com/groups/CrowbarTool">https://steamcommunity.com/groups/CrowbarTool</a> <!-- raw HTML omitted -->
+Crowbar is a convenient tool to compile, decompile, and view Source and GoldSrc models. You only need this software if you will be porting any models with your map.</p>
+<h3 id="goldsrc2source---map-fixer">
+  GoldSrc2Source - Map Fixer
+  <a class="anchor" href="#goldsrc2source---map-fixer">#</a>
+</h3>
+<p>Download: <a href="https://www.moddb.com/games/half-life-source/downloads/goldsrc2source-map-fixer">https://www.moddb.com/games/half-life-source/downloads/goldsrc2source-map-fixer</a> <!-- raw HTML omitted -->
+A mapping tool that you can use to automatically fix certain issues that arise in the porting process. It is capable of adjusting textures, updating Spawnflags, and replacing old GoldSrc mapping logic with Source&rsquo;s new I/O connections logic. Read the download page for more information. Unfortunately this program is not perfect, and some of its &ldquo;fixes&rdquo; do not actually help you finish porting a map.</p>
+<h3 id="half-life-texture-tools">
+  Half-Life Texture Tools
+  <a class="anchor" href="#half-life-texture-tools">#</a>
+</h3>
+<p>Download: <a href="https://github.com/yuraj11/HL-Texture-Tools/releases">https://github.com/yuraj11/HL-Texture-Tools/releases</a> <!-- raw HTML omitted -->
+This software allows you to preview the textures contained in a .wad file. If you do not use HUSK MD this software is capable of extracting .wad files packed into a .bsp file.</p>
+<h3 id="bsptexrm">
+  BSPTexRM
+  <a class="anchor" href="#bsptexrm">#</a>
+</h3>
+<p>Download: <a href="https://github.com/Litude/BSPTexRM/releases/tag/v1.0">https://github.com/Litude/BSPTexRM/releases/tag/v1.0</a> <!-- raw HTML omitted -->
+This tool removes the bitmap entries from the textures lump of a map. The texture entries themselves are preserved. It is very unlikely you will need this tool. In rare circumstances however running a .bsp through this tool can be the difference in whether or not it will decompile.</p>
+<h1 id="starting-the-port">
+  Starting the port
+  <a class="anchor" href="#starting-the-port">#</a>
+</h1>
+<h2 id="download-the-bsp-and-in-some-cases-the-wad">
+  Download the .bsp and (in some cases) the .wad
+  <a class="anchor" href="#download-the-bsp-and-in-some-cases-the-wad">#</a>
+</h2>
+<p>If you do not already have a map in mind, here are some websites with thousands of GoldSrc skill maps to look through:</p>
+<ul>
+<li><a href="https://www.tfcrefugees.com/downloads/categories/skill.3/">TFC Refugees Forum</a></li>
+<li><a href="https://hlkz.sourceruns.org/maps">Source Runs</a></li>
+<li><a href="https://tfcmaps.net/">TFC Maps Archive</a></li>
+</ul>
+<p>Maps downloaded from the above sites come as a .zip archive with several different files inside. The .bsp file is the map itself. Usually custom textures will be packed into the .bsp, but sometimes they will be included in the .zip file separately as one or multiple .wad files. These are the two types of files you need to start porting, but save any other files inside the .zip archive.</p>
+<p>The other files in the .zip are custom sounds, skybox, models, etc. and will be used later in the porting process. Additionally there is often a .txt file by the map&rsquo;s author providing a description of the map.</p>
+<h2 id="obtaining-the-map-file">
+  Obtaining the .map file
+  <a class="anchor" href="#obtaining-the-map-file">#</a>
+</h2>
+<p>You will need the .map or .rmf file for the map you wish to port to Source. It is much easier if the map&rsquo;s author can give you the original .map or .rmf file. Assuming you cannot acquire the original file proceed to the next step.</p>
+<h3 id="what-decompiler-to-use">
+  What decompiler to use?
+  <a class="anchor" href="#what-decompiler-to-use">#</a>
+</h3>
+<p>There are five decompilers available for GoldSrc maps. They are listed from best to worst as follows:</p>
+<ul>
+<li><a href="https://github.com/SamVanheer/halflife-unified-sdk">Half Life Unified SDK Map Decompiler (HUSK MD)</a></li>
+<li><a href="https://gamebanana.com/tools/6565">Modified BSP Converter (MBSPC)</a></li>
+<li><a href="https://gamebanana.com/tools/5030">Windows BSP Converter (WinBSPC)</a></li>
+<li><a href="https://nemstools.github.io/subpages/Comments/BSP_Viewer.html#p83">BSP Viewer (BSPV)</a></li>
+<li><a href="https://gamebanana.com/tools/4782">BSP2MAP</a></li>
+</ul>
+<p>Goldsrc does not store original brush geometry in its .bsp files like Source does, and as a result decompiles will be messy. The geometry will be generated with an excessive amount of brushes in a way that no human would ever make.</p>
+<p>The two methods of decompilation can be described as &ldquo;Tree-Based&rdquo; and &ldquo;Face-To-Brush&rdquo;. Tree-Based decompiles or the &ldquo;cube&rdquo; generate map files that appear as if the map geometry is carved out of the center of a cube. While not easy to work with when trying to modify the geometry of a decompiled map, the Tree-Based method is the better of the two. This is primarily due to how this method prevents leaks.</p>
+<p>Face-To-Brush decompilation converts every single brush face into its own separate 1 unit thick brush. This method is the worse of the two due to the following reasons:</p>
+<ul>
+<li>Texture z-fighting on every convex corner</li>
+<li>Dozens of leaks</li>
+<li>Generated map files typically exceed the Hammer brush limit<!-- raw HTML omitted --></li>
+</ul>
+<p>In almost every case a Tree-Based decompile is better to work with.</p>
+<p>More information on this is available on the release page of HUSK MD.</p>
+<h3 id="half-life-unified-sdk-map-decompiler-husk-md">
+  Half Life Unified SDK Map Decompiler (HUSK MD)
+  <a class="anchor" href="#half-life-unified-sdk-map-decompiler-husk-md">#</a>
+</h3>
+<p>Download: <a href="https://github.com/SamVanheer/HalfLife.UnifiedSdk.MapDecompiler">https://github.com/SamVanheer/HalfLife.UnifiedSdk.MapDecompiler</a></p>
+<blockquote class="book-hint info">
+  This is by far the best decompiler to use.
+It cannot be reiterated enough that any attempts at porting GoldSrc content should start with this decompiler. The majority of other information available on GoldSrc map porting is outdated. Old guides will typically point to WinBSPC or BSP2MAP, but these tools are functionally obsolete.
+</blockquote>
+
+<p>This decompiler has the following advantages over the other options:</p>
+<ul>
+<li>Offers both Tree-Based and Face-To-Brush decompiles</li>
+<li>In active development</li>
+<li>Modern GUI</li>
+<li>Rarely if ever crashes when attempting to decompile</li>
+<li>Customizable decompile options</li>
+<li>Can automatically extract embedded textures</li>
+</ul>
+<h3 id="modified-bsp-converter-mbspc">
+  Modified BSP Converter (MBSPC)
+  <a class="anchor" href="#modified-bsp-converter-mbspc">#</a>
+</h3>
+<p>Download: <a href="https://gamebanana.com/tools/6565">https://gamebanana.com/tools/6565</a><br>
+While lacking some of the features of HUSK MD, MBSPC is still serviceable. Decompiles with this tool give similar results to those of HUSK MD.
+The pros and cons of this decompiler are as follows:</p>
+<ul>
+<li>Exclusively Tree-Based decompiles</li>
+<li>Last updated in 2012</li>
+<li>No GUI, command line only</li>
+<li>Rarely if ever crashes when attempting to decompile</li>
+<li>Customizable decompile options</li>
+<li>Does not automatically extract embedded textures</li>
+</ul>
+<h3 id="windows-bsp-convert-winbspc">
+  Windows BSP Convert (WinBSPC)
+  <a class="anchor" href="#windows-bsp-convert-winbspc">#</a>
+</h3>
+<p>Download: <a href="https://gamebanana.com/tools/download/5030">https://gamebanana.com/tools/download/5030</a><br>
+The original Tree-Based decompiler for GoldSrc. Functionally obsolete with the existence of MBSPC and HUSK MD.
+The pros and cons of this decompiler are as follows:</p>
+<ul>
+<li>Exclusively Tree-Based decompiles</li>
+<li>Has not been updated since the early 2000s</li>
+<li>Has a GUI</li>
+<li>Prone to crashing and failing to decompile maps</li>
+<li>Customizable decompile options</li>
+<li>Does not automatically extract embedded textures</li>
+</ul>
+<h3 id="bsp-viewer-bspv">
+  BSP Viewer (BSPV)
+  <a class="anchor" href="#bsp-viewer-bspv">#</a>
+</h3>
+<p>Download: <a href="https://nemstools.github.io/pages/BSP_Viewer-Download.html">https://nemstools.github.io/pages/BSP_Viewer-Download.html</a><br>
+The precursor to Crafty, both these programs are stand alone tools that are capable of loading and viewing BSPs without having any game open. BSPV is capable of Face-To-Brush decompiles, but this feature was removed in Crafty.<br>
+The pros and cons of this decompiler are as follows:</p>
+<ul>
+<li>Exclusively Face-To-Brush decompiles</li>
+<li>Has not been updated since the early 2000s</li>
+<li>Has a GUI</li>
+<li>Rarely if ever crashes when attempting to decompile</li>
+<li>Decompiles are almost always thousands of brushes over Hammer&rsquo;s limit</li>
+<li>Prone to generating <a href="static/images/goldsrc_to_source_guide/hammer_spaghetti.png">spaghetti</a></li>
+<li>Limited decompile customization options</li>
+<li>Does not automatically extract embedded textures</li>
+</ul>
+<h3 id="bsp2map">
+  BSP2MAP
+  <a class="anchor" href="#bsp2map">#</a>
+</h3>
+<p>Download: <a href="https://www.moddb.com/games/half-life/downloads/bsp2map1">https://www.moddb.com/games/half-life/downloads/bsp2map1</a><br>
+The original GoldSrc decompiler. This tool really should never be used at this point as BSPV and HUSK MD provide better results for Face-To-Brush decompilation.<br>
+The pros and cons of this decompiler are as follows:</p>
+<ul>
+<li>Exclusively Face-To-Brush decompiles</li>
+<li>Has not been updated since the early 2000s</li>
+<li>Command line only, no GUI</li>
+<li>Decompiles are almost always thousands of brushes over Hammer&rsquo;s limit</li>
+<li>Does not typically crash when decompiling</li>
+<li>Prone to generating <a href="static/images/goldsrc_to_source_guide/hammer_spaghetti.png">spaghetti</a></li>
+<li>Limited decompile customization options</li>
+<li>Can extract embedded textures</li>
+</ul>
+<h3 id="decompiling-with-husk-md">
+  Decompiling with HUSK MD
+  <a class="anchor" href="#decompiling-with-husk-md">#</a>
+</h3>
+<p><blockquote class="book-hint info">
+  This guide will only cover decompiling with HUSK MD. If you are intentionally using any of the other decompilers you must have a good reason and thus know what you are doing.
+</blockquote>
+
+After downloading the program, open MapDecompilerGUI.exe in the HalfLife.UnifiedSdk.MapDecompiler folder. You can configure the options to your liking if you know what you are doing, otherwise the settings in the image below are recommended.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/husk_md_decompile_settings.PNG" alt="husk_md_decompile_settings">
+</p><p>With the settings configured go to the File menu in the top left and select Convert. Pick the map you want to decompile and the conversion will begin. When the program finishes, a .map file will be generated along with a .wad file containing any packed custom textures.</p>
+<h2 id="converting-the-textures">
+  Converting the textures
+  <a class="anchor" href="#converting-the-textures">#</a>
+</h2>
+<p>Now you will need to collect all the .wad files your map uses textures from. You should have all the textures your map uses either from the .wad file generated by HUSK MD or from the downloaded map&rsquo;s .zip file.</p>
+<p>If you find yourself missing any additional textures they are likely Valve textures from Half-Life or Team Fortress Classic. The proper way to acquire these textures is to locate halflife.wad, tfc.wad, and tfc2.wad. These .wad files can be found in Steam/SteamApps/Common/Half-Life/valve and Steam/SteamApps/Common/Half-Life/tfc respectively. These 3 .wad files are not comprehensive; you may need textures from one of the other Valve .wad files. Additional Valve .wad files are found in the abovementioned file paths. <!-- raw HTML omitted --></p>
+<p>With all of your .wad files collected, they will need to be converted into .vtf and .vmt files to be usable in Source. The easiest way to convert these textures is with VTFEdit.</p>
+<h3 id="converting-textures-with-vtfedit">
+  Converting textures with VTFEdit
+  <a class="anchor" href="#converting-textures-with-vtfedit">#</a>
+</h3>
+<p>Make sure you have the right version of VTFEdit installed, and then navigate to Tools -&gt; Convert WAD File.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/vtfedit_convert_wad.png" alt="vtfedit_convert_wad">
+</p><p>In the newly opened window, start by clicking the &ldquo;Options&rdquo; button in the bottom left.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/vtfedit_convert_wad_menu.PNG" alt="vtfedit_convert_wad_menu">
+</p><p>Under &ldquo;General&rdquo; find the &ldquo;Resize&rdquo; section. Here find &ldquo;Resize Method&rdquo; and change it to &ldquo;Biggest Power Of 2&rdquo;. Source requires the dimensions of textures to be powers of 2; GoldSrc does not have this requirement. Of the three choices for this setting &ldquo;Biggest Power Of 2&rdquo; usually gives the best results.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/vtfedit_wad_conversion_options.png" alt="vtfedit_wad_conversion_options">
+</p><p>Now exit the options menu and select a .wad file to be converted as well as a relevant folder for the output. Make sure &ldquo;Create VMT Files&rdquo; is checked as creating them manually is quite tedious. Because you are having VTFEdit automatically generate the .vmt files for your textures, make sure the output folder you are using is a working materials directory you can use with Hammer. If you generate .vmt files and then move them all to a different folder the .vmt files will be referencing the previous file path, so Hammer will not find them.</p>
+<p>Furthermore all of the .vmt files generated will not preserve any of the properties of the original textures in the .wad file. In other words something like a glass texture will not be transparent without designating it as such manually in its .vmt file.</p>
+<blockquote class="book-hint info">
+  Expect to encounter issues during this proccess. If you are having issue with VTFEdit while converting textures refer to the relevant sections under &ldquo;Common issues&rdquo; at the bottom of this guide.
+</blockquote>
+
+<p>Now is also a good time to convert your skybox textures. Custom skyboxes will be in the .zip file of the downloaded map. Default skyboxes are in Steam/SteamApps/Common/Half-Life/valve/gfx/env and Steam/SteamApps/Common/Half-Life/tfc/gfx/env for Half-life and Team Fortress Classic respectively. Find the 6 .tga files that correspond to a skybox and put them all in a folder somewhere.</p>
+<p>Now in VTFEDit navigate to Tools -&gt; Convert Folder and fill out the relevant information in the window that opens. The resulting .vmt files will need to be edited accordingly to work as a skybox in Source. This is process is the same as setting up any other custom skybox for Source.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/vtfedit_convert_folder_menu.PNG" alt="vtfedit_convert_folder_menu">
+</p><h3 id="converting-texture-with-xwad">
+  Converting texture with Xwad
+  <a class="anchor" href="#converting-texture-with-xwad">#</a>
+</h3>
+<p>If you do not want to download VTFEdit, this process can also be done through a program called Xwad. Xwad is a command line application that is part of the Source SDK on Steam(Not 2007 nor 2013). It is found in the bin folder where other development tools are stored. You will need to either create a .bat file or use a terminal to interface with this program.</p>
+<p>You will want to use the parameters -BaseDir (location of the game&rsquo;s folder where gameinfo.txt is stored) -WadFile (location of the .wad file) and -vtex (automatically calls vtex to convert the created .tga files into .vtf files). The combined arguments should look something like this:</p>
+<p><code>xwad.exe -BaseDir [path to gameinfo.txt] -WadFile [path to .wad file] -vtex</code></p>
+<p>Once all your textures are converted, make sure they are in the materials folder of the game you are working with. Ensure your .vmt files reference the correct file paths too.</p>
+<h2 id="converting-map-to-vmf">
+  Converting .map to .vmf
+  <a class="anchor" href="#converting-map-to-vmf">#</a>
+</h2>
+<p>Make sure you have J.A.C.K. installed. When first setting up J.A.C.K., you will be prompted to fill out install locations of GoldSrc game(s). You do not need to fill this out. The program can still convert the files without this part of setup.</p>
+<p>When setup, open J.A.C.K. and either click Tools -&gt; Options, or press F2 in order to bring up the settings menu. In the &ldquo;Game Profiles&rdquo; tab, make sure that the map type is set to &ldquo;Half-Life / TFC&rdquo; before trying to open the .map file, otherwise the map may fail to load.</p>
+<p style="text-align: center;">
+	<img src="/images/goldsrc_to_source_guide/SETTINGS_PANEL.png" alt="SETTINGS PANEL">
+</p><p>Now click File -&gt; Open, and open the .map file you are converting. Once it has loaded, there may be invalid solids that stretch to infinity. Delete these now, you will need to remake them later. Finally click File -&gt; Save As&hellip; and save as a &ldquo;Half-Life VMF&rdquo;.</p>
+<h2 id="applying-textures-to-the-vmf">
+  Applying textures to the .vmf
+  <a class="anchor" href="#applying-textures-to-the-vmf">#</a>
+</h2>
+<p>When you open the .vmf file you will see every brush is missing its texture. This is expected and a routine part of the porting process. There are two methods you can use to automatically apply all your textures to the relevant faces.</p>
+<p>The first method is to open the .vmf file in any stock version of Hammer 4.x (HL2, TF2, CSS, etc.). Now navigate to File -&gt; Convert WAD to VMT as shown in the image. This operation will scan your materials folder and apply textures to any faces with a matching name. This process goes through your materials folder alphabetically. If you have two textures that share the same name but in different folders, this process will apply the texture from the folder that comes first alphabetically.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/convert_wad_to_vmt.PNG" alt="convert_wad_to_vmt">
+</p><p>Alternatively you can use the optional software GoldSrc2Source for this step. Before running your .vmf file through this program read through each of the options and determine which you would like to use. Generally if you are using this program you want every setting enabled. Hover over the options to read more about them.</p>
+<p>Select &ldquo;Find VMF&rdquo; to open your .vmf file. Next hit &ldquo;Repair&rdquo; and the tool will generate a new .vmf file called mapname_r in the same place as the original file you used. Make sure you remove this suffix from the name of the finalized port. As mentioned in the introduction to this tool, it is not perfect. Do not expect it to fix every problem with your port.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/GLDSRC_2_SRC_PARAMETERS.png" alt="GOLDSRC2SOURCE PARAMETERS">
+</p><p>Regardless of method, once the textures are applied some of them will not be aligned correctly. This is due to both the textures new dimensions as well as the strange way some brushes are made by the decompiler. You will have to go through the map checking and fixing all of these textures.</p>
+<h2 id="converting-entities">
+  Converting entities
+  <a class="anchor" href="#converting-entities">#</a>
+</h2>
+<p>Now that you have a textured .vmf file you need to fix almost if not all of the entities in the map. Your converted GoldSrc entities will have incorrect or invalid key values and in some cases need to be changed to a completely different entity. This guide will not list every possible entity and its fix. Consult the relevant <a href="https://developer.valvesoftware.com/wiki/Main_Page">Valve Developer Wiki</a> page for the GoldSrc and Source entities you are trying to fix.</p>
+<h3 id="func_illusionary">
+  func_illusionary
+  <a class="anchor" href="#func_illusionary">#</a>
+</h3>
+<p>The only problem you should encounter with func_illusionary is that they will appear pitch black in-game. This is due to the FX Color being set to &ldquo;0 0 0&rdquo; after porting. Change this key value to &ldquo;255 255 255&rdquo; to fix this. If the entitiy was intended to be tinted a certain color, that value should be preserved properly.</p>
+<h3 id="func_wall">
+  func_wall
+  <a class="anchor" href="#func_wall">#</a>
+</h3>
+<p>Similar to func_illusionary, func_wall will appear black if you do not change the FX Color to &ldquo;255 255 255&rdquo;. Additionally some maps used func_wall entities with their FX Amount set to 0 for invisible walls. These should be replaced with regular brushes that use the tools texture, toolsinvisible, or in some cases a clip brush (toolsplayerclip or toolsclip).</p>
+<h3 id="light-light_environment">
+  light, light_environment
+  <a class="anchor" href="#light-light_environment">#</a>
+</h3>
+<p>The brightness values used for GoldSrc will not give you the same result in Source. In general you will need to substantially increase the brightness of every light. Additionally, white lights will be exported as having RGB values of &ldquo;255 255 128&rdquo;. While a select few maps have actually intended to use this yellow color for its lights, in almost every case the original light was white. Change the RGB values to &ldquo;255 255 255&rdquo; to restore the original white lighting.</p>
+<p>The light_environment will also have a similar problem with its color. If you see a light_environment with RGB values of &ldquo;255 255 128&rdquo; you almost always should change them to &ldquo;255 255 255&rdquo;. The brightness of the light_environment is also going to be too low for both the &ldquo;Brightness&rdquo; and &ldquo;Ambient&rdquo; fields. Furthermore, the angle of the sun will be listed an as invalid key value. Delete this key value and use this number in the &ldquo;Pitch&rdquo; field.</p>
+<p>Some maps also used a light_spot pointing at a target instead of a light_environment. This setup should be deleted, and the properties of the light_spot should be applied to a light_environment.</p>
+<h3 id="light_spot">
+  light_spot
+  <a class="anchor" href="#light_spot">#</a>
+</h3>
+<p>This entity changed between GoldSrc and Source. Inspecting the ported entity will show numerous invalid key values that will need to be converted to the relevant Source equivalents. This entity also suffers from the same color and brightness issues mentioned above for regular lights. Again, consult the relevant <a href="https://developer.valvesoftware.com/wiki/Main_Page">Valve Developer Wiki</a> pages if you are struggling to fix and update these key values.</p>
+<h3 id="trigger_push">
+  trigger_push
+  <a class="anchor" href="#trigger_push">#</a>
+</h3>
+<p>In general you will want to replace all trigger_push entities with either <a href="/entity/trigger_catapult/">trigger_catapult</a> or <a href="/entity/trigger_setspeed/">trigger_setspeed</a>, because trigger_push entities are not very consistent. The amount of speed they ultimately give the player passing through can be a bit random.</p>
+<p>Regardless of which entity you end up using, ported trigger_push entities will have an &ldquo;angles&rdquo; key value that rotates the brush. The value used here is supposed to be used as the push/launch direction. The angles key value will need to be removed completely so the brush itself is not rotated.</p>
+<p>Finally, verify that the relevant flags are set for the entity. Typically these are &ldquo;Clients&rdquo; or &ldquo;Everything&rdquo; depending on the game mode.</p>
+<h3 id="trigger_teleport-info_teleport_destination">
+  trigger_teleport, info_teleport_destination
+  <a class="anchor" href="#trigger_teleport-info_teleport_destination">#</a>
+</h3>
+<p>The only necessary fix for trigger_teleport entities is to set the &ldquo;Clients&rdquo; flag. Momentum Mod also provides additional functionality for <a href="/entity/trigger_teleport/">trigger_teleport</a> entities such as resetting velocity on teleport. Properly configuring these new settings can improve a map&rsquo;s gameplay experience.</p>
+<p>Consider modernizing the info_teleport_destinations on the map you are porting. Often older maps placed their info_teleport_destination entities high up and far away from the start of a level mainly to prevent players from telehopping and flying off the edge after failing. This is no longer a concern in Momentum Mod. Modern maps will place info_teleport_destination entities 1 unit above the floor, and somewhere between 32 and 320 units before the start of a level.</p>
+<h3 id="info_player_start-info_player_teamspawn">
+  info_player_start, info_player_teamspawn
+  <a class="anchor" href="#info_player_start-info_player_teamspawn">#</a>
+</h3>
+<p>Momentum Mod will use info_player_start—or if not found info_player_teamspawn—to set the player&rsquo;s spawn. Delete any extra instances of these entities so that only one of either remains in your map.</p>
+<h3 id="func_water">
+  func_water
+  <a class="anchor" href="#func_water">#</a>
+</h3>
+<p>Any instances of func_water entities should be deleted and replaced with Source water. For maps with multiple heights of water in one visible set, use a water texture that does not have reflections. The Half-Life 2 texture, &ldquo;nature/water_canals03_dx70&rdquo; is a good replacement in many scenarios, but searching &ldquo;dx70&rdquo; in the Hammer texture browser will show some more options.</p>
+<h3 id="i_t_g-info_tfgoal-health-ammo">
+  i_t_g, info_tfgoal, health, ammo
+  <a class="anchor" href="#i_t_g-info_tfgoal-health-ammo">#</a>
+</h3>
+<p>GoldSrc uses these entities to give players extra health and ammo. These entities will need to be deleted and potentially replaced. Momentum Mod uses its own ammo system via trigger_multiple entities and player I/O. See the <a href="/guide/mapping/ammo_system/">Ammo System</a> page for more information. Before you replicate the map&rsquo;s original limited health/ammo consider if it actually is necessary in the first place. Some old maps have limited health/ammo, yet the restriction has no impact on gameplay. Some mappers only used limited health/ammo because they did not know how to make the entire map have unlimited health/ammo.</p>
+<h3 id="env_sprite">
+  env_sprite
+  <a class="anchor" href="#env_sprite">#</a>
+</h3>
+<p>This entity also needs its FX Color set to &ldquo;255 255 255&rdquo; if it was originally &ldquo;0 0 0&rdquo;. Furthermore, the sprite textures used will need to be ported or swapped to similar looking one. In order to port sprite files you will need to use Xwad. Refer back to the &ldquo;Converting the Textures&rdquo; section for more information on Xwad. The command you are looking to execute with Xwad should look something like this.</p>
+<p><code>xwad.exe -BaseDir [path to gameinfo.txt] -SprFile &quot;C:\Program Files (x86)\Steam\SteamApps\common\Half-Life\tfc\sprites\spritename.spr&quot;</code></p>
+<p>Some sprite files may not convert perfectly and will require manually editing the texture itself. Once you have the texture use it like you would any other custom sprite texture. A reminder that by default Hammer hides sprite files when browsing for textures. Either edit the .fgd file to make them show up or manually enter the name of the file into the relevant key value of the env_sprite. In other words manually fill in the &ldquo;Sprite Name&rdquo; key value with <code>sprites/my_sprite.vmt</code></p>
+<h3 id="func_rotating-func_door_rotating">
+  func_rotating, func_door_rotating
+  <a class="anchor" href="#func_rotating-func_door_rotating">#</a>
+</h3>
+<p>These entities will be accompanied with a green cube using the &ldquo;origin&rdquo; texture on every face as seen in the image below. In GoldSrc this was used to designate the point of rotation. This should be removed as this is now handled in the entity&rsquo;s key values. Make sure to remove any other invalid key values and change the Source equivalent key values to recreate the original behavior of the object.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/goldsrc_port_origin_brush_for_rotating_entities.PNG" alt="goldsrc_port_origin_brush_for_rotating_entities">
+</p><h3 id="ambient_generic">
+  ambient_generic
+  <a class="anchor" href="#ambient_generic">#</a>
+</h3>
+<p>GoldSrc sounds usually are compatible with Source without any modification. Setup any GoldSrc sound like you would any other custom sound to use in your map.</p>
+<h3 id="models-and-props">
+  models and props
+  <a class="anchor" href="#models-and-props">#</a>
+</h3>
+<p>Models in GoldSrc do not work in Source by default. They will need to be decompiled, edited, and recompiled to be used in your map. See the below guide from the Crowbar Steam Group for instructions on porting models, as well as solutions to common problems with the process.</p>
+<p><a href="https://steamcommunity.com/groups/CrowbarTool/discussions/0/412449508284102796/">Tutorial: Porting GoldSource models to Source Engine using Crowbar for Dummies and Newbies</a></p>
+<h2 id="other-common-issues">
+  Other common issues
+  <a class="anchor" href="#other-common-issues">#</a>
+</h2>
+<h3 id="using-slade-to-fix-wad-files-for-vtfedit-conversion">
+  Using SLADE to fix .wad files for VTFEdit conversion
+  <a class="anchor" href="#using-slade-to-fix-wad-files-for-vtfedit-conversion">#</a>
+</h3>
+<p>Occasionally VTFEdit will stall on or fail to convert certain textures in a .wad file preventing the operation from finishing. If this happens the .wad file must be edited to remove the offending texture. This can be done with SLADE.</p>
+<p>Install SLADE and Open the troublesome .wad file.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/slade_file_open.png" alt="slade_file_open">
+</p><p>Read the output log of VTFEdit to find the texture causing issues; it is likely the last texture named. Select and delete this texture in SLADE and then save the .wad file. Repeat this process if VTFEdit stalls during the conversion again. In the image below the &ldquo;NULL&rdquo; texture cannot be converted, so it is selected for deletion.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/slade_wad_edit.png" alt="slade_wad_edit">
+</p><p>The conversion of large wad .files in particular is prone to stalling. To remedy this, after the first stall in the conversion process note the last texture converted. Open the .wad file in SLADE. Now delete from the .wad file every texture that has already been converted. Save the .wad file and then continue the conversion. Repeat this process until you have all of the textures converted.</p>
+<h3 id="vtfedit-grayed-out-convert-button">
+  VTFEdit grayed out convert button
+  <a class="anchor" href="#vtfedit-grayed-out-convert-button">#</a>
+</h3>
+<p>Sometimes the Convert button in VTFEdit is grayed out despite the sections for both the .wad file and output folder being filled out. If you just opened VTFEdit, first try reselecting both the .wad file and output folder. Otherwise this problem is likely occurring because of either the special characters used in one of the specified file paths, or potentially one of the file paths is too long. Try placing the .wad file somewhere with a short, simple file path (e.g. root directory, desktop) and specifying a similarly simple file path for the output folder.</p>
+<h3 id="missing-clip-brushesinvisible-walls">
+  Missing clip brushes/invisible walls
+  <a class="anchor" href="#missing-clip-brushesinvisible-walls">#</a>
+</h3>
+<p>The decompilers are not capable of exporting clip brushes. You will have to go through the original map in-game and find where these should be to recreate them. This is easier if you are already familiar with the map and its game mode. As mentioned previously in this guide, any func_wall entities being used as invisible walls should be replaced with world geometry using either of the toolsinvisible, toolsclip, or toolsplayerclip textures.</p>
+<h3 id="tiny-holes-in-geometry">
+  Tiny holes in geometry
+  <a class="anchor" href="#tiny-holes-in-geometry">#</a>
+</h3>
+<p>The decompilers will often make tiny 1 unit or smaller holes in surfaces around or in complex geometry. Wherever you see a hole into the skybox/void you will have to remake the brush.</p>
+<h3 id="brushes-with-a-light-texture-used-for-texture-lights-look-too-dark">
+  Brushes with a light texture used for texture lights look too dark
+  <a class="anchor" href="#brushes-with-a-light-texture-used-for-texture-lights-look-too-dark">#</a>
+</h3>
+<p>If you are using a texture for a texture light that you want to appear bright and lit up you should use the &ldquo;UnlitGeneric&rdquo; pixel shader in the texture&rsquo;s .vmt file. Below is an example.</p>
+<pre tabindex="0"><code>&#34;UnlitGeneric&#34;
+{
+	&#34;$basetexture&#34; &#34;tfc/~LIGHT3D&#34;
+} 
+</code></pre><h3 id="random-black-brush-faces">
+  Random black brush faces
+  <a class="anchor" href="#random-black-brush-faces">#</a>
+</h3>
+<p>In any map with angled geometry you will likely find some faces of world geometry are black, while the rest of the surroundings are properly lit. An example of this scenario is shown in the image below. Note how the sand texture turns to black.</p>
+<p>When this occurs start by remaking the problematic brush ensuring all of its vertices are on grid. If this does not fix the issue do the same for any other nearby complex geometry. In general if you find a brush with a dimension that is not a whole number (e.g. 63.845), you should remake that brush.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/goldsrc_port_bad_lighting_on_brush_face.PNG" alt="goldsrc_port_bad_lighting_on_brush_face">
+</p><h3 id="map-is-dark-or-otherwise-unlit">
+  Map is dark or otherwise unlit
+  <a class="anchor" href="#map-is-dark-or-otherwise-unlit">#</a>
+</h3>
+<p>Map wide lighting problems are usually due to one of two issues. One reason is that your map originally used texture lights. Texture light information is not saved from the decompile. You will have to go through the map, look for textures that look like they would emit light and then guess both the brightness and color.</p>
+<p>Otherwise try increasing your lightmap scale. Somewhere between 16 and 64 works for almost every map. When using texture lights this value will likely need to be on the higher end of this given range.</p>
+<h3 id="blue-outlines-on-semi-transparent-textures">
+  Blue outlines on semi-transparent textures
+  <a class="anchor" href="#blue-outlines-on-semi-transparent-textures">#</a>
+</h3>
+<p>Textures partially made up of transparent sections will have an undesirable blue outline. This can be faintly seen around the holes in the fence texture in the provided image.</p>
+<p style="text-align: center;">
+	<img src="static/images/goldsrc_to_source_guide/goldsrc_transparent_texture_blue_halo.PNG" alt="goldsrc_transparent_texture_blue_halo">
+</p><p>The easiest fix is to find a comparable texture to replace it with. Fortress Forever in particular has numerous remakes of Half-life/Team Fortress Classic textures that serve as acceptable replacements. Otherwise the texture must be manually altered in your image-editing software of choice. The following paragraph should give you a better understanding of the problem to help you with fixing it.</p>
+<p>The transparent pixels of a texture still store color data. The blue halo effect you see on textures with transparent parts is because those transparent pixels are still blue. When the game engine smoothes out the pixelated texture it draws from the colors of nearby pixels. This is where it finds the blue halo from. GoldSrc would interpret this blue as transparent. To fix this, color the transparent pixels with the average color of the rest of the texture and then make them transparent again. This will require some trial and error.</p>
+<h3 id="excessive-compile-time">
+  Excessive compile time
+  <a class="anchor" href="#excessive-compile-time">#</a>
+</h3>
+<p>Maps should not take more than a few minutes to do a full compile. If VVis is taking too much time during the compile process go through the map and opitmize it. This means adding complex geometry to a func_detail entity, or placing func_viscluster brush entities in areas with large numbers of visleaves.</p>
+<h2 id="finishing-up">
+  Finishing up
+  <a class="anchor" href="#finishing-up">#</a>
+</h2>
+<p>If you have made it this far you should now have a complete or nearly complete port. Go through both your port and the original GoldSrc version ensuring you are satisfied with the result.</p>
+<p>Before releasing your port consider trimming down the map&rsquo;s name to something more modern. For example, concmap_mymap123_a3 could be shortened to conc_mymap123. This is necessary if your plan is to port the map for Momentum Mod. Depending on where you publish your port consider reusing the map&rsquo;s original info text file to provide a description and original release date. If you cannot find the original release date, but see that the original .bsp file was last modified over 10 years ago, the last modified date of the file is likely close enough to the map&rsquo;s actual release.</p>
+<p>Ultimately porting a map this way is not perfect. If the map plays well and there are no obvious visual issues do not hesitate to call a port finished; do not stress about any insignificant issues most players will never notice.</p>
+<h1 id="credits">
+  Credits
+  <a class="anchor" href="#credits">#</a>
+</h1>
+<p>Zike1017 - Primary Author <!-- raw HTML omitted -->
+Panzer - Some images, Xwad information <!-- raw HTML omitted -->
+Ryan &ldquo;Nemesis&rdquo; Gregg - Old technical explanations related to decompiling and porting <!-- raw HTML omitted -->
+Sam Vanheer - Author of the Half-Life Unified SDK map decompiler and technical explanations <!-- raw HTML omitted --></p>
+</article>
+ 
+      
+
+
+
+
+
+<div class="horizontal-separator"></div>
+
+
+  <div class="tags">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>tag-outline</title><path d="M21.41 11.58L12.41 2.58A2 2 0 0 0 11 2H4A2 2 0 0 0 2 4V11A2 2 0 0 0 2.59 12.42L11.59 21.42A2 2 0 0 0 13 22A2 2 0 0 0 14.41 21.41L21.41 14.41A2 2 0 0 0 22 13A2 2 0 0 0 21.41 11.58M13 20L4 11V4H11L20 13M6.5 5A1.5 1.5 0 1 1 5 6.5A1.5 1.5 0 0 1 6.5 5Z" /></svg>
+    <span>Tags:</span>
+    
+      <a href="/tags/bhop">
+        bhop
+      </a>
+    
+      <a href="/tags/climb">
+        climb
+      </a>
+    
+      <a href="/tags/conc">
+        conc
+      </a>
+    
+      <a href="/tags/mapping">
+        mapping
+      </a>
+    
+      <a href="/tags/porting">
+        porting
+      </a>
+    
+  </div>
+  <div class="categories">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>folder-open-outline</title><path d="M6.1,10L4,18V8H21A2,2 0 0,0 19,6H12L10,4H4A2,2 0 0,0 2,6V18A2,2 0 0,0 4,20H19C19.9,20 20.7,19.4 20.9,18.5L23.2,10H6.1M19,18H6L7.6,12H20.6L19,18Z" /></svg>
+    <span>Categories:</span>
+    
+      <a href="/categories/guide">
+        guide
+      </a>
+    
+  </div>
+
+
+
+      <footer class="book-footer">
+        
+  <div class="flex flex-wrap justify-between">
+
+
+  <div><a class="flex align-center" href="https://github.com/momentum-mod/docs/commit/ee898851a6e55cb5b0bdf068275f207ee36d7908" title='Last modified by tsa96 | Aug 3, 2025' target="_blank" rel="noopener">
+      <img src="/svg/calendar.svg" class="book-icon" alt="" />
+      <span>Aug 3, 2025</span>
+    </a>
+  </div>
+
+
+
+  <div>
+    <a class="flex align-center" href="https://github.com/momentum-mod/docs/edit/master/content/docs/guide/mapping/porting_goldsrc_to_source.md" target="_blank" rel="noopener">
+      <img src="/svg/edit.svg" class="book-icon" alt="" />
+      <span>Edit this page</span>
+    </a>
+  </div>
+
+
+</div>
+
+
+
+  <script>(function(){function e(e){const t=window.getSelection(),n=document.createRange();n.selectNodeContents(e),t.removeAllRanges(),t.addRange(n)}document.querySelectorAll("pre code").forEach(t=>{t.addEventListener("click",function(){if(window.getSelection().toString())return;e(t.parentElement),navigator.clipboard&&navigator.clipboard.writeText(t.parentElement.textContent)})})})()</script>
+
+
+ 
+        
+      </footer>
+
+      
+  
+ 
+
+      <label for="menu-control" class="hidden book-menu-overlay"></label>
+    </div>
+
+    
+    <aside class="book-toc">
+      <div class="book-toc-content">
+        
+  
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#before-you-start">Before you start</a></li>
+        <li><a href="#necessary-software">Necessary software</a>
+          <ul>
+            <li><a href="#hammer">Hammer++</a></li>
+            <li><a href="#jack">J.A.C.K.</a></li>
+            <li><a href="#vtfedit">VTFedit</a></li>
+          </ul>
+        </li>
+        <li><a href="#optional-software">Optional software</a>
+          <ul>
+            <li><a href="#slade">SLADE</a></li>
+            <li><a href="#compilepal">CompilePal</a></li>
+            <li><a href="#crowbar">Crowbar</a></li>
+            <li><a href="#goldsrc2source---map-fixer">GoldSrc2Source - Map Fixer</a></li>
+            <li><a href="#half-life-texture-tools">Half-Life Texture Tools</a></li>
+            <li><a href="#bsptexrm">BSPTexRM</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li><a href="#starting-the-port">Starting the port</a>
+      <ul>
+        <li><a href="#download-the-bsp-and-in-some-cases-the-wad">Download the .bsp and (in some cases) the .wad</a></li>
+        <li><a href="#obtaining-the-map-file">Obtaining the .map file</a>
+          <ul>
+            <li><a href="#what-decompiler-to-use">What decompiler to use?</a></li>
+            <li><a href="#half-life-unified-sdk-map-decompiler-husk-md">Half Life Unified SDK Map Decompiler (HUSK MD)</a></li>
+            <li><a href="#modified-bsp-converter-mbspc">Modified BSP Converter (MBSPC)</a></li>
+            <li><a href="#windows-bsp-convert-winbspc">Windows BSP Convert (WinBSPC)</a></li>
+            <li><a href="#bsp-viewer-bspv">BSP Viewer (BSPV)</a></li>
+            <li><a href="#bsp2map">BSP2MAP</a></li>
+            <li><a href="#decompiling-with-husk-md">Decompiling with HUSK MD</a></li>
+          </ul>
+        </li>
+        <li><a href="#converting-the-textures">Converting the textures</a>
+          <ul>
+            <li><a href="#converting-textures-with-vtfedit">Converting textures with VTFEdit</a></li>
+            <li><a href="#converting-texture-with-xwad">Converting texture with Xwad</a></li>
+          </ul>
+        </li>
+        <li><a href="#converting-map-to-vmf">Converting .map to .vmf</a></li>
+        <li><a href="#applying-textures-to-the-vmf">Applying textures to the .vmf</a></li>
+        <li><a href="#converting-entities">Converting entities</a>
+          <ul>
+            <li><a href="#func_illusionary">func_illusionary</a></li>
+            <li><a href="#func_wall">func_wall</a></li>
+            <li><a href="#light-light_environment">light, light_environment</a></li>
+            <li><a href="#light_spot">light_spot</a></li>
+            <li><a href="#trigger_push">trigger_push</a></li>
+            <li><a href="#trigger_teleport-info_teleport_destination">trigger_teleport, info_teleport_destination</a></li>
+            <li><a href="#info_player_start-info_player_teamspawn">info_player_start, info_player_teamspawn</a></li>
+            <li><a href="#func_water">func_water</a></li>
+            <li><a href="#i_t_g-info_tfgoal-health-ammo">i_t_g, info_tfgoal, health, ammo</a></li>
+            <li><a href="#env_sprite">env_sprite</a></li>
+            <li><a href="#func_rotating-func_door_rotating">func_rotating, func_door_rotating</a></li>
+            <li><a href="#ambient_generic">ambient_generic</a></li>
+            <li><a href="#models-and-props">models and props</a></li>
+          </ul>
+        </li>
+        <li><a href="#other-common-issues">Other common issues</a>
+          <ul>
+            <li><a href="#using-slade-to-fix-wad-files-for-vtfedit-conversion">Using SLADE to fix .wad files for VTFEdit conversion</a></li>
+            <li><a href="#vtfedit-grayed-out-convert-button">VTFEdit grayed out convert button</a></li>
+            <li><a href="#missing-clip-brushesinvisible-walls">Missing clip brushes/invisible walls</a></li>
+            <li><a href="#tiny-holes-in-geometry">Tiny holes in geometry</a></li>
+            <li><a href="#brushes-with-a-light-texture-used-for-texture-lights-look-too-dark">Brushes with a light texture used for texture lights look too dark</a></li>
+            <li><a href="#random-black-brush-faces">Random black brush faces</a></li>
+            <li><a href="#map-is-dark-or-otherwise-unlit">Map is dark or otherwise unlit</a></li>
+            <li><a href="#blue-outlines-on-semi-transparent-textures">Blue outlines on semi-transparent textures</a></li>
+            <li><a href="#excessive-compile-time">Excessive compile time</a></li>
+          </ul>
+        </li>
+        <li><a href="#finishing-up">Finishing up</a></li>
+      </ul>
+    </li>
+    <li><a href="#credits">Credits</a></li>
+  </ul>
+</nav>
+
+
+ 
+      </div>
+    </aside>
+    
+  </main>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

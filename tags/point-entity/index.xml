@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Point Entity on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/point-entity/</link>
+    <description>Recent content in Point Entity on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/point-entity/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mapbase_enhancements</title>
+      <link>https://docs.momentum-mod.org/entity/mapbase_enhancements/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/mapbase_enhancements/</guid>
+      <description>&lt;p&gt;This page covers the various additions and enhancements from &lt;a href=&#34;https://www.moddb.com/mods/mapbase&#34;&gt;Mapbase&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;filters&#34;&gt;&#xD;&#xA;  Filters&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filters&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Added the following &lt;a href=&#34;https://github.com/mapbase-source/source-sdk-2013/wiki/Filters&#34;&gt;Mapbase filters&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;filter_activator_context&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;filter_activator_involume&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;filter_activator_keyfield&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;filter_activator_model&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;filter_activator_surfacedata&lt;/code&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;logic-entities&#34;&gt;&#xD;&#xA;  Logic Entities&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#logic-entities&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Added the following logic entities from Mapbase:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;point_camera_ortho&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;math_vector&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;math_mod&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;math_lightpattern&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;math_generate&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;math_counter_advanced&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;math_clamp&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;math_bits&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;logic_sequence&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;logic_keyfield&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;logic_format&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;logic_entity_position&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;logic_datadesc_accessor&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;logic_convar&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;logic_context_accessor&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;logic_console&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;game_globalvars&lt;/code&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Descriptions of these can be found on &lt;a href=&#34;https://github.com/mapbase-source/source-sdk-2013/wiki/Entity-List&#34;&gt;Mapbase&amp;rsquo;s entity list&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;skyboxes&#34;&gt;&#xD;&#xA;  Skyboxes&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#skyboxes&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/mapbase-source/source-sdk-2013/wiki/Skyboxes&#34;&gt;New features for &lt;code&gt;sky_camera&lt;/code&gt;, including multiple &lt;code&gt;sky_camera&lt;/code&gt;&amp;rsquo;s&lt;/a&gt;.&#xA;Also &lt;a href=&#34;https://developer.valvesoftware.com/wiki/Skybox_swapper&#34;&gt;&lt;code&gt;skybox_swapper&lt;/code&gt;&lt;/a&gt; for swapping the 2D skybox texture without having to reload the map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>momentum_generic_bomb</title>
+      <link>https://docs.momentum-mod.org/entity/momentum_generic_bomb/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/momentum_generic_bomb/</guid>
+      <description>&lt;p&gt;&lt;code&gt;POINT&lt;/code&gt; Generic Bomb&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;explosion-damage-damagefloat&#34;&gt;&#xD;&#xA;  Explosion Damage (&lt;code&gt;damage&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#explosion-damage-damagefloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Amount of damage to do when exploding.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;50&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;explosion-radius-radiusfloat&#34;&gt;&#xD;&#xA;  Explosion Radius (&lt;code&gt;radius&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#explosion-radius-radiusfloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Explosion radius.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;100&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;health-healthinteger&#34;&gt;&#xD;&#xA;  Health (&lt;code&gt;health&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#health-healthinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Health of the bomb.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;1&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;explosion-sound-soundsound&#34;&gt;&#xD;&#xA;  Explosion Sound (&lt;code&gt;sound&amp;lt;sound&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#explosion-sound-soundsound&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Name of the sound effect to play when exploding.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>momentum_pickup_ammo</title>
+      <link>https://docs.momentum-mod.org/entity/momentum_pickup_ammo/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/momentum_pickup_ammo/</guid>
+      <description>&lt;p&gt;&lt;code&gt;POINT&lt;/code&gt; Ammo Pickup&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;ammo-name-ammonamestring&#34;&gt;&#xD;&#xA;  Ammo Name (&lt;code&gt;AmmoName&amp;lt;string&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#ammo-name-ammonamestring&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The type of ammo to give the player.&lt;/p&gt;&#xA;&lt;p&gt;Default: [none set]&lt;/p&gt;&#xA;&lt;h3 id=&#34;pickup-ammo-pickupammointeger&#34;&gt;&#xD;&#xA;  Pickup Ammo (&lt;code&gt;PickupAmmo&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#pickup-ammo-pickupammointeger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The amount of ammo to give the player. Any negative value is infinite ammo.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;5&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>momentum_powerup_damage_boost</title>
+      <link>https://docs.momentum-mod.org/entity/momentum_powerup_damage_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/momentum_powerup_damage_boost/</guid>
+      <description>&lt;p&gt;&lt;code&gt;POINT&lt;/code&gt; Damage Boost Powerup&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;damage-boost-time-damageboosttimefloat&#34;&gt;&#xD;&#xA;  Damage Boost Time (&lt;code&gt;DamageBoostTime&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#damage-boost-time-damageboosttimefloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The amount of time in seconds the damage boost effect lasts. Any negative value is infinite duration.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;30&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>momentum_powerup_haste</title>
+      <link>https://docs.momentum-mod.org/entity/momentum_powerup_haste/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/momentum_powerup_haste/</guid>
+      <description>&lt;p&gt;&lt;code&gt;POINT&lt;/code&gt; Haste Powerup&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;haste-time-hastetimefloat&#34;&gt;&#xD;&#xA;  Haste Time (&lt;code&gt;HasteTime&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#haste-time-hastetimefloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The amount of time in seconds the haste effect lasts. Any negative value is infinite duration.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;30&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>momentum_weapon_spawner</title>
+      <link>https://docs.momentum-mod.org/entity/momentum_weapon_spawner/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/momentum_weapon_spawner/</guid>
+      <description>&lt;p&gt;&lt;code&gt;POINT&lt;/code&gt; Weapon Spawner&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;weapon-name-weaponnamestring&#34;&gt;&#xD;&#xA;  Weapon Name (&lt;code&gt;WeaponName&amp;lt;string&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#weapon-name-weaponnamestring&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The name of the weapon to give the player.&lt;/p&gt;&#xA;&lt;p&gt;Default: [none set]&lt;/p&gt;&#xA;&lt;h3 id=&#34;pickup-ammo-pickupammointeger&#34;&gt;&#xD;&#xA;  Pickup Ammo (&lt;code&gt;PickupAmmo&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#pickup-ammo-pickupammointeger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The amount of ammo to give the player when they pick up this weapon. Any negative value is infinite ammo.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

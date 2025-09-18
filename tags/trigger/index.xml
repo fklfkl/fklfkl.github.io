@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Trigger on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/trigger/</link>
+    <description>Recent content in Trigger on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/trigger/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>func_bhop</title>
+      <link>https://docs.momentum-mod.org/entity/func_bhop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/func_bhop/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; A brush entity that teleports the player if they stand on it for too long or land too many times.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;teleport-to-progress-trigger-progressteleportboolean&#34;&gt;&#xD;&#xA;  Teleport to Progress Trigger (&lt;code&gt;ProgressTeleport&amp;lt;boolean&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#teleport-to-progress-trigger-progressteleportboolean&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;When activated, the player will be teleported to their last touched trigger_momentum_progress.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;No&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;remote-destination-targettarget_destination&#34;&gt;&#xD;&#xA;  Remote Destination (&lt;code&gt;target&amp;lt;target_destination&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#remote-destination-targettarget_destination&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The entity specifying the point to which the player should be teleported (overrides progress teleport setting).&lt;/p&gt;&#xA;&lt;h3 id=&#34;use-destination-angles-usedestinationanglesboolean&#34;&gt;&#xD;&#xA;  Use Destination Angles (&lt;code&gt;UseDestinationAngles&amp;lt;boolean&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#use-destination-angles-usedestinationanglesboolean&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Snap the player&#39;s angles and velocity direction to the angles of the destination entity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>func_nogrenades</title>
+      <link>https://docs.momentum-mod.org/entity/func_nogrenades/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/func_nogrenades/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Rockets, stickybombs, conc grenades, and other explosives will not detonate/explode inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;method-of-explosive-prevention-explosion_prevention_typechoices&#34;&gt;&#xD;&#xA;  Method of explosive prevention. (&lt;code&gt;explosion_prevention_type&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#method-of-explosive-prevention-explosion_prevention_typechoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;[Default] Fizzle explosives upon detonation.&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle only airborne (handheld concs included) explosives upon detonation.&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle upon landing instead of on attempted detonation.&lt;/td&gt;&#xA;          &lt;td&gt;2&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle explosive immediately upon it entering the trigger.&lt;/td&gt;&#xA;          &lt;td&gt;3&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;[Default] Fizzle explosives upon detonation. (0)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_auto_make_stage</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_auto_make_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_auto_make_stage/</guid>
+      <description>&lt;p&gt;Whether the &amp;ldquo;auto&amp;rdquo; setting for &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_type/&#34; title=&#34;mom_zone_type&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_type&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; should create a stage zone or an end zone (after initial start zone).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_checkpoint_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</guid>
+      <description>&lt;p&gt;Color of the checkpoint zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_checkpoint_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the checkpoint zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_debug</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_debug/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_debug/</guid>
+      <description>&lt;p&gt;Toggles debugging mode for zoning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_delete</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_delete/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_delete/</guid>
+      <description>&lt;p&gt;Deletes zone types. Accepts start/stop/stage/checkpoint or an entity index.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete start&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the start zone.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete stop&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the end zone.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete stage&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes all stage zones.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete checkpoint&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes all checkpoint zones.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete 5&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the entity with index of 5 if it is a zone entity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_draw_alpha_override_toggle</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/</guid>
+      <description>&lt;p&gt;Toggles the alpha override for drawing zone faces (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/&#34; title=&#34;mom_zone_draw_faces_alpha_override&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_draw_faces_alpha_override&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_draw_faces_alpha_override</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/</guid>
+      <description>&lt;p&gt;Alpha override for drawing zone faces.&#xA;To enable, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/&#34; title=&#34;mom_zone_draw_alpha_override_toggle&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_draw_alpha_override_toggle&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_edit</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_edit/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_edit/</guid>
+      <description>&lt;p&gt;Toggles zone editing&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_edit_existing</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_edit_existing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_edit_existing/</guid>
+      <description>&lt;p&gt;Edits an existing zone. Only accepts an entity index.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_end_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</guid>
+      <description>&lt;p&gt;Color of the end zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_end_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the end zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_grid</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_grid/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_grid/</guid>
+      <description>&lt;p&gt;The grid size used to create zones.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_ignorewarning</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_ignorewarning/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_ignorewarning/</guid>
+      <description>&lt;p&gt;Toggles letting you create zones despite map already having both start and end zone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</guid>
+      <description>&lt;p&gt;Color of the stage zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the stage zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_draw_color/</guid>
+      <description>&lt;p&gt;Color of the start zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the start zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_limitspdmethod</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_limitspdmethod/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_limitspdmethod/</guid>
+      <description>&lt;p&gt;Changes the limit speed method used in the start zone. Take into account player z-velocity = &lt;code&gt;0&lt;/code&gt;, Ignore z-velocity = &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_maxleavespeed</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_maxleavespeed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_maxleavespeed/</guid>
+      <description>&lt;p&gt;Max leave speed for the start trigger. &lt;code&gt;0&lt;/code&gt; to disable.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_setlook</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_start_setlook/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_start_setlook/</guid>
+      <description>&lt;p&gt;Sets the angle the player is looking towards when teleporting to the start zone. Takes in yaw in degrees or uses your current looking angle.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_start_setlook&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Uses the yaw of your current looking angle.&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_start_setlook 10&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Uses the yaw of 10 degrees.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_track</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_track/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_track/</guid>
+      <description>&lt;p&gt;What track to create the zone for. Main track = &lt;code&gt;0&lt;/code&gt;, above &lt;code&gt;0&lt;/code&gt; is a bonus track.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_type/</guid>
+      <description>&lt;p&gt;Changes the type of zone to be created when using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_mark/&#34; title=&#34;mom_zone_mark&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_mark&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; / &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_create/&#34; title=&#34;mom_zone_create&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_create&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;ldquo;auto&amp;rdquo; - Creates a start zone unless one already exists, in which case an end zone is created.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;start&amp;rdquo; - Start zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;end&amp;rdquo; - End zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;stage&amp;rdquo; - Stage zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;checkpoint&amp;rdquo; - Checkpoint zone.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_usenewmethod</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_usenewmethod/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_usenewmethod/</guid>
+      <description>&lt;p&gt;Toggles using new point-based zoning method by Mehis.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zonenum</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_zonenum/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_zonenum/</guid>
+      <description>&lt;p&gt;Sets the zone number. Use &lt;code&gt;0&lt;/code&gt; to automatically determine one, otherwise start from &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_bounce_stickybombs</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_bounce_stickybombs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_bounce_stickybombs/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Stickybombs bounce when hitting anything in this trigger&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_catapult</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_catapult/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_catapult/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Catapult the player in a given direction at a given velocity.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;player-speed-playerspeedfloat&#34;&gt;&#xD;&#xA;  Player Speed (&lt;code&gt;playerspeed&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#player-speed-playerspeedfloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Speed at which to launch the players (u/sec)&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;450&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;physics-object-speed-physicsspeedfloat&#34;&gt;&#xD;&#xA;  Physics Object Speed (&lt;code&gt;physicsspeed&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#physics-object-speed-physicsspeedfloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Speed at which to launch physics objects (u/sec)&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;450&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;launch-direction-launchdirectionangle&#34;&gt;&#xD;&#xA;  Launch direction (&lt;code&gt;launchdirection&amp;lt;angle&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#launch-direction-launchdirectionangle&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Direction to launch the player in.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0 0 0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;launch-target-launchtargettarget_destination&#34;&gt;&#xD;&#xA;  Launch target (&lt;code&gt;launchtarget&amp;lt;target_destination&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#launch-target-launchtargettarget_destination&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Entity to try to &#39;hit&#39; when we&#39;re launched.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_momentum_limitmovement</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_momentum_limitmovement/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_momentum_limitmovement/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Trigger that prevents the player from doing specific keypress movements inside the volume.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;spawnflags-spawnflagsflags&#34;&gt;&#xD;&#xA;  spawnflags (&lt;code&gt;spawnflags&amp;lt;flags&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#spawnflags-spawnflagsflags&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Description&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;          &lt;th&gt;Set by default&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from moving forward&lt;/td&gt;&#xA;          &lt;td&gt;8192&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from moving to the left&lt;/td&gt;&#xA;          &lt;td&gt;16384&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from moving to the right&lt;/td&gt;&#xA;          &lt;td&gt;32768&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from moving backward&lt;/td&gt;&#xA;          &lt;td&gt;65536&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from jumping&lt;/td&gt;&#xA;          &lt;td&gt;131072&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from crouching&lt;/td&gt;&#xA;          &lt;td&gt;262144&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from bhopping&lt;/td&gt;&#xA;          &lt;td&gt;524288&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from walking&lt;/td&gt;&#xA;          &lt;td&gt;1048576&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from sprinting&lt;/td&gt;&#xA;          &lt;td&gt;2097152&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>trigger_momentum_progress</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_momentum_progress/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_momentum_progress/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; A trigger volume that sets the teleport destination the player will be sent to when they activate a progress teleport.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;progress-teleport-destination-teleport_destinationtarget_destination&#34;&gt;&#xD;&#xA;  Progress Teleport Destination (&lt;code&gt;teleport_destination&amp;lt;target_destination&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#progress-teleport-destination-teleport_destinationtarget_destination&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The player will be teleported to this entity&#39;s location when activating a progress teleport.&lt;/p&gt;&#xA;&lt;h3 id=&#34;progress-number-progress_numberinteger&#34;&gt;&#xD;&#xA;  Progress Number (&lt;code&gt;progress_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#progress-number-progress_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The progress value of this trigger. If the player touches a trigger_momentum_progress with a Progress Number that is lower than the last one they activated, it will be ignored. A trigger with a Progress Number of 0 will always activate.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_momentum_promptinput</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_momentum_promptinput/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_momentum_promptinput/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Trigger that prompts the player to press a button if inside trigger. Has support for up to 3 keys.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;negate-negateboolean&#34;&gt;&#xD;&#xA;  Negate (&lt;code&gt;negate&amp;lt;boolean&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#negate-negateboolean&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;If true, prompts will fire when keys are held rather than when they aren&#39;t.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;No&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;prompt-message-messagestring&#34;&gt;&#xD;&#xA;  Prompt Message (&lt;code&gt;message&amp;lt;string&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#prompt-message-messagestring&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Message to display to the player for prompts.&lt;/p&gt;&#xA;&lt;p&gt;Default: [none set]&lt;/p&gt;&#xA;&lt;h3 id=&#34;player-speed-playerspeedfloat&#34;&gt;&#xD;&#xA;  Player Speed (&lt;code&gt;playerspeed&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#player-speed-playerspeedfloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;On prompting, the player&#39;s speed will be changed by this factor (use &amp;lt;1 for slowdowns, &amp;gt;1 for speedups).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_push</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_push/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_push/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; A trigger volume that pushes entities that touch it.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;push-direction-pitch-yaw-roll-pushdirangle&#34;&gt;&#xD;&#xA;  Push Direction (Pitch Yaw Roll) (&lt;code&gt;pushdir&amp;lt;angle&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#push-direction-pitch-yaw-roll-pushdirangle&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Angles indicating the direction to push touched entities.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0 0 0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;spawnflags-spawnflagsflags&#34;&gt;&#xD;&#xA;  spawnflags (&lt;code&gt;spawnflags&amp;lt;flags&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#spawnflags-spawnflagsflags&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Description&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;          &lt;th&gt;Set by default&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Once Only&lt;/td&gt;&#xA;          &lt;td&gt;128&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Affects Ladders (Half-Life 2)&lt;/td&gt;&#xA;          &lt;td&gt;256&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h3 id=&#34;speed-of-push-speedinteger&#34;&gt;&#xD;&#xA;  Speed of Push (&lt;code&gt;speed&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#speed-of-push-speedinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The speed at which to push entities away, in units / second.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_setspeed</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_setspeed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_setspeed/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Trigger for setting speed of the player.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;keep-horizontal-speed-keephorizontalspeedinteger&#34;&gt;&#xD;&#xA;  Keep horizontal speed (&lt;code&gt;KeepHorizontalSpeed&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keep-horizontal-speed-keephorizontalspeedinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;If you want to keep the horizontal (x/y axis velocity based) speed, set it to 1.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;keep-vertical-speed-keepverticalspeedinteger&#34;&gt;&#xD;&#xA;  Keep vertical speed (&lt;code&gt;KeepVerticalSpeed&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keep-vertical-speed-keepverticalspeedinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;If you want to keep the vertical (z axis velocity based) speed, set it to 1.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;horizontal-speed-amount-horizontalspeedamountfloat&#34;&gt;&#xD;&#xA;  Horizontal speed amount (&lt;code&gt;HorizontalSpeedAmount&amp;lt;float&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#horizontal-speed-amount-horizontalspeedamountfloat&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Set here the speed length based on x/y axis for the velocity direction.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_stick_explosive</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_stick_explosive/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_stick_explosive/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Conc grenades, stickybombs, and other explosives will stick to or inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;method-of-explosive-stick-stick_typechoices&#34;&gt;&#xD;&#xA;  Method of explosive stick. (&lt;code&gt;stick_type&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#method-of-explosive-stick-stick_typechoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Stick on collision inside this area.&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Stick on entering this area.&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;Stick on collision inside this area. (0)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_stickybomb_limit</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_stickybomb_limit/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_stickybomb_limit/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Controls the maximum number of stickybombs the player is able to shoot or have present while inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;stickybomb-limit-stickybomb_limitinteger&#34;&gt;&#xD;&#xA;  Stickybomb Limit (&lt;code&gt;stickybomb_limit&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stickybomb-limit-stickybomb_limitinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The maximum number of stickybombs the player is allowed to shoot and have present while in this trigger. Absolute min/max is 1 and 20. Defaults to 3 if set outside min/max bounds.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;3&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;persist-persistboolean&#34;&gt;&#xD;&#xA;  Persist (&lt;code&gt;persist&amp;lt;boolean&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#persist-persistboolean&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Whether the set limit persists on exitting the trigger. Set to 0 to reset the players stickybomb count to default on exitting the trigger.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_teleport</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_teleport/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_teleport/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; A trigger volume that teleports entities that touch it. Entities are teleported to the Remote Destination, and have their angles set to that of the Remote Destination&#39;s. If a Local Destination Landmark is specified, teleported entities are offset from the target by their initial offset from the landmark, and their angles are left alone.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;spawnflags-spawnflagsflags&#34;&gt;&#xD;&#xA;  spawnflags (&lt;code&gt;spawnflags&amp;lt;flags&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#spawnflags-spawnflagsflags&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Description&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;          &lt;th&gt;Set by default&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Preserve angles even when a local landmark is not specified&lt;/td&gt;&#xA;          &lt;td&gt;32&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Teleport explosives&lt;/td&gt;&#xA;          &lt;td&gt;8388608&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Clients/Players&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: lightgreen&#34;&gt;Yes&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Allow ghosts to fire this trigger&lt;/td&gt;&#xA;          &lt;td&gt;8192&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;func_pushable&lt;/td&gt;&#xA;          &lt;td&gt;4&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Physics Objects&lt;/td&gt;&#xA;          &lt;td&gt;8&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Everything (not including physics debris)&lt;/td&gt;&#xA;          &lt;td&gt;64&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Physics debris&lt;/td&gt;&#xA;          &lt;td&gt;1024&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Correctly account for object mass (trigger_push used to assume 100Kg) and multiple component physobjs (car, blob&amp;hellip;)&lt;/td&gt;&#xA;          &lt;td&gt;4096&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: lightgreen&#34;&gt;Yes&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h3 id=&#34;remote-destination-targettarget_destination&#34;&gt;&#xD;&#xA;  Remote Destination (&lt;code&gt;target&amp;lt;target_destination&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#remote-destination-targettarget_destination&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The entity specifying the point to which the player should be teleported.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_userinput</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_userinput/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_userinput/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Trigger that fires on user KeyPress if inside trigger.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;key-that-fires-lookedkeychoices&#34;&gt;&#xD;&#xA;  Key that fires (&lt;code&gt;lookedkey&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#key-that-fires-lookedkeychoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Forward&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Back&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Move Left&lt;/td&gt;&#xA;          &lt;td&gt;2&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Move Right&lt;/td&gt;&#xA;          &lt;td&gt;3&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Jump&lt;/td&gt;&#xA;          &lt;td&gt;4&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Duck&lt;/td&gt;&#xA;          &lt;td&gt;5&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Attack&lt;/td&gt;&#xA;          &lt;td&gt;6&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Attack 2&lt;/td&gt;&#xA;          &lt;td&gt;7&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Reload&lt;/td&gt;&#xA;          &lt;td&gt;8&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Speed&lt;/td&gt;&#xA;          &lt;td&gt;9&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Walk&lt;/td&gt;&#xA;          &lt;td&gt;10&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;Forward (0)&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;second-key-to-use-that-fires-if-held-down-at-same-time-as-other-keys-lookedkey2choices&#34;&gt;&#xD;&#xA;  Second key to use that fires, if held down at same time as other keys (&lt;code&gt;lookedkey2&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#second-key-to-use-that-fires-if-held-down-at-same-time-as-other-keys-lookedkey2choices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;None&lt;/td&gt;&#xA;          &lt;td&gt;-1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Forward&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Back&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Move Left&lt;/td&gt;&#xA;          &lt;td&gt;2&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Move Right&lt;/td&gt;&#xA;          &lt;td&gt;3&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Jump&lt;/td&gt;&#xA;          &lt;td&gt;4&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Duck&lt;/td&gt;&#xA;          &lt;td&gt;5&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Attack&lt;/td&gt;&#xA;          &lt;td&gt;6&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Attack 2&lt;/td&gt;&#xA;          &lt;td&gt;7&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Reload&lt;/td&gt;&#xA;          &lt;td&gt;8&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Speed&lt;/td&gt;&#xA;          &lt;td&gt;9&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Walk&lt;/td&gt;&#xA;          &lt;td&gt;10&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;None (-1)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_cancel</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_cancel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_cancel/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Zone that cancels the timer.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;track-number-track_numberinteger&#34;&gt;&#xD;&#xA;  Track Number (&lt;code&gt;track_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#track-number-track_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Track number that this entity belongs to. 0 = main map, 1+ = bonus (of that number).&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage this cancel zone is part of. If this track has no stages, leave this as Stage 1.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;1&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_checkpoint</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_checkpoint/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_checkpoint/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Zone used to denote progress in a linear map. zone_timer_start is automatically checkpoint (zone number) 1!&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;track-number-track_numberinteger&#34;&gt;&#xD;&#xA;  Track Number (&lt;code&gt;track_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#track-number-track_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Track number that this entity belongs to. 0 = main map, 1+ = bonus (of that number).&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage this checkpoint is part of. If this track has no stages, leave this as Stage 1.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_stage</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_stage/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Starting zone for each stage of a map. zone_timer_start is automatically stage 1!&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;stage-name-stage_namestring&#34;&gt;&#xD;&#xA;  Stage Name (&lt;code&gt;stage_name&amp;lt;string&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-name-stage_namestring&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;A custom name for this stage (optional).&lt;/p&gt;&#xA;&lt;p&gt;Default: [none set]&lt;/p&gt;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage number of this zone. NOTE: 1 is reserved for start! 2+ are free for your stage zones, so start at 2!&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_start</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_start/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Zone that starts the timer for a main map track or bonus track.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;stagebonus-name-stage_namestring&#34;&gt;&#xD;&#xA;  Stage/Bonus Name (&lt;code&gt;stage_name&amp;lt;string&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stagebonus-name-stage_namestring&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;A custom name for Stage 1 if this is a main track start, or a custom name for this track if it is a bonus start (optional).&lt;/p&gt;&#xA;&lt;p&gt;Default: [none set]&lt;/p&gt;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;track-number-track_numberinteger&#34;&gt;&#xD;&#xA;  Track Number (&lt;code&gt;track_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#track-number-track_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Track number that this entity belongs to. 0 = main map, 1+ = bonus (of that number).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_stop</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_stop/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/trigger_momentum_timer_stop/stop.jpg&#34; alt=&#34;Stop tool texture&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;A &lt;a href=&#34;https://developer.valvesoftware.com/wiki/Triggers&#34;&gt;trigger&lt;/a&gt; entity in Momentum Mod that ends the map or bonus upon entering it.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Looking for more general info on Zones?&lt;br&gt;&#xA;Check the &lt;a href=&#34;https://docs.momentum-mod.org/guide/zone-types/&#34;&gt;Zone Types page&lt;/a&gt;.&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  Keyvalues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Track Number&lt;/strong&gt; (track_number&amp;lt;&lt;strong&gt;integer&lt;/strong&gt;&amp;gt;)&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;The track that this zone belongs to:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;-1&lt;/strong&gt;: All Tracks&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;0&lt;/strong&gt;: Main Map&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;1+&lt;/strong&gt;: Bonus Tracks&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Zone Number&lt;/strong&gt; (zone_number&amp;lt;&lt;strong&gt;integer&lt;/strong&gt;&amp;gt;)&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;The zone number of the trigger:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Zone number 0 is reserved for invalid and stop triggers.&lt;/li&gt;&#xA;&lt;li&gt;Zone number 1 is reserved for start triggers.&lt;/li&gt;&#xA;&lt;li&gt;Zone numbers 2 and up are for stage / checkpoint triggers.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Cancel Timer&lt;/strong&gt; (cancel&amp;lt;&lt;strong&gt;choices&lt;/strong&gt;&amp;gt;)&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

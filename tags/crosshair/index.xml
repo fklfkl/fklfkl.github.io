@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Crosshair on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/crosshair/</link>
+    <description>Recent content in Crosshair on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/crosshair/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>cl_crosshair_alpha_enable</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_alpha_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_alpha_enable/</guid>
+      <description>&lt;p&gt;Toggles the crosshair transparency.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_color</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_color/</guid>
+      <description>&lt;p&gt;Set the crosshair&amp;rsquo;s color. Accepts color value in format RGBA. If RGB is supplied, alpha is set to 255.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_dot</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_dot/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_dot/</guid>
+      <description>&lt;p&gt;Toggles crosshair dot.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_dynamic_fire</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_dynamic_fire/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_dynamic_fire/</guid>
+      <description>&lt;p&gt;Toggles dynamic crosshair behavior with weapon firing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_dynamic_move</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_dynamic_move/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_dynamic_move/</guid>
+      <description>&lt;p&gt;Toggles dynamic crosshair behavior with player movement.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_file</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_file/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_file/</guid>
+      <description>&lt;p&gt;Set the name of the custom VTF texture defined in &lt;code&gt;momentum/scripts/hud_textures.txt&lt;/code&gt; to be used as a crosshair. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_gap</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_gap/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_gap/</guid>
+      <description>&lt;p&gt;Sets the minimum distance between two crosshair lines. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt; or &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_gap_use_weapon_value</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_gap_use_weapon_value/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_gap_use_weapon_value/</guid>
+      <description>&lt;p&gt;Toggles using defined crosshair distances per weapon.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_outline_enable</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_outline_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_outline_enable/</guid>
+      <description>&lt;p&gt;Toggles using a black outline around the crosshair. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;0&lt;/code&gt; or &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_outline_thickness</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_outline_thickness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_outline_thickness/</guid>
+      <description>&lt;p&gt;Sets the thickness of the crosshair&amp;rsquo;s outline. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_outline_enable/&#34; title=&#34;cl_crosshair_outline_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_outline_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_scale</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_scale/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_scale/</guid>
+      <description>&lt;p&gt;Sets the resolution to scale the crosshair to. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_scale_enable</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_scale_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_scale_enable/</guid>
+      <description>&lt;p&gt;Toggles whether crosshair scales to the resolution defined in &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_scale/&#34; title=&#34;cl_crosshair_scale&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_scale&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_size</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_size/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_size/</guid>
+      <description>&lt;p&gt;Sets the length of a crosshair line. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt; or &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_style</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_style/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_style/</guid>
+      <description>&lt;p&gt;Sets the crosshair style. CS:S = &lt;code&gt;0&lt;/code&gt;, User CVars = &lt;code&gt;1&lt;/code&gt;, Custom VTF = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_t</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_t/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_t/</guid>
+      <description>&lt;p&gt;Toggles the T style crosshair.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_thickness</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_thickness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_thickness/</guid>
+      <description>&lt;p&gt;Sets the thickness of a crosshair line. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_crosshair</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_crosshair/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_crosshair/</guid>
+      <description>&lt;p&gt;Toggles the draw of the zoning crosshair/reticle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zoomin</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_zoomin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_zoomin/</guid>
+      <description>&lt;p&gt;Decreases the maximum distance of the zoning reticle. The amount decreased is equivalent to the grid size (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_grid/&#34; title=&#34;mom_zone_grid&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_grid&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zoomout</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_zoomout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_zoomout/</guid>
+      <description>&lt;p&gt;Increases the maximum distance of the zoning reticle. The amount increased is equivalent to the grid size (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_grid/&#34; title=&#34;mom_zone_grid&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_grid&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

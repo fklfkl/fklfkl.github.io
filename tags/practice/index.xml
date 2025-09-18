@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Practice on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/practice/</link>
+    <description>Recent content in Practice on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/practice/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_practice</title>
+      <link>https://docs.momentum-mod.org/command/mom_practice/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_practice/</guid>
+      <description>&lt;p&gt;Toggles practice mode, allowing the player to fly around in noclip.&#xA;The player keeps their position and velocity when toggled off.&#xA;Additionally, holding the jump key in this mode prevents the player from being teleported.&lt;/p&gt;&#xA;&lt;p&gt;If toggled on during a run,&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;the timer will continue to tick&lt;/li&gt;&#xA;&lt;li&gt;when toggled off, the player will be teleported back to the position where they first toggled it on&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>mom_practice_warning_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_practice_warning_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_practice_warning_enable/</guid>
+      <description>&lt;p&gt;Toggles the warning for enabling practice mode during a run.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_practicemode</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_practicemode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_practicemode/</guid>
+      <description>&lt;p&gt;Changes the safeguard for enabling practice mode during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Enable only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Enable only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_noclipspeed_duck_multiplier</title>
+      <link>https://docs.momentum-mod.org/var/sv_noclipspeed_duck_multiplier/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_noclipspeed_duck_multiplier/</guid>
+      <description>&lt;p&gt;Changes the speed multiplier when holding duck in noclip or practice mode.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_noclipspeed_sprint_multiplier</title>
+      <link>https://docs.momentum-mod.org/var/sv_noclipspeed_sprint_multiplier/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_noclipspeed_sprint_multiplier/</guid>
+      <description>&lt;p&gt;Changes the speed multiplier when holding sprint in noclip or practice mode.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

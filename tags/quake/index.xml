@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Quake on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/quake/</link>
+    <description>Recent content in Quake on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/quake/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/defrag/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/defrag/</guid>
+      <description>&lt;h2 id=&#34;what-is-defrag&#34;&gt;&#xD;&#xA;  What is Defrag?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-defrag&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Defrag is considered the grandfather mode for all of Momentum Mod&amp;rsquo;s supported modes. Defrag is based on the movement found in Quake, specifically Quake 3 Arena, and is broken into two modes, &amp;ldquo;VQ3&amp;rdquo; and &amp;ldquo;CPM&amp;rdquo;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-defrag&#34;&gt;&#xD;&#xA;  History of Defrag&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-defrag&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;TODO gotta whip out the VCR tapes&lt;/p&gt;&#xA;&lt;h2 id=&#34;how-defrag-works&#34;&gt;&#xD;&#xA;  How Defrag Works&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#how-defrag-works&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;TODO&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

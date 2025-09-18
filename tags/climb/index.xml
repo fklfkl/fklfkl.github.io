@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Climb on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/climb/</link>
+    <description>Recent content in Climb on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/climb/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/climb/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/climb/</guid>
+      <description>&lt;h2 id=&#34;what-is-climb&#34;&gt;&#xD;&#xA;  What is Climb?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-climb&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Climb, also known as &lt;strong&gt;Kreedz&lt;/strong&gt; (KZ) in CS 1.6 and CSGO, or &lt;strong&gt;Xtreme Climb&lt;/strong&gt; (XC) in CSS, is a popular community game mode found in every Counter-Strike game.&lt;br&gt;&#xA;Climb is a series of platforming challenges that can be best simplified as &amp;ldquo;trick jumps&amp;rdquo; which pull from the big 3 movement disciplines in source:&lt;br&gt;&#xA;&lt;strong&gt;Strafe&lt;/strong&gt;, &lt;strong&gt;Bunnyhop&lt;/strong&gt; (Bhop), and &lt;strong&gt;Surf&lt;/strong&gt; to challenge players in scaling its maps as fast as possible.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Porting Goldsrc maps to Source</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/porting_goldsrc_to_source/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/porting_goldsrc_to_source/</guid>
+      <description>&lt;h2 id=&#34;before-you-start&#34;&gt;&#xD;&#xA;  Before you start&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#before-you-start&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Porting maps from Goldsrc to Source is not easy. Depending on the complexity of the map, be prepared to invest anywhere from 3 to 50+ hours into a single port. Prior experience with Valve&amp;rsquo;s Hammer Editor is helpful, however porting maps is entirely doable without ever having used Hammer before.&lt;/p&gt;&#xA;&lt;p&gt;This guide was primarily written in July of 2025. There is a small number of people who occasionally work on tools for the GoldSrc porting process, so depending on when you are reading this there may be some new ways to make the process easier. Search the web or ask in the Momentum Mod discord and you might find something useful.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

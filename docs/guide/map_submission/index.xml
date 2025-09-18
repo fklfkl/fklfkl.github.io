@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/docs/guide/map_submission/</link>
+    <description>Recent content on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/docs/guide/map_submission/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Map Submission</title>
+      <link>https://docs.momentum-mod.org/guide/map_submission/map_submission/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/map_submission/map_submission/</guid>
+      <description>&lt;h1 id=&#34;introduction&#34;&gt;&#xD;&#xA;  Introduction&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#introduction&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;Momentum’s map submission system is how maps are officially added to Momentum Mod. Once approved, we host all map files and leaderboards, maps show up on the in-game map selector and website, and players are granted XP for playing them (and rank points, in the case of Ranked leaderboards).&lt;/p&gt;&#xA;&lt;p&gt;Map submission is open to everyone, but we have higher standard than e.g. GameBanana or Steam Workshop. Notably:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Map Porting</title>
+      <link>https://docs.momentum-mod.org/guide/map_submission/map_porting/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/map_submission/map_porting/</guid>
+      <description>&lt;h1 id=&#34;introduction&#34;&gt;&#xD;&#xA;  Introduction&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#introduction&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;This guide gives an overview of all the steps required to officially port a map to Momentum Mod.&lt;/p&gt;&#xA;&lt;p&gt;Porting is open to everyone, but the number one rule for porters is to &lt;strong&gt;not&lt;/strong&gt; significantly change an existing map. We appreciate porting work but the map ultimately belongs to the author, and porters should not make significant visual or gameplay changes on maps without the author&amp;rsquo;s permission (including Easter eggs, sorry!).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Map Zoning</title>
+      <link>https://docs.momentum-mod.org/guide/map_submission/map_zoning/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/map_submission/map_zoning/</guid>
+      <description>&lt;h1 id=&#34;introduction&#34;&gt;&#xD;&#xA;  Introduction&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#introduction&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;Zoning is the process of defining the start, end, checkpoint, and stage areas of tracks on a map. This is required for all maps that are submitted to Momentum Mod. Zoning can be done in-game or in Hammer, both methods are described in this guide.&lt;/p&gt;&#xA;&lt;h1 id=&#34;general-guidelines&#34;&gt;&#xD;&#xA;  General Guidelines&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#general-guidelines&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;If a zone region&amp;rsquo;s location has a map teleport destination entity, we &lt;em&gt;highly&lt;/em&gt; prefer that it is used (rather than a custom arbitrary region destination coordinate) so the spot corresponds to a map teleport destination.&lt;/li&gt;&#xA;&lt;li&gt;Make sure each region teleport destination is inside the region.&lt;/li&gt;&#xA;&lt;li&gt;Avoid overlapping or touching regions for the same zone which could just be one region.&lt;/li&gt;&#xA;&lt;li&gt;Make sure points are placed precisely and aligned well with geometry.&lt;/li&gt;&#xA;&lt;li&gt;Fill stage/bonus teleport hub areas with a cancel zone for safety.&lt;/li&gt;&#xA;&lt;li&gt;Checkpoints should be placed where they can be hit consistently for better split comparisons. This means placing them in the middle of hallways rather than after a turn where the player can hit the checkpoint sooner or later depending on how much they cut the corner.&lt;/li&gt;&#xA;&lt;li&gt;Stages and bonuses should be given names if it helps make them more identifiable (either use the mapper&amp;rsquo;s name or the stage&amp;rsquo;s name if it has one).&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/map_porting/zoning_checkpoint_placement.png&#34; alt=&#34;Checkpoint Placement Suggestions&#34;&gt;&#xD;&#xA;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

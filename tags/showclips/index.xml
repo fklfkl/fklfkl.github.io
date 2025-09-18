@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Showclips on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/showclips/</link>
+    <description>Recent content in Showclips on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/showclips/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chat Commands</title>
+      <link>https://docs.momentum-mod.org/guide/chat_commands/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/chat_commands/</guid>
+      <description>&lt;p&gt;This guide covers all of the supported chat commands and potential inputs they have. These commands can be entered in chat at any time regardless of being in a lobby or not.&lt;/p&gt;&#xA;&lt;p&gt;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  All commands are activated by using &amp;ldquo;/&amp;rdquo; or &amp;ldquo;!&amp;rdquo; or &amp;ldquo;.&amp;rdquo; and then the trigger keywords listed below. Example: &amp;ldquo;/spec&amp;rdquo; or &amp;ldquo;.spec&amp;rdquo; or &amp;ldquo;!spec&amp;rdquo; all trigger the &amp;ldquo;Spectate Player&amp;rdquo; command.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;blockquote class=&#34;book-hint danger&#34;&gt;&#xD;&#xA;  Do not make &amp;ldquo;say binds&amp;rdquo;!! Instead, prefer to create binds to the linked commands. There will never be any exclusive chat commands; they all directly tie to console commands/variables!&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

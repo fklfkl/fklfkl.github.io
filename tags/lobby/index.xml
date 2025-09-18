@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lobby on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/lobby/</link>
+    <description>Recent content in Lobby on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/lobby/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_lobby_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_create/</guid>
+      <description>&lt;p&gt;Starts hosting a lobby.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_invite</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_invite/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_invite/</guid>
+      <description>&lt;p&gt;Opens the steam overlay with a list of friends to invite to the current lobby.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_leave</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_leave/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_leave/</guid>
+      <description>&lt;p&gt;Leaves the current lobby.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_max_players</title>
+      <link>https://docs.momentum-mod.org/var/mom_lobby_max_players/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_lobby_max_players/</guid>
+      <description>&lt;p&gt;Sets the maximum number of players allowed in lobbies you create.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_teleport</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_teleport/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_teleport/</guid>
+      <description>&lt;p&gt;Teleport to a given lobby member given their Steam ID or name.&#xA;The target must be on the same map.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_lobby_teleport aaa&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Teleports to player with name &lt;code&gt;aaa&lt;/code&gt;, &lt;code&gt;aaaa&lt;/code&gt;, &lt;code&gt;aaab&lt;/code&gt;, etc.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_lobby_teleport 99999999999999999&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Teleports to player with steam ID &lt;code&gt;99999999999999999&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_lobby_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_lobby_type/</guid>
+      <description>&lt;p&gt;Sets the type of lobby. Invite only = &lt;code&gt;0&lt;/code&gt;, Friends only = &lt;code&gt;1&lt;/code&gt;, Public = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_spectate</title>
+      <link>https://docs.momentum-mod.org/command/mom_spectate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_spectate/</guid>
+      <description>&lt;p&gt;Starts spectating.&#xA;Starts in free roam spectate mode if there are no active ghosts (players) on your map.&lt;/p&gt;&#xA;&lt;p&gt;Takes an optional parameter that is either the steam ID or name of the player to spectate.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_spectate&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Starts spectating.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_spectate &amp;lt;player-name-here&amp;gt;&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Starts spectating player with matching player name.&#xA;For example, &lt;code&gt;mom_spectate aaa&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;would start spectating player &lt;code&gt;aaa&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_spectate &amp;lt;steam-ID-here&amp;gt;&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Starts spectating the player with matching steam ID.&#xA;For example,&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_spectate_stop</title>
+      <link>https://docs.momentum-mod.org/command/mom_spectate_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_spectate_stop/</guid>
+      <description>&lt;p&gt;Stops spectating.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

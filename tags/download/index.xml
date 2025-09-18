@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Download on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/download/</link>
+    <description>Recent content in Download on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/download/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_map_delete_queue</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_delete_queue/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_delete_queue/</guid>
+      <description>&lt;p&gt;If enabled, maps will be queued to be deleted upon game close. Otherwise, maps are deleted the moment they are confirmed to have been removed from the maps library.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_download_auto</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_download_auto/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_download_auto/</guid>
+      <description>&lt;p&gt;If enabled, maps will automatically download when updated/added to the library.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_download_cancel_confirm</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_download_cancel_confirm/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_download_cancel_confirm/</guid>
+      <description>&lt;p&gt;If enabled, a confirmation box will pop up when cancelling downloads.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_download_queue</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_download_queue/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_download_queue/</guid>
+      <description>&lt;p&gt;If enabled, maps will be queued to download, allowing parallel downloads. The number of parallel downloads is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_map_download_queue_parallel/&#34; title=&#34;mom_map_download_queue_parallel&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_map_download_queue_parallel&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_download_queue_parallel</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_download_queue_parallel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_download_queue_parallel/</guid>
+      <description>&lt;p&gt;The number of parallel map downloads if &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_map_download_queue/&#34; title=&#34;mom_map_download_queue&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_map_download_queue&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is enabled.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

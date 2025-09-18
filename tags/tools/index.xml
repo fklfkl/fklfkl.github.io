@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tools on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/tools/</link>
+    <description>Recent content in Tools on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/tools/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Map Porting</title>
+      <link>https://docs.momentum-mod.org/guide/map_submission/map_porting/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/map_submission/map_porting/</guid>
+      <description>&lt;h1 id=&#34;introduction&#34;&gt;&#xD;&#xA;  Introduction&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#introduction&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;This guide gives an overview of all the steps required to officially port a map to Momentum Mod.&lt;/p&gt;&#xA;&lt;p&gt;Porting is open to everyone, but the number one rule for porters is to &lt;strong&gt;not&lt;/strong&gt; significantly change an existing map. We appreciate porting work but the map ultimately belongs to the author, and porters should not make significant visual or gameplay changes on maps without the author&amp;rsquo;s permission (including Easter eggs, sorry!).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hammer&#43;&#43; Setup</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/hammer_plus_plus_setup/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/hammer_plus_plus_setup/</guid>
+      <description>&lt;h2 id=&#34;background&#34;&gt;&#xD;&#xA;  Background&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#background&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Momentum Mod ships with a customized build of Hammer (named &amp;ldquo;Strata Hammer&amp;rdquo;) which includes some, but not all of Hammer++&amp;rsquo;s features. Our development has been geared more towards stability than new features, with a focus on porting to Qt for cross platform UI and bug fixing. While Strata Hammer should be perfectly usable (and we appreciate testers), it will be a while until Hammer++ features like accurate lighting preview are fully implemented. If you prefer using Hammer++, that is completely reasonable and this guide should get you set up.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

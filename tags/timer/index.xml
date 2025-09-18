@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Timer on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/timer/</link>
+    <description>Recent content in Timer on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/timer/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_hud_conc_timer_countdown</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</guid>
+      <description>&lt;p&gt;Toggles whether the countdown for the conc timer is shown.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles displaying the timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_fail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_fail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_fail_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer fail.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_finish_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_finish_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_finish_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer finish.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_start_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_start_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_start_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer start.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_stop_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_stop_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_stop_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer stop.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_restart</title>
+      <link>https://docs.momentum-mod.org/command/mom_restart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_restart/</guid>
+      <description>&lt;p&gt;Restarts the player to the start of the current track; the player is teleported to their start mark if they have one, otherwise they are teleported to the middle of the start zone.&#xA;If there is no start zone, the player will be teleported to the spawn position.&lt;/p&gt;&#xA;&lt;p&gt;Optionally takes a track number as a parameter, which can be used to get to bonus&#39;.&lt;/p&gt;&#xA;&lt;p&gt;In the tricksurf gamemode this teleports the player back to their currently tracked trick, if there is any.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_restart_stage</title>
+      <link>https://docs.momentum-mod.org/command/mom_restart_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_restart_stage/</guid>
+      <description>&lt;p&gt;Restarts the player to the start of the current stage on the current track; the player is teleported to their stage start mark if they have one, otherwise they are teleported to the middle of the stage zone.&lt;/p&gt;&#xA;&lt;p&gt;Optionally takes a stage number, or both stage and track numbers as parameters.&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  This command will only reset the timer if the desired stage and track is not the one the player is currently on.&#xA;Also, it deliberately does nothing on linear tracks and in the tricksurf gamemode.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_restart_stage&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_timer_stop</title>
+      <link>https://docs.momentum-mod.org/command/mom_timer_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_timer_stop/</guid>
+      <description>&lt;p&gt;Stops the timer if it is currently running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ui_time_default_precision</title>
+      <link>https://docs.momentum-mod.org/var/mom_ui_time_default_precision/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ui_time_default_precision/</guid>
+      <description>&lt;p&gt;Default time precision for UI displaying (g:time custom dialog variable handler).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_cancel</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_cancel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_cancel/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Zone that cancels the timer.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;track-number-track_numberinteger&#34;&gt;&#xD;&#xA;  Track Number (&lt;code&gt;track_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#track-number-track_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Track number that this entity belongs to. 0 = main map, 1+ = bonus (of that number).&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage this cancel zone is part of. If this track has no stages, leave this as Stage 1.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;1&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_checkpoint</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_checkpoint/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_checkpoint/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Zone used to denote progress in a linear map. zone_timer_start is automatically checkpoint (zone number) 1!&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;track-number-track_numberinteger&#34;&gt;&#xD;&#xA;  Track Number (&lt;code&gt;track_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#track-number-track_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Track number that this entity belongs to. 0 = main map, 1+ = bonus (of that number).&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage this checkpoint is part of. If this track has no stages, leave this as Stage 1.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_stage</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_stage/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Starting zone for each stage of a map. zone_timer_start is automatically stage 1!&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;stage-name-stage_namestring&#34;&gt;&#xD;&#xA;  Stage Name (&lt;code&gt;stage_name&amp;lt;string&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-name-stage_namestring&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;A custom name for this stage (optional).&lt;/p&gt;&#xA;&lt;p&gt;Default: [none set]&lt;/p&gt;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage number of this zone. NOTE: 1 is reserved for start! 2+ are free for your stage zones, so start at 2!&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_start</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_start/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Zone that starts the timer for a main map track or bonus track.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;stagebonus-name-stage_namestring&#34;&gt;&#xD;&#xA;  Stage/Bonus Name (&lt;code&gt;stage_name&amp;lt;string&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stagebonus-name-stage_namestring&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;A custom name for Stage 1 if this is a main track start, or a custom name for this track if it is a bonus start (optional).&lt;/p&gt;&#xA;&lt;p&gt;Default: [none set]&lt;/p&gt;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;track-number-track_numberinteger&#34;&gt;&#xD;&#xA;  Track Number (&lt;code&gt;track_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#track-number-track_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Track number that this entity belongs to. 0 = main map, 1+ = bonus (of that number).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_stop</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_stop/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/trigger_momentum_timer_stop/stop.jpg&#34; alt=&#34;Stop tool texture&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;A &lt;a href=&#34;https://developer.valvesoftware.com/wiki/Triggers&#34;&gt;trigger&lt;/a&gt; entity in Momentum Mod that ends the map or bonus upon entering it.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Looking for more general info on Zones?&lt;br&gt;&#xA;Check the &lt;a href=&#34;https://docs.momentum-mod.org/guide/zone-types/&#34;&gt;Zone Types page&lt;/a&gt;.&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  Keyvalues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Track Number&lt;/strong&gt; (track_number&amp;lt;&lt;strong&gt;integer&lt;/strong&gt;&amp;gt;)&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;The track that this zone belongs to:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;-1&lt;/strong&gt;: All Tracks&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;0&lt;/strong&gt;: Main Map&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;1+&lt;/strong&gt;: Bonus Tracks&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Zone Number&lt;/strong&gt; (zone_number&amp;lt;&lt;strong&gt;integer&lt;/strong&gt;&amp;gt;)&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;The zone number of the trigger:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Zone number 0 is reserved for invalid and stop triggers.&lt;/li&gt;&#xA;&lt;li&gt;Zone number 1 is reserved for start triggers.&lt;/li&gt;&#xA;&lt;li&gt;Zone numbers 2 and up are for stage / checkpoint triggers.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Cancel Timer&lt;/strong&gt; (cancel&amp;lt;&lt;strong&gt;choices&lt;/strong&gt;&amp;gt;)&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

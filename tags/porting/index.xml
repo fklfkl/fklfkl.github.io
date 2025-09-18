@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Porting on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/porting/</link>
+    <description>Recent content in Porting on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/porting/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Porting Goldsrc maps to Source</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/porting_goldsrc_to_source/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/porting_goldsrc_to_source/</guid>
+      <description>&lt;h2 id=&#34;before-you-start&#34;&gt;&#xD;&#xA;  Before you start&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#before-you-start&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Porting maps from Goldsrc to Source is not easy. Depending on the complexity of the map, be prepared to invest anywhere from 3 to 50+ hours into a single port. Prior experience with Valve&amp;rsquo;s Hammer Editor is helpful, however porting maps is entirely doable without ever having used Hammer before.&lt;/p&gt;&#xA;&lt;p&gt;This guide was primarily written in July of 2025. There is a small number of people who occasionally work on tools for the GoldSrc porting process, so depending on when you are reading this there may be some new ways to make the process easier. Search the web or ask in the Momentum Mod discord and you might find something useful.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Porting Quake 3 maps to Source</title>
+      <link>https://docs.momentum-mod.org/guide/mapping/porting_quake3_to_source/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/mapping/porting_quake3_to_source/</guid>
+      <description>&lt;p&gt;Before you start, you should know that maps with simple geometry work best for porting. Complex geometry can cause invalid solids as vertices tend to shift around if they are off grid, and you will be forced to recreate a lot of the brushes manually. Patches and props cannot be ported across either, so choose maps without those or you will have to spend a lot of time manually replacing them in Hammer.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Teleport on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/teleport/</link>
+    <description>Recent content in Teleport on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/teleport/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_eyetele</title>
+      <link>https://docs.momentum-mod.org/command/mom_eyetele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_eyetele/</guid>
+      <description>&lt;p&gt;Teleports the player to the solid that they are looking at.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_teleport</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_teleport/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_teleport/</guid>
+      <description>&lt;p&gt;Teleport to a given lobby member given their Steam ID or name.&#xA;The target must be on the same map.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_lobby_teleport aaa&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Teleports to player with name &lt;code&gt;aaa&lt;/code&gt;, &lt;code&gt;aaaa&lt;/code&gt;, &lt;code&gt;aaab&lt;/code&gt;, etc.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_lobby_teleport 99999999999999999&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Teleports to player with steam ID &lt;code&gt;99999999999999999&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_prog_tele</title>
+      <link>https://docs.momentum-mod.org/command/mom_prog_tele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_prog_tele/</guid>
+      <description>&lt;p&gt;Teleports the player to the last touched progress trigger.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_restart</title>
+      <link>https://docs.momentum-mod.org/command/mom_restart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_restart/</guid>
+      <description>&lt;p&gt;Restarts the player to the start of the current track; the player is teleported to their start mark if they have one, otherwise they are teleported to the middle of the start zone.&#xA;If there is no start zone, the player will be teleported to the spawn position.&lt;/p&gt;&#xA;&lt;p&gt;Optionally takes a track number as a parameter, which can be used to get to bonus&#39;.&lt;/p&gt;&#xA;&lt;p&gt;In the tricksurf gamemode this teleports the player back to their currently tracked trick, if there is any.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_restart_stage</title>
+      <link>https://docs.momentum-mod.org/command/mom_restart_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_restart_stage/</guid>
+      <description>&lt;p&gt;Restarts the player to the start of the current stage on the current track; the player is teleported to their stage start mark if they have one, otherwise they are teleported to the middle of the stage zone.&lt;/p&gt;&#xA;&lt;p&gt;Optionally takes a stage number, or both stage and track numbers as parameters.&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  This command will only reset the timer if the desired stage and track is not the one the player is currently on.&#xA;Also, it deliberately does nothing on linear tracks and in the tricksurf gamemode.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_restart_stage&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_current</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_current/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_current/</guid>
+      <description>&lt;p&gt;Teleports the player to their current saved location. Binding +mom_saveloc_current and holding the set key down, freezes the player and loads the saveloc. Releasing the set key (-mom_saveloc_current) will unfreeze the player.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_first</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_first/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_first/</guid>
+      <description>&lt;p&gt;Goes to the first saveloc in the list and teleports the player to it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_last</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_last/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_last/</guid>
+      <description>&lt;p&gt;Goes to the last saveloc in the list and teleports the player to it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_next</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_next/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_next/</guid>
+      <description>&lt;p&gt;Goes forwards through the saveloc list, while teleporting the player to each.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_prev</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_prev/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_prev/</guid>
+      <description>&lt;p&gt;Goes backwards through the saveloc list, while teleporting the player to each.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_map_tele</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_map_tele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_map_tele/</guid>
+      <description>&lt;p&gt;Teleports to a given map tele by index, which is 1-based.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_map_tele_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_map_tele_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_map_tele_create/</guid>
+      <description>&lt;p&gt;Creates a map teleport of a given name.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_tele_to_trick</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_tele_to_trick/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_tele_to_trick/</guid>
+      <description>&lt;p&gt;Teleports the player to the start zone of the given trick.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_teleport</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_teleport/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_teleport/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; A trigger volume that teleports entities that touch it. Entities are teleported to the Remote Destination, and have their angles set to that of the Remote Destination&#39;s. If a Local Destination Landmark is specified, teleported entities are offset from the target by their initial offset from the landmark, and their angles are left alone.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;spawnflags-spawnflagsflags&#34;&gt;&#xD;&#xA;  spawnflags (&lt;code&gt;spawnflags&amp;lt;flags&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#spawnflags-spawnflagsflags&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Description&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;          &lt;th&gt;Set by default&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Preserve angles even when a local landmark is not specified&lt;/td&gt;&#xA;          &lt;td&gt;32&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Teleport explosives&lt;/td&gt;&#xA;          &lt;td&gt;8388608&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Clients/Players&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: lightgreen&#34;&gt;Yes&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Allow ghosts to fire this trigger&lt;/td&gt;&#xA;          &lt;td&gt;8192&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;func_pushable&lt;/td&gt;&#xA;          &lt;td&gt;4&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Physics Objects&lt;/td&gt;&#xA;          &lt;td&gt;8&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Everything (not including physics debris)&lt;/td&gt;&#xA;          &lt;td&gt;64&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Physics debris&lt;/td&gt;&#xA;          &lt;td&gt;1024&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Correctly account for object mass (trigger_push used to assume 100Kg) and multiple component physobjs (car, blob&amp;hellip;)&lt;/td&gt;&#xA;          &lt;td&gt;4096&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: lightgreen&#34;&gt;Yes&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h3 id=&#34;remote-destination-targettarget_destination&#34;&gt;&#xD;&#xA;  Remote Destination (&lt;code&gt;target&amp;lt;target_destination&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#remote-destination-targettarget_destination&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The entity specifying the point to which the player should be teleported.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

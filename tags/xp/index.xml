@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Xp on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/xp/</link>
+    <description>Recent content in Xp on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/xp/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>XP Systems</title>
+      <link>https://docs.momentum-mod.org/guide/ranking_cosmetic_xp/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/ranking_cosmetic_xp/</guid>
+      <description>&lt;h2 id=&#34;ranked-points-system&#34;&gt;&#xD;&#xA;  Ranked-Points System&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#ranked-points-system&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;strong&gt;The points you earn from your time on a map is the sum of the points awarded from each of these 3 systems described below: WR/top10 points + formula points + group points.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  The systems described here are complete; we are in agreement that this is what the Ranked-Points should look like. The values chosen for percentiles, WR points, etc. are still up for debate; however, these should be simple to change later, should we decide to change them, because of the design of the system. For now, we consider the values to be informed-guess placeholders.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;There are no &amp;lsquo;base completion points&amp;rsquo;; the formula system somewhat accounts for this, but we&amp;rsquo;ve determined that it is not worth having a system of its own&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

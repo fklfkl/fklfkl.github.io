@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/docs/guide/</link>
+    <description>Recent content on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/docs/guide/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chat Commands</title>
+      <link>https://docs.momentum-mod.org/guide/chat_commands/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/chat_commands/</guid>
+      <description>&lt;p&gt;This guide covers all of the supported chat commands and potential inputs they have. These commands can be entered in chat at any time regardless of being in a lobby or not.&lt;/p&gt;&#xA;&lt;p&gt;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  All commands are activated by using &amp;ldquo;/&amp;rdquo; or &amp;ldquo;!&amp;rdquo; or &amp;ldquo;.&amp;rdquo; and then the trigger keywords listed below. Example: &amp;ldquo;/spec&amp;rdquo; or &amp;ldquo;.spec&amp;rdquo; or &amp;ldquo;!spec&amp;rdquo; all trigger the &amp;ldquo;Spectate Player&amp;rdquo; command.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;blockquote class=&#34;book-hint danger&#34;&gt;&#xD;&#xA;  Do not make &amp;ldquo;say binds&amp;rdquo;!! Instead, prefer to create binds to the linked commands. There will never be any exclusive chat commands; they all directly tie to console commands/variables!&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Collectibles</title>
+      <link>https://docs.momentum-mod.org/guide/collectibles/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/collectibles/</guid>
+      <description>&lt;p&gt;This guide covers how to use collectibles in Momentum Mod. Collectibles are a tool that lets mappers create non-linear, staged maps.&lt;/p&gt;&#xA;&lt;h2 id=&#34;prerequisites&#34;&gt;&#xD;&#xA;  Prerequisites&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#prerequisites&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;To follow this guide you should:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Be on Momentum 0.8.7+&lt;/li&gt;&#xA;&lt;li&gt;Have a working Hammer install with the Momentum FGD&lt;/li&gt;&#xA;&lt;li&gt;Some experience with entity I/O and filters&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;what-are-collectibles&#34;&gt;&#xD;&#xA;  What are Collectibles?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-are-collectibles&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Collectibles are any entity that the player must interact with to continue in the map. They can be thought of like pickups, but any entity can be a collectible, so long as the player can interact with it to &amp;ldquo;collect&amp;rdquo; it. The entity &lt;a href=&#34;https://docs.momentum-mod.org/entity/filter_momentum_collectibles&#34;&gt;&lt;code&gt;filter_momentum_collectibles&lt;/code&gt;&lt;/a&gt; is used to control entities based on how many collectibles the player has gathered.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Creating Docs Pages</title>
+      <link>https://docs.momentum-mod.org/guide/create_docs_page/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/create_docs_page/</guid>
+      <description>&lt;p&gt;All pages on this site are hosted in the &lt;a href=&#34;https://github.com/momentum-mod/docs&#34;&gt;Momentum Mod docs GitHub repository&lt;/a&gt;. The site uses &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt; with the &lt;a href=&#34;https://github.com/alex-shpak/hugo-book&#34;&gt;Hugo Book&lt;/a&gt;, and is entirely open source.&lt;/p&gt;&#xA;&lt;p&gt;Content on the site is written using &lt;a href=&#34;https://www.markdownguide.org/&#34;&gt;Markdown&lt;/a&gt;, a simple and lightweight markup language. This allows docs pages to be written in a much more accessible format than HTML.&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  If you&amp;rsquo;re having trouble with any parts of this guide, please feel free to ask for help in the &lt;code&gt;#docs&lt;/code&gt; channel on our &lt;a href=&#34;https://discord.gg/momentummod&#34;&gt;Discord&lt;/a&gt;. It&amp;rsquo;s completely fine if you&amp;rsquo;ve not used a command line or Git before, we&amp;rsquo;re happy to help you through the process.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;h2 id=&#34;setting-up-locally&#34;&gt;&#xD;&#xA;  Setting up Locally&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#setting-up-locally&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The two prerequisites for local development are:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gamemode Specific CFGs</title>
+      <link>https://docs.momentum-mod.org/guide/gamemode_specific_cfgs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemode_specific_cfgs/</guid>
+      <description>&lt;p&gt;This guide covers all gamemode-specific settings available to players, at least at the time of writing.&lt;/p&gt;&#xA;&lt;h2 id=&#34;config-files&#34;&gt;&#xD;&#xA;  Config Files&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#config-files&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;When the game loads into a map of a known gamemode, a specific config file located in &lt;code&gt;momentum/cfg/&lt;/code&gt; is executed if it exists.&#xA;The names of these config files correspond to the gamemode prefixes found in map names.&#xA;For instance, &lt;code&gt;momentum/cfg/sj.cfg&lt;/code&gt; will be executed when loading a sticky jump map, such as &lt;code&gt;sj_amazon&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Localization</title>
+      <link>https://docs.momentum-mod.org/guide/localization/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/localization/</guid>
+      <description>&lt;p&gt;As Momentum Mod aims to be a global platform for everyone around the world to enjoy, it only makes sense that we offer support for the various languages players may know. Unfortunately however, nobody on the Momentum Mod team knows every language, so we need your help!&lt;/p&gt;&#xA;&lt;h2 id=&#34;translating-on-poeditor&#34;&gt;&#xD;&#xA;  Translating on POEditor&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#translating-on-poeditor&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;To help with bringing Momentum Mod to your language, first &lt;strong&gt;&lt;a href=&#34;https://poeditor.com/join/project/LZnIxNDkJ4&#34;&gt;join our POEditor project&lt;/a&gt;&lt;/strong&gt; and join any languages with which you are comfortable helping out in.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Overriding Custom Assets</title>
+      <link>https://docs.momentum-mod.org/guide/override_custom_assets/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/override_custom_assets/</guid>
+      <description>&lt;p&gt;When the game boots, it scans the &lt;code&gt;momentum/custom/&lt;/code&gt; folder for VPK files and subfolders.&#xA;For steam users, this will be&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;Steam/steamapps/common/Momentum Mod/momentum/custom/&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;under the steam install path.&lt;/p&gt;&#xA;&lt;p&gt;Each VPK and subfolder is added as a &amp;ldquo;search custom&amp;rdquo;, meaning that the files inside them will override the default game&amp;rsquo;s files.&#xA;Using this is recommended over modifying the game&amp;rsquo;s files, as the &lt;code&gt;custom&lt;/code&gt; folder will persist when installing an update or using Steam&amp;rsquo;s &amp;ldquo;verify integrity of game files&amp;rdquo; feature.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Static HUD Menus</title>
+      <link>https://docs.momentum-mod.org/guide/custom_hud_menus/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/custom_hud_menus/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/custom-hud-menus_guide/custom-hud-menus-header.png&#34; alt=&#34;HUD Menu&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;This guide covers how to make a custom HUD menu, such as the saveloc or ruler menus.&#xA;Note that this does &lt;em&gt;not&lt;/em&gt; cover how to make custom Panorama menus more generally, just &lt;strong&gt;Static HUD menus&lt;/strong&gt;, which are controlled by &lt;code&gt;slot0-9&lt;/code&gt; keys and mimick the VGUI panels commonly used on game servers for e.g. &lt;code&gt;!nominate&lt;/code&gt;, &lt;code&gt;!votemap&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;hud-menus-overview&#34;&gt;&#xD;&#xA;  HUD menus overview&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#hud-menus-overview&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;HUD menus are a nice way to add many commands/cvars into a single menu.&#xA;There are a few HUD menus that ship with the game:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>XP Systems</title>
+      <link>https://docs.momentum-mod.org/guide/ranking_cosmetic_xp/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/ranking_cosmetic_xp/</guid>
+      <description>&lt;h2 id=&#34;ranked-points-system&#34;&gt;&#xD;&#xA;  Ranked-Points System&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#ranked-points-system&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;strong&gt;The points you earn from your time on a map is the sum of the points awarded from each of these 3 systems described below: WR/top10 points + formula points + group points.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  The systems described here are complete; we are in agreement that this is what the Ranked-Points should look like. The values chosen for percentiles, WR points, etc. are still up for debate; however, these should be simple to change later, should we decide to change them, because of the design of the system. For now, we consider the values to be informed-guess placeholders.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;There are no &amp;lsquo;base completion points&amp;rsquo;; the formula system somewhat accounts for this, but we&amp;rsquo;ve determined that it is not worth having a system of its own&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

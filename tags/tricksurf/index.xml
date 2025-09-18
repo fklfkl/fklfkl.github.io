@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tricksurf on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/tricksurf/</link>
+    <description>Recent content in Tricksurf on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/tricksurf/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/tricksurf/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/tricksurf/</guid>
+      <description>&lt;h2 id=&#34;what-is-tricksurf&#34;&gt;&#xD;&#xA;  What is Tricksurf?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-tricksurf&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;A spinoff mode formed from the Surf game mode, players can create and complete sequences of locations to surf to, known as tricks, for XP and bragging rights.&lt;/p&gt;&#xA;&lt;p&gt;Unlike regular surf, tricksurf typically has loosely defined goals that are not intentionally placed by the author of the surf map. Sometimes the most fun part of tricksurf is developing new tricks that are flashy and difficult, and then challenging your friends.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_map_tele</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_map_tele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_map_tele/</guid>
+      <description>&lt;p&gt;Teleports to a given map tele by index, which is 1-based.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_map_tele_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_map_tele_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_map_tele_create/</guid>
+      <description>&lt;p&gt;Creates a map teleport of a given name.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_record</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_record/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_record/</guid>
+      <description>&lt;p&gt;Starts recording zones to make a trick. Going into the trick zones during this mode will record the trick path to take.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_record_stop</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_record_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_record_stop/</guid>
+      <description>&lt;p&gt;Stops recording zones and makes the trick. Takes the name for it as a parameter.&#xA;This will be saved out to a file named after the map (&lt;code&gt;&amp;lt;mapname&amp;gt;.tricks&lt;/code&gt;) inside the &lt;code&gt;zones/&lt;/code&gt; folder.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_tele_to_trick</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_tele_to_trick/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_tele_to_trick/</guid>
+      <description>&lt;p&gt;Teleports the player to the start zone of the given trick.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_track_trick</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_track_trick/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_track_trick/</guid>
+      <description>&lt;p&gt;Tracks a trick to complete, taking the trick ID as the parameter.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_jump</title>
+      <link>https://docs.momentum-mod.org/command/toggle_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_jump/</guid>
+      <description>&lt;p&gt;Toggles jump input for gamemodes with autohop.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Command on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/categories/command/</link>
+    <description>Recent content in Command on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/categories/command/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>chat_open</title>
+      <link>https://docs.momentum-mod.org/command/chat_open/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/chat_open/</guid>
+      <description>&lt;p&gt;Opens the in-game chat window.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_menu_hide</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_hide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_hide/</guid>
+      <description>&lt;p&gt;Hides the currently open hud menu, if there is one.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_menu_reload</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_reload/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_reload/</guid>
+      <description>&lt;p&gt;Reloads the hud menu names for parameter completion for &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/hud_menu_show/&#34; title=&#34;hud_menu_show&#34;&gt;&#xD;&#xA;  &lt;code&gt;hud_menu_show&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;p&gt;The menu names are the file names of the files in &lt;code&gt;cfg/menus/&lt;/code&gt;, skipping those that end with &lt;code&gt;_default&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_menu_show</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_show/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_show/</guid>
+      <description>&lt;p&gt;Opens a hud menu. Accepts the hud menu itself.&lt;/p&gt;&#xA;&lt;p&gt;Calling this again with the same hud menu name will close the menu. Calling it with a different hud menu name will open that one after closing the currently opened one, if there is any.&lt;/p&gt;&#xA;&lt;p&gt;Has parameter completion that corresponds to the filenames in &lt;code&gt;cfg/menus&lt;/code&gt;, skipping those that end with &lt;code&gt;_default&lt;/code&gt;.&#xA;To parse the filenames again, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/hud_menu_reload/&#34; title=&#34;hud_menu_reload&#34;&gt;&#xD;&#xA;  &lt;code&gt;hud_menu_reload&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;hud_menu_show savelocmenu&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_reloadcontrols</title>
+      <link>https://docs.momentum-mod.org/command/hud_reloadcontrols/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_reloadcontrols/</guid>
+      <description>&lt;p&gt;Reloads the control resource files for hud elements.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_discord_debug</title>
+      <link>https://docs.momentum-mod.org/command/mom_discord_debug/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_discord_debug/</guid>
+      <description>&lt;p&gt;Helps debug Discord integration. Prints out the party ID (steam lobby ID), spectate secret, and join secret.&lt;/p&gt;&#xA;&lt;h3 id=&#34;join-secret&#34;&gt;&#xD;&#xA;  Join secret&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#join-secret&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;This includes the steam lobby ID and player&amp;rsquo;s steam ID in the format &lt;code&gt;SteamLobbyID;SteamID&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h3 id=&#34;spectate-secret&#34;&gt;&#xD;&#xA;  Spectate secret&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#spectate-secret&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The same as the join secret but is only updated when in a map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_eyetele</title>
+      <link>https://docs.momentum-mod.org/command/mom_eyetele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_eyetele/</guid>
+      <description>&lt;p&gt;Teleports the player to the solid that they are looking at.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_speedometer_loadcfg</title>
+      <link>https://docs.momentum-mod.org/command/mom_hud_speedometer_loadcfg/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_hud_speedometer_loadcfg/</guid>
+      <description>&lt;p&gt;Loads the speedometer setup for the current gamemode from &lt;code&gt;momentum/cfg/speedometer.vdf&lt;/code&gt;.&#xA;For steam users, this will be&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;Steam/steamapps/common/Momentum Mod/momentum/cfg/speedometer.vdf&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;under the steam install path.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_create/</guid>
+      <description>&lt;p&gt;Starts hosting a lobby.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_invite</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_invite/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_invite/</guid>
+      <description>&lt;p&gt;Opens the steam overlay with a list of friends to invite to the current lobby.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_leave</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_leave/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_leave/</guid>
+      <description>&lt;p&gt;Leaves the current lobby.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_teleport</title>
+      <link>https://docs.momentum-mod.org/command/mom_lobby_teleport/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_lobby_teleport/</guid>
+      <description>&lt;p&gt;Teleport to a given lobby member given their Steam ID or name.&#xA;The target must be on the same map.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_lobby_teleport aaa&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Teleports to player with name &lt;code&gt;aaa&lt;/code&gt;, &lt;code&gt;aaaa&lt;/code&gt;, &lt;code&gt;aaab&lt;/code&gt;, etc.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_lobby_teleport 99999999999999999&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Teleports to player with steam ID &lt;code&gt;99999999999999999&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mapcfg_add</title>
+      <link>https://docs.momentum-mod.org/command/mom_mapcfg_add/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_mapcfg_add/</guid>
+      <description>&lt;p&gt;Adds a command or convar to be executed on start of the map currently being played.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-example&#34;&gt;&#xD;&#xA;  Usage Example&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-example&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_mapcfg_add mom_mapcfg_print&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;If this is done while in a map, &lt;code&gt;mom_mapcfg_print&lt;/code&gt; will execute whenever that map is loaded.&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Recursion is blocked. That is, &lt;code&gt;mom_mapcfg_add mom_mapcfg_add&lt;/code&gt; will do nothing.&#xD;&#xA;&lt;/blockquote&gt;</description>
+    </item>
+    <item>
+      <title>mom_mapcfg_clear</title>
+      <link>https://docs.momentum-mod.org/command/mom_mapcfg_clear/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_mapcfg_clear/</guid>
+      <description>&lt;p&gt;Clears the commands/variables in the mapcfg for the current map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mapcfg_print</title>
+      <link>https://docs.momentum-mod.org/command/mom_mapcfg_print/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_mapcfg_print/</guid>
+      <description>&lt;p&gt;Prints out the commands/variables stored in the mapcfg for the current map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_practice</title>
+      <link>https://docs.momentum-mod.org/command/mom_practice/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_practice/</guid>
+      <description>&lt;p&gt;Toggles practice mode, allowing the player to fly around in noclip.&#xA;The player keeps their position and velocity when toggled off.&#xA;Additionally, holding the jump key in this mode prevents the player from being teleported.&lt;/p&gt;&#xA;&lt;p&gt;If toggled on during a run,&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;the timer will continue to tick&lt;/li&gt;&#xA;&lt;li&gt;when toggled off, the player will be teleported back to the position where they first toggled it on&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>mom_print_gamemode_vars</title>
+      <link>https://docs.momentum-mod.org/command/mom_print_gamemode_vars/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_print_gamemode_vars/</guid>
+      <description>&lt;p&gt;Prints out the currently set gamemode related variables (max velocity, air accelerate, etc.).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_prog_tele</title>
+      <link>https://docs.momentum-mod.org/command/mom_prog_tele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_prog_tele/</guid>
+      <description>&lt;p&gt;Teleports the player to the last touched progress trigger.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_goto</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_goto/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_goto/</guid>
+      <description>&lt;p&gt;Goes to the specified tick in the currently spectated replay.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_goto_end</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_goto_end/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_goto_end/</guid>
+      <description>&lt;p&gt;Goes to the end of the currently spectated replay.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_pause</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_pause/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_pause/</guid>
+      <description>&lt;p&gt;Toggles pausing and playing of the currently spectated replay.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_play</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_play/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_play/</guid>
+      <description>&lt;p&gt;Begins playback of a specified replay in first-person mode.&lt;/p&gt;&#xA;&lt;p&gt;This accepts an &lt;code&gt;mrf&lt;/code&gt; file. Eg:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_replay_play gamemode_mapname-hash&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_play_ghost</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_play_ghost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_play_ghost/</guid>
+      <description>&lt;p&gt;Begins playback of a replay as a ghost.&lt;/p&gt;&#xA;&lt;p&gt;This accepts an &lt;code&gt;mrf&lt;/code&gt; file. Eg:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_replay_play_ghost gamemode_mapname-hash&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_play_loaded</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_play_loaded/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_play_loaded/</guid>
+      <description>&lt;p&gt;Begins playback of a loaded replay in first person, if there is one.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_restart</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_restart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_restart/</guid>
+      <description>&lt;p&gt;Restarts the current spectated replay, if there is one.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_stop</title>
+      <link>https://docs.momentum-mod.org/command/mom_replay_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_replay_stop/</guid>
+      <description>&lt;p&gt;Stops playing the current replay.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_restart</title>
+      <link>https://docs.momentum-mod.org/command/mom_restart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_restart/</guid>
+      <description>&lt;p&gt;Restarts the player to the start of the current track; the player is teleported to their start mark if they have one, otherwise they are teleported to the middle of the start zone.&#xA;If there is no start zone, the player will be teleported to the spawn position.&lt;/p&gt;&#xA;&lt;p&gt;Optionally takes a track number as a parameter, which can be used to get to bonus&#39;.&lt;/p&gt;&#xA;&lt;p&gt;In the tricksurf gamemode this teleports the player back to their currently tracked trick, if there is any.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_restart_stage</title>
+      <link>https://docs.momentum-mod.org/command/mom_restart_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_restart_stage/</guid>
+      <description>&lt;p&gt;Restarts the player to the start of the current stage on the current track; the player is teleported to their stage start mark if they have one, otherwise they are teleported to the middle of the stage zone.&lt;/p&gt;&#xA;&lt;p&gt;Optionally takes a stage number, or both stage and track numbers as parameters.&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  This command will only reset the timer if the desired stage and track is not the one the player is currently on.&#xA;Also, it deliberately does nothing on linear tracks and in the tricksurf gamemode.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_restart_stage&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_close</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_close/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_close/</guid>
+      <description>&lt;p&gt;Closes the saveloc menu.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_create/</guid>
+      <description>&lt;p&gt;Creates a saveloc which saves the player&amp;rsquo;s state.&#xA;When called in a start zone, creates a start mark instead (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_start_mark_create/&#34; title=&#34;mom_start_mark_create&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_start_mark_create&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_current</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_current/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_current/</guid>
+      <description>&lt;p&gt;Teleports the player to their current saved location. Binding +mom_saveloc_current and holding the set key down, freezes the player and loads the saveloc. Releasing the set key (-mom_saveloc_current) will unfreeze the player.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_import</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_import/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_import/</guid>
+      <description>&lt;p&gt;Imports savelocs from another map into the current map.&#xA;Includes parameter autocompletion, which fills with maps that have at least one saveloc.&lt;/p&gt;&#xA;&lt;p&gt;Does nothing if the player is not in a map.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-example&#34;&gt;&#xD;&#xA;  Usage Example&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-example&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_saveloc_import surf_example&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Imports &lt;code&gt;surf_example&lt;/code&gt;&amp;rsquo;s savelocs into the current map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_first</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_first/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_first/</guid>
+      <description>&lt;p&gt;Goes to the first saveloc in the list and teleports the player to it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_goto</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_goto/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_goto/</guid>
+      <description>&lt;p&gt;Goes to the given saveloc number in the list, teleporting the player to it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_saveloc_create&#34;&gt;&lt;code&gt;mom_saveloc_create&lt;/code&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Creates a save, starting at the number 1&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_saveloc_nav_goto 1&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Teleports the player to the first save created.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_last</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_last/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_last/</guid>
+      <description>&lt;p&gt;Goes to the last saveloc in the list and teleports the player to it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_next</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_next/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_next/</guid>
+      <description>&lt;p&gt;Goes forwards through the saveloc list, while teleporting the player to each.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_prev</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_prev/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_prev/</guid>
+      <description>&lt;p&gt;Goes backwards through the saveloc list, while teleporting the player to each.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_remove_all</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_remove_all/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_remove_all/</guid>
+      <description>&lt;p&gt;Removes all of the created savelocs for the current map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_remove_current</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_remove_current/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_remove_current/</guid>
+      <description>&lt;p&gt;Removes the current saveloc.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_spectate</title>
+      <link>https://docs.momentum-mod.org/command/mom_spectate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_spectate/</guid>
+      <description>&lt;p&gt;Starts spectating.&#xA;Starts in free roam spectate mode if there are no active ghosts (players) on your map.&lt;/p&gt;&#xA;&lt;p&gt;Takes an optional parameter that is either the steam ID or name of the player to spectate.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_spectate&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Starts spectating.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_spectate &amp;lt;player-name-here&amp;gt;&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Starts spectating player with matching player name.&#xA;For example, &lt;code&gt;mom_spectate aaa&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;would start spectating player &lt;code&gt;aaa&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_spectate &amp;lt;steam-ID-here&amp;gt;&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Starts spectating the player with matching steam ID.&#xA;For example,&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_spectate_stop</title>
+      <link>https://docs.momentum-mod.org/command/mom_spectate_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_spectate_stop/</guid>
+      <description>&lt;p&gt;Stops spectating.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_stage_mark_clear</title>
+      <link>https://docs.momentum-mod.org/command/mom_stage_mark_clear/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_stage_mark_clear/</guid>
+      <description>&lt;p&gt;Clears the current stage zone&amp;rsquo;s saved start location if there is one.&#xA;Optionally accepts a stage number.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-example&#34;&gt;&#xD;&#xA;  Usage Example&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-example&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_start_mark_clear&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Clears the current stage zone&amp;rsquo;s start mark.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_start_mark_clear 5&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Clears stage 5&amp;rsquo;s start mark.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_start_mark_clear</title>
+      <link>https://docs.momentum-mod.org/command/mom_start_mark_clear/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_start_mark_clear/</guid>
+      <description>&lt;p&gt;Clears the current track&amp;rsquo;s saved start location if there is one.&#xA;Optionally accepts a track number.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-example&#34;&gt;&#xD;&#xA;  Usage Example&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-example&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_start_mark_clear&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Clears the start mark on the current track.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_start_mark_clear 2&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Clears the start mark on track 2.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_start_mark_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_start_mark_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_start_mark_create/</guid>
+      <description>&lt;p&gt;If in a start zone, creates a start mark (a customized starting location/angle) for the current track.&#xA;Start marks are saved with savelocs in &lt;code&gt;momentum/savedlocs.txt&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;If in a stage zone, creates a temporary start mark which is wiped every run.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_strafesync_reset</title>
+      <link>https://docs.momentum-mod.org/command/mom_strafesync_reset/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_strafesync_reset/</guid>
+      <description>&lt;p&gt;If the timer is disabled, this command resets the strafe sync.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_timer_stop</title>
+      <link>https://docs.momentum-mod.org/command/mom_timer_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_timer_stop/</guid>
+      <description>&lt;p&gt;Stops the timer if it is currently running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_map_tele</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_map_tele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_map_tele/</guid>
+      <description>&lt;p&gt;Teleports to a given map tele by index, which is 1-based.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_map_tele_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_map_tele_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_map_tele_create/</guid>
+      <description>&lt;p&gt;Creates a map teleport of a given name.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_record</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_record/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_record/</guid>
+      <description>&lt;p&gt;Starts recording zones to make a trick. Going into the trick zones during this mode will record the trick path to take.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_record_stop</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_record_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_record_stop/</guid>
+      <description>&lt;p&gt;Stops recording zones and makes the trick. Takes the name for it as a parameter.&#xA;This will be saved out to a file named after the map (&lt;code&gt;&amp;lt;mapname&amp;gt;.tricks&lt;/code&gt;) inside the &lt;code&gt;zones/&lt;/code&gt; folder.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_tele_to_trick</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_tele_to_trick/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_tele_to_trick/</guid>
+      <description>&lt;p&gt;Teleports the player to the start zone of the given trick.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_tricks_track_trick</title>
+      <link>https://docs.momentum-mod.org/command/mom_tricks_track_trick/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_tricks_track_trick/</guid>
+      <description>&lt;p&gt;Tracks a trick to complete, taking the trick ID as the parameter.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_version</title>
+      <link>https://docs.momentum-mod.org/command/mom_version/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_version/</guid>
+      <description>&lt;p&gt;Prints the current installed version of Momentum Mod.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_back</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_back/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_back/</guid>
+      <description>&lt;p&gt;Goes back a step when zone building.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_cancel</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_cancel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_cancel/</guid>
+      <description>&lt;p&gt;Cancels the building of the current zone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_create/</guid>
+      <description>&lt;p&gt;Creates the zone that you are done building.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_delete</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_delete/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_delete/</guid>
+      <description>&lt;p&gt;Deletes zone types. Accepts start/stop/stage/checkpoint or an entity index.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete start&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the start zone.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete stop&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the end zone.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete stage&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes all stage zones.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete checkpoint&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes all checkpoint zones.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_delete 5&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Deletes the entity with index of 5 if it is a zone entity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_edit_existing</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_edit_existing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_edit_existing/</guid>
+      <description>&lt;p&gt;Edits an existing zone. Only accepts an entity index.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_generate</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_generate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_generate/</guid>
+      <description>&lt;p&gt;Generates the .zon file for map zones.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_mark</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_mark/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_mark/</guid>
+      <description>&lt;p&gt;Starts building a zone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_showmenu</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_showmenu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_showmenu/</guid>
+      <description>&lt;p&gt;Shows the zoning menu.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_setlook</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_start_setlook/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_start_setlook/</guid>
+      <description>&lt;p&gt;Sets the angle the player is looking towards when teleporting to the start zone. Takes in yaw in degrees or uses your current looking angle.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_start_setlook&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Uses the yaw of your current looking angle.&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_zone_start_setlook 10&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Uses the yaw of 10 degrees.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zoomin</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_zoomin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_zoomin/</guid>
+      <description>&lt;p&gt;Decreases the maximum distance of the zoning reticle. The amount decreased is equivalent to the grid size (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_grid/&#34; title=&#34;mom_zone_grid&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_grid&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zoomout</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_zoomout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_zoomout/</guid>
+      <description>&lt;p&gt;Increases the maximum distance of the zoning reticle. The amount increased is equivalent to the grid size (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_grid/&#34; title=&#34;mom_zone_grid&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_grid&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_duck</title>
+      <link>https://docs.momentum-mod.org/command/toggle_duck/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_duck/</guid>
+      <description>&lt;p&gt;Toggles duck input.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_jump</title>
+      <link>https://docs.momentum-mod.org/command/toggle_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_jump/</guid>
+      <description>&lt;p&gt;Toggles jump input for gamemodes with autohop.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_speed</title>
+      <link>https://docs.momentum-mod.org/command/toggle_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_speed/</guid>
+      <description>&lt;p&gt;Toggles sprint input for gamemodes with the ability to &lt;code&gt;+speed&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_walk</title>
+      <link>https://docs.momentum-mod.org/command/toggle_walk/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_walk/</guid>
+      <description>&lt;p&gt;Toggles walk input for gamemodes with the ability to &lt;code&gt;+walk&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>weapon_reload_script_current</title>
+      <link>https://docs.momentum-mod.org/command/weapon_reload_script_current/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/weapon_reload_script_current/</guid>
+      <description>&lt;p&gt;Reloads the weapon script for the current weapon.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>weapon_reload_scripts</title>
+      <link>https://docs.momentum-mod.org/command/weapon_reload_scripts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/weapon_reload_scripts/</guid>
+      <description>&lt;p&gt;Reloads all weapon scripts.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hud on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/hud/</link>
+    <description>Recent content in Hud on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/hud/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>chat_open</title>
+      <link>https://docs.momentum-mod.org/command/chat_open/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/chat_open/</guid>
+      <description>&lt;p&gt;Opens the in-game chat window.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gamemode Specific CFGs</title>
+      <link>https://docs.momentum-mod.org/guide/gamemode_specific_cfgs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemode_specific_cfgs/</guid>
+      <description>&lt;p&gt;This guide covers all gamemode-specific settings available to players, at least at the time of writing.&lt;/p&gt;&#xA;&lt;h2 id=&#34;config-files&#34;&gt;&#xD;&#xA;  Config Files&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#config-files&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;When the game loads into a map of a known gamemode, a specific config file located in &lt;code&gt;momentum/cfg/&lt;/code&gt; is executed if it exists.&#xA;The names of these config files correspond to the gamemode prefixes found in map names.&#xA;For instance, &lt;code&gt;momentum/cfg/sj.cfg&lt;/code&gt; will be executed when loading a sticky jump map, such as &lt;code&gt;sj_amazon&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_menu_hide</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_hide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_hide/</guid>
+      <description>&lt;p&gt;Hides the currently open hud menu, if there is one.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_menu_reload</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_reload/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_reload/</guid>
+      <description>&lt;p&gt;Reloads the hud menu names for parameter completion for &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/hud_menu_show/&#34; title=&#34;hud_menu_show&#34;&gt;&#xD;&#xA;  &lt;code&gt;hud_menu_show&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;p&gt;The menu names are the file names of the files in &lt;code&gt;cfg/menus/&lt;/code&gt;, skipping those that end with &lt;code&gt;_default&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_menu_show</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_show/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_show/</guid>
+      <description>&lt;p&gt;Opens a hud menu. Accepts the hud menu itself.&lt;/p&gt;&#xA;&lt;p&gt;Calling this again with the same hud menu name will close the menu. Calling it with a different hud menu name will open that one after closing the currently opened one, if there is any.&lt;/p&gt;&#xA;&lt;p&gt;Has parameter completion that corresponds to the filenames in &lt;code&gt;cfg/menus&lt;/code&gt;, skipping those that end with &lt;code&gt;_default&lt;/code&gt;.&#xA;To parse the filenames again, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/hud_menu_reload/&#34; title=&#34;hud_menu_reload&#34;&gt;&#xD;&#xA;  &lt;code&gt;hud_menu_reload&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;hud_menu_show savelocmenu&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_reloadcontrols</title>
+      <link>https://docs.momentum-mod.org/command/hud_reloadcontrols/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_reloadcontrols/</guid>
+      <description>&lt;p&gt;Reloads the control resource files for hud elements.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_chat_timestamps_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_chat_timestamps_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_chat_timestamps_enable/</guid>
+      <description>&lt;p&gt;Toggles timestamps on chat messages.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_comparisons_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_comparisons_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_comparisons_enable/</guid>
+      <description>&lt;p&gt;Shows the run comparison panel. 0 = OFF, 1 = ON&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_enable/</guid>
+      <description>&lt;p&gt;Toggles whether concs have their fuse timer displayed above them as an entity panel.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</guid>
+      <description>&lt;p&gt;The amount of units to linearly fade the conc ent panel over. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels fade after a certain distance. This distance is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/&#34; title=&#34;mom_hud_conc_entpanels_fade_start&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_start&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/&#34; title=&#34;mom_hud_conc_entpanels_fade_dist&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_dist&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_start</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</guid>
+      <description>&lt;p&gt;The distance (in units) at which conc entity panels start to fade. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_label_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_label_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_label_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels display a label with the remaining fuse timer in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_panel_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_panel_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_panel_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the cont entity panels display the panel with the remaining fuse timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_countdown</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</guid>
+      <description>&lt;p&gt;Toggles whether the countdown for the conc timer is shown.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_color/</guid>
+      <description>&lt;p&gt;RGB color of the damage indicator. Alpha is ignored.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the damage indicator.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_maxheight</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxheight/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxheight/</guid>
+      <description>&lt;p&gt;Height of the damage indicator at maximum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_maxlifetime</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxlifetime/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxlifetime/</guid>
+      <description>&lt;p&gt;How long the damage indicator stays on screen at maximum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_maxwidth</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxwidth/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxwidth/</guid>
+      <description>&lt;p&gt;Width of the damage indicator at maximum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_minheight</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minheight/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minheight/</guid>
+      <description>&lt;p&gt;Height of the damage indicator at minimum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_minlifetime</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minlifetime/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minlifetime/</guid>
+      <description>&lt;p&gt;How long the damage indicator stays on screen at minimum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_minwidth</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minwidth/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minwidth/</guid>
+      <description>&lt;p&gt;Width of the damage indicator at minimum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_radius</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_radius/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_radius/</guid>
+      <description>&lt;p&gt;How far away the damage indicators are from the crosshair.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_author_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_author_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_author_enable/</guid>
+      <description>&lt;p&gt;Toggles showing author(s) in the map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_mapname_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_mapname_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_mapname_enable/</guid>
+      <description>&lt;p&gt;Toggles showing map name in map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_numzones_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_numzones_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_numzones_enable/</guid>
+      <description>&lt;p&gt;Toggles showing number of zones in the map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_tier_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_tier_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_tier_enable/</guid>
+      <description>&lt;p&gt;Toggles showing tier in map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_zonetype_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_zonetype_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_zonetype_enable/</guid>
+      <description>&lt;p&gt;Toggles showing zone type (staged or linear) in map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_chargemeter_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the chargemeter when the sticky launcher is actively equipped.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_chargemeter_units</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_units/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_units/</guid>
+      <description>&lt;p&gt;Toggles showing the chargemeter units. Off = &lt;code&gt;0&lt;/code&gt;, UPS (900-2400) = &lt;code&gt;1&lt;/code&gt;, Percentage (0% = 900UPS, 100% = 2400UPS) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_stickycount_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_stickycount_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_stickycount_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb counter.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_spectator_info_name_count</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_spectator_info_name_count/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_spectator_info_name_count/</guid>
+      <description>&lt;p&gt;The max number of names to print of who is spectating you. Unlimited = &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_spectator_info_show</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_spectator_info_show/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_spectator_info_show/</guid>
+      <description>&lt;p&gt;Toggles showing the spectator panel. Off = &lt;code&gt;0&lt;/code&gt;, On when there are spectators = &lt;code&gt;1&lt;/code&gt;, Always on = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_spectator_info_show_names</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_spectator_info_show_names/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_spectator_info_show_names/</guid>
+      <description>&lt;p&gt;Toggles showing the names of who is spectating you.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_speedometer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_speedometer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_speedometer_enable/</guid>
+      <description>&lt;p&gt;Toggles the entire speedometer panel on or off.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_speedometer_fps</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_speedometer_fps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_speedometer_fps/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Setting this value to &lt;code&gt;0&lt;/code&gt; removes the limit (uncapped)&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Controls the rate at which the axis speedometers (absolute, horizontal, and vertical) update.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_speedometer_loadcfg</title>
+      <link>https://docs.momentum-mod.org/command/mom_hud_speedometer_loadcfg/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_hud_speedometer_loadcfg/</guid>
+      <description>&lt;p&gt;Loads the speedometer setup for the current gamemode from &lt;code&gt;momentum/cfg/speedometer.vdf&lt;/code&gt;.&#xA;For steam users, this will be&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;Steam/steamapps/common/Momentum Mod/momentum/cfg/speedometer.vdf&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;under the steam install path.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_status_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_status_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_status_enable/</guid>
+      <description>&lt;p&gt;Toggles showing hud status, which displays information about which zone you are in, which saveloc was last loaded, whether you are in practice mode, etc.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_colorize</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_colorize/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_colorize/</guid>
+      <description>&lt;p&gt;Toggles strafesync data colorization type. Off = &lt;code&gt;0&lt;/code&gt;, On (Based on acceleration) = &lt;code&gt;1&lt;/code&gt;, On (Based on percentage) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_draw</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_draw/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_draw/</guid>
+      <description>&lt;p&gt;Toggles displaying strafesync data. Off = &lt;code&gt;0&lt;/code&gt;, Only timer = &lt;code&gt;1&lt;/code&gt;, Always (apart from practice mode) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_drawbar</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_drawbar/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_drawbar/</guid>
+      <description>&lt;p&gt;Toggles displaying the visual strafe sync bar.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_type/</guid>
+      <description>&lt;p&gt;Toggles the strafe sync type. Sync1 (perfect strafe ticks / total strafe ticks) = &lt;code&gt;1&lt;/code&gt;, Sync2 (accel ticks / total strafe ticks) = &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles displaying the timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_versioninfo_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_versioninfo_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_versioninfo_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the current momentum version.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_weaponselection_sound_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_weaponselection_sound_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_weaponselection_sound_enable/</guid>
+      <description>&lt;p&gt;Toggles playing the weapon switch sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_showkeypresses</title>
+      <link>https://docs.momentum-mod.org/var/mom_showkeypresses/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_showkeypresses/</guid>
+      <description>&lt;p&gt;Toggles showing keypresses and strafe/jump counter.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ui_time_default_precision</title>
+      <link>https://docs.momentum-mod.org/var/mom_ui_time_default_precision/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ui_time_default_precision/</guid>
+      <description>&lt;p&gt;Default time precision for UI displaying (g:time custom dialog variable handler).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_showmenu</title>
+      <link>https://docs.momentum-mod.org/command/mom_zone_showmenu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_zone_showmenu/</guid>
+      <description>&lt;p&gt;Shows the zoning menu.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Overriding Custom Assets</title>
+      <link>https://docs.momentum-mod.org/guide/override_custom_assets/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/override_custom_assets/</guid>
+      <description>&lt;p&gt;When the game boots, it scans the &lt;code&gt;momentum/custom/&lt;/code&gt; folder for VPK files and subfolders.&#xA;For steam users, this will be&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;Steam/steamapps/common/Momentum Mod/momentum/custom/&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;under the steam install path.&lt;/p&gt;&#xA;&lt;p&gt;Each VPK and subfolder is added as a &amp;ldquo;search custom&amp;rdquo;, meaning that the files inside them will override the default game&amp;rsquo;s files.&#xA;Using this is recommended over modifying the game&amp;rsquo;s files, as the &lt;code&gt;custom&lt;/code&gt; folder will persist when installing an update or using Steam&amp;rsquo;s &amp;ldquo;verify integrity of game files&amp;rdquo; feature.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Static HUD Menus</title>
+      <link>https://docs.momentum-mod.org/guide/custom_hud_menus/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/custom_hud_menus/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/custom-hud-menus_guide/custom-hud-menus-header.png&#34; alt=&#34;HUD Menu&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;This guide covers how to make a custom HUD menu, such as the saveloc or ruler menus.&#xA;Note that this does &lt;em&gt;not&lt;/em&gt; cover how to make custom Panorama menus more generally, just &lt;strong&gt;Static HUD menus&lt;/strong&gt;, which are controlled by &lt;code&gt;slot0-9&lt;/code&gt; keys and mimick the VGUI panels commonly used on game servers for e.g. &lt;code&gt;!nominate&lt;/code&gt;, &lt;code&gt;!votemap&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;hud-menus-overview&#34;&gt;&#xD;&#xA;  HUD menus overview&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#hud-menus-overview&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;HUD menus are a nice way to add many commands/cvars into a single menu.&#xA;There are a few HUD menus that ship with the game:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

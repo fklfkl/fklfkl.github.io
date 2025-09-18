@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Speedometer on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/speedometer/</link>
+    <description>Recent content in Speedometer on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/speedometer/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_hud_speedometer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_speedometer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_speedometer_enable/</guid>
+      <description>&lt;p&gt;Toggles the entire speedometer panel on or off.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_speedometer_fps</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_speedometer_fps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_speedometer_fps/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Setting this value to &lt;code&gt;0&lt;/code&gt; removes the limit (uncapped)&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Controls the rate at which the axis speedometers (absolute, horizontal, and vertical) update.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_speedometer_loadcfg</title>
+      <link>https://docs.momentum-mod.org/command/mom_hud_speedometer_loadcfg/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_hud_speedometer_loadcfg/</guid>
+      <description>&lt;p&gt;Loads the speedometer setup for the current gamemode from &lt;code&gt;momentum/cfg/speedometer.vdf&lt;/code&gt;.&#xA;For steam users, this will be&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;Steam/steamapps/common/Momentum Mod/momentum/cfg/speedometer.vdf&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;under the steam install path.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

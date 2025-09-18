@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Stage on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/stage/</link>
+    <description>Recent content in Stage on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/stage/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_stage_mark_clear</title>
+      <link>https://docs.momentum-mod.org/command/mom_stage_mark_clear/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_stage_mark_clear/</guid>
+      <description>&lt;p&gt;Clears the current stage zone&amp;rsquo;s saved start location if there is one.&#xA;Optionally accepts a stage number.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-example&#34;&gt;&#xD;&#xA;  Usage Example&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-example&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_start_mark_clear&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Clears the current stage zone&amp;rsquo;s start mark.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_start_mark_clear 5&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Clears stage 5&amp;rsquo;s start mark.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_start_mark_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_start_mark_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_start_mark_create/</guid>
+      <description>&lt;p&gt;If in a start zone, creates a start mark (a customized starting location/angle) for the current track.&#xA;Start marks are saved with savelocs in &lt;code&gt;momentum/savedlocs.txt&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;If in a stage zone, creates a temporary start mark which is wiped every run.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</guid>
+      <description>&lt;p&gt;Color of the stage zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the stage zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_type/</guid>
+      <description>&lt;p&gt;Changes the type of zone to be created when using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_mark/&#34; title=&#34;mom_zone_mark&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_mark&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; / &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_create/&#34; title=&#34;mom_zone_create&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_create&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;ldquo;auto&amp;rdquo; - Creates a start zone unless one already exists, in which case an end zone is created.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;start&amp;rdquo; - Start zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;end&amp;rdquo; - End zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;stage&amp;rdquo; - Stage zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;checkpoint&amp;rdquo; - Checkpoint zone.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_stage</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_stage/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Starting zone for each stage of a map. zone_timer_start is automatically stage 1!&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;stage-name-stage_namestring&#34;&gt;&#xD;&#xA;  Stage Name (&lt;code&gt;stage_name&amp;lt;string&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-name-stage_namestring&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;A custom name for this stage (optional).&lt;/p&gt;&#xA;&lt;p&gt;Default: [none set]&lt;/p&gt;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage number of this zone. NOTE: 1 is reserved for start! 2+ are free for your stage zones, so start at 2!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

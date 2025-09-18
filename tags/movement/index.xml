@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Movement on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/movement/</link>
+    <description>Recent content in Movement on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/movement/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_df_physics</title>
+      <link>https://docs.momentum-mod.org/var/mom_df_physics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_df_physics/</guid>
+      <description>&lt;p&gt;Defrag physics mode (0 = VQ3, 1 = CPM).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_enable_overlapping_keys</title>
+      <link>https://docs.momentum-mod.org/var/mom_enable_overlapping_keys/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_enable_overlapping_keys/</guid>
+      <description>&lt;p&gt;If enabled, the game will allow you to press 2+ keys at once which will null out movement gain.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mapfinished_movement_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_mapfinished_movement_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mapfinished_movement_enable/</guid>
+      <description>&lt;p&gt;Toggles being able to move after completing a run.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_allow_zero_gravity</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_allow_zero_gravity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_allow_zero_gravity/</guid>
+      <description>&lt;p&gt;Allows zero gravity scale instead of falling back on normal gravity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_cap</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_cap/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_cap/</guid>
+      <description>&lt;p&gt;The max horizontal speed the player can keep after a jump in conc. 0 is no speed cap.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_friction</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction/</guid>
+      <description>&lt;p&gt;The amount of friction to apply when jumping in conc, if over the minimum speed set in&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed&#34;&gt;&lt;code&gt;mom_mv_conc_bhop_friction_speed&lt;/code&gt;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_friction_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed/</guid>
+      <description>&lt;p&gt;Minimum horizontal speed before friction starts applying while jumping in conc. 0 = no friction applied.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_cap_bhops_on_ramps</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_cap_bhops_on_ramps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_cap_bhops_on_ramps/</guid>
+      <description>&lt;p&gt;If bhop capping is enabled, this caps jump speed on ramps as well. 1 = ON, 0 = OFF.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_accelerate</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_accelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_accelerate/</guid>
+      <description>&lt;p&gt;The amount of ground acceleration to apply while crouchsliding in conc.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_friction</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_friction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_friction/</guid>
+      <description>&lt;p&gt;The amount of friction to apply in conc while crouchsliding.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_speed/</guid>
+      <description>&lt;p&gt;Minimum speed to initiate a crouchslide in conc. 0 = OFF.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_use_airaccel</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_use_airaccel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_use_airaccel/</guid>
+      <description>&lt;p&gt;The type of acceleration to use when crouchsliding in conc. 0 = Ground, 1 = Air.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_fast_ramps_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_fast_ramps_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_fast_ramps_enable/</guid>
+      <description>&lt;p&gt;Enables fast Quake 2-like rampslides in conc. 1 = ON, 0 = OFF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_considered_on_ground</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_considered_on_ground/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_considered_on_ground/</guid>
+      <description>&lt;p&gt;Amount of units off the ground the player needs to be before being considered on the ground.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_disable_impact_view_punch</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_disable_impact_view_punch/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_disable_impact_view_punch/</guid>
+      <description>&lt;p&gt;Disables view roll upon hitting objects at high speeds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_downhill_slopes</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_downhill_slopes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_downhill_slopes/</guid>
+      <description>&lt;p&gt;Fixes RNG in which the player would hit slopes in a downhill direction and not gain any horizontal speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_duck_collision</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_duck_collision/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_duck_collision/</guid>
+      <description>&lt;p&gt;Fixes headbugs by updating the player&amp;rsquo;s bounding box after the duck code instead of at the end of each tick.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_duck_key_desync</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_duck_key_desync/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_duck_key_desync/</guid>
+      <description>&lt;p&gt;Handle desync between the duck key being pressed and the real duck state better. (e.g. when the duck state is changed by a saveloc)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_duck_transitions</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_duck_transitions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_duck_transitions/</guid>
+      <description>&lt;p&gt;Fixes the Quantum Crouch glitch when reducking during stand animation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_edges</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_edges/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_edges/</guid>
+      <description>&lt;p&gt;Prevents undesired edgebugs, as well as removing RNG from intended edgebugs.&#xA;0 is off, 1 is on (don&amp;rsquo;t allow any trigger edgebugging), and 2 is on (allow teleport trigger edgebugging).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_nojump_slope_boosts</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_nojump_slope_boosts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_nojump_slope_boosts/</guid>
+      <description>&lt;p&gt;Fixes receiving free vertical velocity when hitting slopes without jumping.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_ramp_bugs</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_ramp_bugs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_ramp_bugs/</guid>
+      <description>&lt;p&gt;Fixes some movement trace errors that incorrectly stop the player.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_trigger_jumping</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_trigger_jumping/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_trigger_jumping/</guid>
+      <description>&lt;p&gt;Fixes the player being able to jump off the ground if grounded with a trigger under the player.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_unduck_instant_land</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_unduck_instant_land/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_unduck_instant_land/</guid>
+      <description>&lt;p&gt;Fixes being able to unduck in midair and land without activating triggers. (Also known as jumpbugs or duckbugs).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_uphill_slopes</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_uphill_slopes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_uphill_slopes/</guid>
+      <description>&lt;p&gt;Removes RNG in which the player would hit a slope in an uphill direction and either land or cause a slide.&#xA;1 is to land and 2 is to slide.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_jump_z_offset</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_jump_z_offset/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_jump_z_offset/</guid>
+      <description>&lt;p&gt;The amount of units on the Z axis to offset each time the player jumps when jump height normalization is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_key_movement_ignores_roll</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_key_movement_ignores_roll/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_key_movement_ignores_roll/</guid>
+      <description>&lt;p&gt;Ignores view roll angle when determining the direction for applying force imposed by movement keys (e.g. +moveleft). This fixes accidental counter-strafing when being rolled by a portal.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_ladder_edge_grabbing</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_ladder_edge_grabbing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_ladder_edge_grabbing/</guid>
+      <description>&lt;p&gt;Enables automatically attaching to ladders when walking off a floor above them.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_normalize_jump_height</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_normalize_jump_height/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_normalize_jump_height/</guid>
+      <description>&lt;p&gt;Makes the player jump to the exact same height every jump. The height if affected by &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_mv_jump_z_offset/&#34; title=&#34;mom_mv_jump_z_offset&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_mv_jump_z_offset&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_ramp_initial_retrace_length</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_ramp_initial_retrace_length/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_ramp_initial_retrace_length/</guid>
+      <description>&lt;p&gt;The amount of units used in the offset for retraces.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_use_old_gamemovement</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_use_old_gamemovement/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_use_old_gamemovement/</guid>
+      <description>&lt;p&gt;Use the old movement code from before the code refactor.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_release_forward_on_jump</title>
+      <link>https://docs.momentum-mod.org/var/mom_release_forward_on_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_release_forward_on_jump/</guid>
+      <description>&lt;p&gt;When enabled, the game will auto release the forward key after jumping. Can be used on all surf/bhop styles except HSW.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_airdecelerate</title>
+      <link>https://docs.momentum-mod.org/var/sv_airdecelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_airdecelerate/</guid>
+      <description>&lt;p&gt;Like &lt;code&gt;sv_airaccelerate&lt;/code&gt;, but for air slowdown only (&lt;code&gt;+back&lt;/code&gt;).&lt;/p&gt;&#xA;&lt;p&gt;Default value is the same as the mode&amp;rsquo;s default &lt;code&gt;sv_airaccelerate&lt;/code&gt; value in all gamemodes except for Conc, where it is set to &lt;code&gt;10&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_airjump_delta</title>
+      <link>https://docs.momentum-mod.org/var/sv_airjump_delta/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_airjump_delta/</guid>
+      <description>&lt;p&gt;Changes the velocity scaling amount for changing direction during an airjump.&#xA;Higher values allow the player to retain more speed when airjumping at angles further away from the direction of the player&amp;rsquo;s current velocity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_coyote_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_coyote_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_coyote_time/</guid>
+      <description>&lt;p&gt;Changes the time after leaving a surface that jumps are still allowed, in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_aircontrol</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_aircontrol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_aircontrol/</guid>
+      <description>&lt;p&gt;Defrag CPM aircontrol multiplier.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_aircontrolpower</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_aircontrolpower/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_aircontrolpower/</guid>
+      <description>&lt;p&gt;Defrag CPM airstrafe acceleration for A/D movement.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_airstrafeaccelerate</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_airstrafeaccelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_airstrafeaccelerate/</guid>
+      <description>&lt;p&gt;Defrag CPM airstrafe acceleration for A/D movement.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_lock</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_lock/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_lock/</guid>
+      <description>&lt;p&gt;Changes whether to lock your move direction when sliding.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_speed_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_speed_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_speed_boost/</guid>
+      <description>&lt;p&gt;Changes the powerslide&amp;rsquo;s speed boost.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_time/</guid>
+      <description>&lt;p&gt;Changes the max powerslide time, in milliseconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_accel</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_accel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_accel/</guid>
+      <description>&lt;p&gt;Changes the wallrun acceleration.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_anticipation</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_anticipation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_anticipation/</guid>
+      <description>&lt;p&gt;Changes the anticipation logic for wallrunning, 0 = None; 1 = Eye roll only, 2 - Full (bumps).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_boost/</guid>
+      <description>&lt;p&gt;Changes the wallrun speed boost.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_corner_stick_angle</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_corner_stick_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_corner_stick_angle/</guid>
+      <description>&lt;p&gt;Changes the max angle of the wall normal to end a wallrun. Higher values allow the player to wallrun across sharper turns.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_feet_z</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_feet_z/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_feet_z/</guid>
+      <description>&lt;p&gt;Changes the player&amp;rsquo;s min Z (up/down) position for starting a wallrun with the player&amp;rsquo;s feet below the bottom edge of the wall.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_inness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_inness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_inness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for how much to steer inward toward the wall when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_jump_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_jump_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_jump_boost/</guid>
+      <description>&lt;p&gt;Changes the fraction of wallrun speed to add to jump speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_jump_push</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_jump_push/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_jump_push/</guid>
+      <description>&lt;p&gt;Changes the fraction of player speed when they push off a wall.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_look_delay</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_look_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_look_delay/</guid>
+      <description>&lt;p&gt;Changes how long to wait before aligning the player&amp;rsquo;s view with their move direction when wallrunning, in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_lookahead</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_lookahead/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_lookahead/</guid>
+      <description>&lt;p&gt;Changes the amount of time (in seconds) to lookahead for bumps or corners when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_lookness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_lookness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_lookness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for adjusting the player&amp;rsquo;s view to look where they&amp;rsquo;re going when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_max_rise</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_max_rise/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_max_rise/</guid>
+      <description>&lt;p&gt;Changes the limit on upward velocity for wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_min_rise</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_min_rise/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_min_rise/</guid>
+      <description>&lt;p&gt;Changes the limit on downward velocity for wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_outness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_outness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_outness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for how much to steer outward around obstacles when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_roll</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_roll/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_roll/</guid>
+      <description>&lt;p&gt;Changes the roll of the wallrun view angle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_scramble_z</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_scramble_z/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_scramble_z/</guid>
+      <description>&lt;p&gt;Changes the max height the player can climb to.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_speed</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_speed/</guid>
+      <description>&lt;p&gt;Changes the wallrun speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_stick_angle</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_stick_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_stick_angle/</guid>
+      <description>&lt;p&gt;Changes the min angle away from the wall normal for the player to wallrun.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_time/</guid>
+      <description>&lt;p&gt;Changes the max wallrun duration, in milliseconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_duck</title>
+      <link>https://docs.momentum-mod.org/command/toggle_duck/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_duck/</guid>
+      <description>&lt;p&gt;Toggles duck input.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_jump</title>
+      <link>https://docs.momentum-mod.org/command/toggle_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_jump/</guid>
+      <description>&lt;p&gt;Toggles jump input for gamemodes with autohop.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_speed</title>
+      <link>https://docs.momentum-mod.org/command/toggle_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_speed/</guid>
+      <description>&lt;p&gt;Toggles sprint input for gamemodes with the ability to &lt;code&gt;+speed&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>toggle_walk</title>
+      <link>https://docs.momentum-mod.org/command/toggle_walk/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/toggle_walk/</guid>
+      <description>&lt;p&gt;Toggles walk input for gamemodes with the ability to &lt;code&gt;+walk&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Toggle resets when hitting a fail teleport (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_teleport/&#34; title=&#34;trigger_teleport&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_teleport&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_teleport_progress/&#34; title=&#34;trigger_momentum_teleport_progress&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_teleport_progress&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_multihop/&#34; title=&#34;trigger_momentum_multihop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_multihop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;, and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/trigger_momentum_onehop/&#34; title=&#34;trigger_momentum_onehop&#34;&gt;&#xD;&#xA;  &lt;code&gt;trigger_momentum_onehop&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;), and when restarting a map or stage via &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_restart/&#34; title=&#34;mom_restart&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; or &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/entity/mom_restart_stage/&#34; title=&#34;mom_restart_stage&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_restart_stage&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; respectively.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_momentum_limitmovement</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_momentum_limitmovement/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_momentum_limitmovement/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Trigger that prevents the player from doing specific keypress movements inside the volume.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;spawnflags-spawnflagsflags&#34;&gt;&#xD;&#xA;  spawnflags (&lt;code&gt;spawnflags&amp;lt;flags&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#spawnflags-spawnflagsflags&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Description&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;          &lt;th&gt;Set by default&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from moving forward&lt;/td&gt;&#xA;          &lt;td&gt;8192&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from moving to the left&lt;/td&gt;&#xA;          &lt;td&gt;16384&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from moving to the right&lt;/td&gt;&#xA;          &lt;td&gt;32768&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from moving backward&lt;/td&gt;&#xA;          &lt;td&gt;65536&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from jumping&lt;/td&gt;&#xA;          &lt;td&gt;131072&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from crouching&lt;/td&gt;&#xA;          &lt;td&gt;262144&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from bhopping&lt;/td&gt;&#xA;          &lt;td&gt;524288&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from walking&lt;/td&gt;&#xA;          &lt;td&gt;1048576&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Prevent the player from sprinting&lt;/td&gt;&#xA;          &lt;td&gt;2097152&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;</description>
+    </item>
+  </channel>
+</rss>

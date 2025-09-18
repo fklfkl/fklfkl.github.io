@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Xc on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/xc/</link>
+    <description>Recent content in Xc on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/xc/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/climb/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/climb/</guid>
+      <description>&lt;h2 id=&#34;what-is-climb&#34;&gt;&#xD;&#xA;  What is Climb?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-climb&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Climb, also known as &lt;strong&gt;Kreedz&lt;/strong&gt; (KZ) in CS 1.6 and CSGO, or &lt;strong&gt;Xtreme Climb&lt;/strong&gt; (XC) in CSS, is a popular community game mode found in every Counter-Strike game.&lt;br&gt;&#xA;Climb is a series of platforming challenges that can be best simplified as &amp;ldquo;trick jumps&amp;rdquo; which pull from the big 3 movement disciplines in source:&lt;br&gt;&#xA;&lt;strong&gt;Strafe&lt;/strong&gt;, &lt;strong&gt;Bunnyhop&lt;/strong&gt; (Bhop), and &lt;strong&gt;Surf&lt;/strong&gt; to challenge players in scaling its maps as fast as possible.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

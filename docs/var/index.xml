@@ -1,0 +1,1901 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Console Variables on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/docs/var/</link>
+    <description>Recent content in Console Variables on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/docs/var/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_normal_accel_moving_up/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_normal_accel_moving_up/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>cl_crosshair_alpha_enable</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_alpha_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_alpha_enable/</guid>
+      <description>&lt;p&gt;Toggles the crosshair transparency.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_color</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_color/</guid>
+      <description>&lt;p&gt;Set the crosshair&amp;rsquo;s color. Accepts color value in format RGBA. If RGB is supplied, alpha is set to 255.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_dot</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_dot/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_dot/</guid>
+      <description>&lt;p&gt;Toggles crosshair dot.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_dynamic_fire</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_dynamic_fire/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_dynamic_fire/</guid>
+      <description>&lt;p&gt;Toggles dynamic crosshair behavior with weapon firing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_dynamic_move</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_dynamic_move/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_dynamic_move/</guid>
+      <description>&lt;p&gt;Toggles dynamic crosshair behavior with player movement.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_file</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_file/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_file/</guid>
+      <description>&lt;p&gt;Set the name of the custom VTF texture defined in &lt;code&gt;momentum/scripts/hud_textures.txt&lt;/code&gt; to be used as a crosshair. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_gap</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_gap/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_gap/</guid>
+      <description>&lt;p&gt;Sets the minimum distance between two crosshair lines. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt; or &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_gap_use_weapon_value</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_gap_use_weapon_value/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_gap_use_weapon_value/</guid>
+      <description>&lt;p&gt;Toggles using defined crosshair distances per weapon.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_outline_enable</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_outline_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_outline_enable/</guid>
+      <description>&lt;p&gt;Toggles using a black outline around the crosshair. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;0&lt;/code&gt; or &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_outline_thickness</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_outline_thickness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_outline_thickness/</guid>
+      <description>&lt;p&gt;Sets the thickness of the crosshair&amp;rsquo;s outline. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_outline_enable/&#34; title=&#34;cl_crosshair_outline_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_outline_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_scale</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_scale/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_scale/</guid>
+      <description>&lt;p&gt;Sets the resolution to scale the crosshair to. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_scale_enable</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_scale_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_scale_enable/</guid>
+      <description>&lt;p&gt;Toggles whether crosshair scales to the resolution defined in &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_scale/&#34; title=&#34;cl_crosshair_scale&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_scale&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_size</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_size/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_size/</guid>
+      <description>&lt;p&gt;Sets the length of a crosshair line. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt; or &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_style</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_style/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_style/</guid>
+      <description>&lt;p&gt;Sets the crosshair style. CS:S = &lt;code&gt;0&lt;/code&gt;, User CVars = &lt;code&gt;1&lt;/code&gt;, Custom VTF = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_t</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_t/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_t/</guid>
+      <description>&lt;p&gt;Toggles the T style crosshair.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_thickness</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_thickness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_thickness/</guid>
+      <description>&lt;p&gt;Sets the thickness of a crosshair line. Takes effect when &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/cl_crosshair_style/&#34; title=&#34;cl_crosshair_style&#34;&gt;&#xD;&#xA;  &lt;code&gt;cl_crosshair_style&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mat_error_texture_advanced</title>
+      <link>https://docs.momentum-mod.org/var/mat_error_texture_advanced/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mat_error_texture_advanced/</guid>
+      <description>&lt;p&gt;Whether to try and replace error textures with more meaningful ones for gameplay (see also &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mat_error_texture_advanced_basetexture/&#34; title=&#34;mat_error_texture_advanced_basetexture&#34;&gt;&#xD;&#xA;  &lt;code&gt;mat_error_texture_advanced_basetexture&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_advanced/advanced_error_texture_0.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;0: Off, default error texture&lt;/code&gt;&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_advanced/advanced_error_texture_1.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;1: Base color based on VRAD reflectivity data applied to texture specified in mat_error_texture_advanced_basetexture&lt;/code&gt;&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_advanced/advanced_error_texture_2.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;2: Same as 1 but also replace water, grates and glass with meaningful textures&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mat_error_texture_advanced_basetexture</title>
+      <link>https://docs.momentum-mod.org/var/mat_error_texture_advanced_basetexture/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mat_error_texture_advanced_basetexture/</guid>
+      <description>&lt;p&gt;Which texture should be used as a base for reflectivity-based error textures (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mat_error_texture_advanced/&#34; title=&#34;mat_error_texture_advanced&#34;&gt;&#xD;&#xA;  &lt;code&gt;mat_error_texture_advanced&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_advanced/advanced_error_texture_1.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;mat_error_texture_advanced_basetexture &amp;quot;white&amp;quot;&lt;/code&gt;&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_advanced_basetexture/dev_basetexture.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;mat_error_texture_advanced_basetexture &amp;quot;dev/reflectivity_60&amp;quot;&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mat_error_texture_replace</title>
+      <link>https://docs.momentum-mod.org/var/mat_error_texture_replace/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mat_error_texture_replace/</guid>
+      <description>&lt;p&gt;Replace every non-translucent texture with error texture.&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_replace/utopia_replace.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;surf_utopia_njv with mat_error_texture_replace set to 1&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mat_error_texture_type</title>
+      <link>https://docs.momentum-mod.org/var/mat_error_texture_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mat_error_texture_type/</guid>
+      <description>&lt;p&gt;Error texture to use on world geometry.&lt;/p&gt;&#xA;&lt;p&gt;&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_type/utopia_replace_bad.jpg&#34; alt=&#34;purple error&#34;&gt;&#xD;&#xA;&lt;/p&gt;{:style=&amp;ldquo;width:20%;border-radius:5px;&amp;rdquo;}&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;0: Unlit purple error texture&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_replace/utopia_replace.jpg&#34; alt=&#34;grey error&#34;&gt;&#xD;&#xA;&lt;/p&gt;{:style=&amp;ldquo;width:20%;border-radius:5px;&amp;rdquo;}&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;1: Grey lightmapped error texture&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mat_error_texture_type_cubemap</title>
+      <link>https://docs.momentum-mod.org/var/mat_error_texture_type_cubemap/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mat_error_texture_type_cubemap/</guid>
+      <description>&lt;p&gt;Error texture to use on cubemaps.&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_type_cubemap/cubemap_type_0.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;0: unlit purple-black&lt;/code&gt;&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_type_cubemap/cubemap_type_1.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;1: black&lt;/code&gt;&lt;/p&gt;&#xA;&lt;img style=&#34;width:50%;;&#34;&#xD;&#xA;src=&#34;https://docs.momentum-mod.org/images/mat_error_texture_type_cubemap/cubemap_type_2.jpg&#34; /&gt;&#xD;&#xA;&#xA;&lt;p&gt;&lt;code&gt;2: engine/defaultcubemap&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ahop_sound_sprint_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ahop_sound_sprint_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ahop_sound_sprint_enable/</guid>
+      <description>&lt;p&gt;Toggles the sound made when enabling sprint.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_api_base_url</title>
+      <link>https://docs.momentum-mod.org/var/mom_api_base_url/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_api_base_url/</guid>
+      <description>&lt;p&gt;The base URL for API requests.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_api_log_requests</title>
+      <link>https://docs.momentum-mod.org/var/mom_api_log_requests/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_api_log_requests/</guid>
+      <description>&lt;p&gt;If enabled, API requests will be logged to console.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_api_log_requests_sensitive</title>
+      <link>https://docs.momentum-mod.org/var/mom_api_log_requests_sensitive/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_api_log_requests_sensitive/</guid>
+      <description>&lt;p&gt;If enabled, API requests that are sensitive will be logged to console.&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint danger&#34;&gt;&#xD;&#xA;  Only set this if you know what you are doing! This could potentially expose an API key!&#xD;&#xA;&lt;/blockquote&gt;</description>
+    </item>
+    <item>
+      <title>mom_bhop_playblocksound</title>
+      <link>https://docs.momentum-mod.org/var/mom_bhop_playblocksound/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_bhop_playblocksound/</guid>
+      <description>&lt;p&gt;Toggles the door bhop block sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_chat_sound_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_chat_sound_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_chat_sound_enable/</guid>
+      <description>&lt;p&gt;Toggles playing a sound on sending or recieving a chat message.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_chat_spectate_tag</title>
+      <link>https://docs.momentum-mod.org/var/mom_chat_spectate_tag/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_chat_spectate_tag/</guid>
+      <description>&lt;p&gt;Changes the spectate tag used in chat to denote spectating players.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_chat_timestamps_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_chat_timestamps_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_chat_timestamps_enable/</guid>
+      <description>&lt;p&gt;Toggles timestamps on chat messages.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_chat_typing_status_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_chat_typing_status_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_chat_typing_status_enable/</guid>
+      <description>&lt;p&gt;Toggles showing your typing status in the lobby.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_debug_show_radius</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_debug_show_radius/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_debug_show_radius/</guid>
+      <description>&lt;p&gt;Toggles showing the conc grenade&amp;rsquo;s explosion radius after detonation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_particle_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_particle_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_particle_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the particles for conc explosions. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_particle_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_particle_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_particle_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc grenade has a trail particle or not. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_delay</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_delay/</guid>
+      <description>&lt;p&gt;Control the minimum time in seconds between a conc grenade&amp;rsquo;s bounce sounds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_enable/</guid>
+      <description>&lt;p&gt;Toggle whether the conc makes a sound when it bounces. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_min_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_dist/</guid>
+      <description>&lt;p&gt;Control the minimum distance in units that a conc must be from its previous bounce location to trigger a bounce sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_bounce_min_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_bounce_min_speed/</guid>
+      <description>&lt;p&gt;Control the minimum speed a conc must be traveling to trigger a bounce sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc explosion sound. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_fizzle_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_fizzle_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_fizzle_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc makes a sound when it fizzles. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_conc_sound_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_conc_sound_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_conc_sound_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc timer sound. 0 = OFF, 1 = ON.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_df_autoswitch</title>
+      <link>https://docs.momentum-mod.org/var/mom_df_autoswitch/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_df_autoswitch/</guid>
+      <description>&lt;p&gt;Controls switching behavior on weapon pickup. The default value of 1 causes autoswitch to happen on every weapon pickup. 0 disables autoswitch, and 2 only switches if the player gets a weapon that wasn&amp;rsquo;t already enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_df_physics</title>
+      <link>https://docs.momentum-mod.org/var/mom_df_physics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_df_physics/</guid>
+      <description>&lt;p&gt;Defrag physics mode (0 = VQ3, 1 = CPM).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_discord_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_discord_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_discord_enable/</guid>
+      <description>&lt;p&gt;Toggles the Discord rich-presence (RPC) functionality.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_enable_overlapping_keys</title>
+      <link>https://docs.momentum-mod.org/var/mom_enable_overlapping_keys/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_enable_overlapping_keys/</guid>
+      <description>&lt;p&gt;If enabled, the game will allow you to press 2+ keys at once which will null out movement gain.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_gamemode_override</title>
+      <link>https://docs.momentum-mod.org/var/mom_gamemode_override/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_gamemode_override/</guid>
+      <description>&lt;p&gt;Forces gamemode to the specified gamemode number given; must not be in-game to change.&lt;br&gt;&#xA;If this cvar isn&amp;rsquo;t set to its default, your times will not be submitted upon map completion.&lt;/p&gt;&#xA;&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  If you wish to use this cvar with official maps, you should instead use the &amp;ldquo;Start Map In Specific Gamemode&amp;rdquo; option in the Map Selector&amp;rsquo;s context menu.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;h2 id=&#34;gamemodes&#34;&gt;&#xD;&#xA;  Gamemodes&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#gamemodes&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;0&lt;/strong&gt; = OFF&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;1&lt;/strong&gt; = SURF&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;2&lt;/strong&gt; = BHOP&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;3&lt;/strong&gt; = KZ/CLIMB&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;4&lt;/strong&gt; = RJ&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;5&lt;/strong&gt; = SJ&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;6&lt;/strong&gt; = TRICKSURF&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;7&lt;/strong&gt; = AHOP&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;8&lt;/strong&gt; = PARKOUR&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;9&lt;/strong&gt; = CONC&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;10&lt;/strong&gt; = DEFRAG&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_bodygroup</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_bodygroup/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_bodygroup/</guid>
+      <description>&lt;p&gt;Changes the appearance bodygroup (shape).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_color/</guid>
+      <description>&lt;p&gt;The color &amp;amp; alpha of the player&amp;rsquo;s ghost. Accepts color value in format RGBA. If RGB is supplied, the alpha is set to 255.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_interp_ticks</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_interp_ticks/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_interp_ticks/</guid>
+      <description>&lt;p&gt;Interpolation ticks to add to rendering online ghosts.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_alpha_override</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/</guid>
+      <description>&lt;p&gt;Overrides ghost alphas to be this value if &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/&#34; title=&#34;mom_ghost_online_alpha_override_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_ghost_online_alpha_override_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_alpha_override_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/</guid>
+      <description>&lt;p&gt;Toggle overriding other player&amp;rsquo;s ghost alpha values to the one defined in &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/&#34; title=&#34;mom_ghost_online_alpha_override&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_ghost_online_alpha_override&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_conc_alpha</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_conc_alpha/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_conc_alpha/</guid>
+      <description>&lt;p&gt;Sets the ghost conc grenade alpha value. 10 = more transparent, 255 = opaque.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_flashlights_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_flashlights_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_flashlights_enable/</guid>
+      <description>&lt;p&gt;Toggles drawing other ghosts&amp;rsquo; flashlights.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_lerp</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_lerp/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_lerp/</guid>
+      <description>&lt;p&gt;The amount of time to render in the past (in seconds).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_rotations</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_rotations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_rotations/</guid>
+      <description>&lt;p&gt;Toggles wonky rotations of ghosts.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_sounds</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_sounds/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_sounds/</guid>
+      <description>&lt;p&gt;Toggle other player&amp;rsquo;s flashlight sounds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_sticky_alpha</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_sticky_alpha/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_sticky_alpha/</guid>
+      <description>&lt;p&gt;Sets the ghost stickybomb alpha value.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles drawing other ghost&amp;rsquo;s trails.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_comparisons_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_comparisons_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_comparisons_enable/</guid>
+      <description>&lt;p&gt;Shows the run comparison panel. 0 = OFF, 1 = ON&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_enable/</guid>
+      <description>&lt;p&gt;Toggles whether concs have their fuse timer displayed above them as an entity panel.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</guid>
+      <description>&lt;p&gt;The amount of units to linearly fade the conc ent panel over. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels fade after a certain distance. This distance is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/&#34; title=&#34;mom_hud_conc_entpanels_fade_start&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_start&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/&#34; title=&#34;mom_hud_conc_entpanels_fade_dist&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_dist&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_start</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</guid>
+      <description>&lt;p&gt;The distance (in units) at which conc entity panels start to fade. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_label_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_label_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_label_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels display a label with the remaining fuse timer in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_panel_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_panel_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_panel_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the cont entity panels display the panel with the remaining fuse timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_countdown</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</guid>
+      <description>&lt;p&gt;Toggles whether the countdown for the conc timer is shown.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_color/</guid>
+      <description>&lt;p&gt;RGB color of the damage indicator. Alpha is ignored.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the damage indicator.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_maxheight</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxheight/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxheight/</guid>
+      <description>&lt;p&gt;Height of the damage indicator at maximum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_maxlifetime</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxlifetime/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxlifetime/</guid>
+      <description>&lt;p&gt;How long the damage indicator stays on screen at maximum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_maxwidth</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxwidth/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_maxwidth/</guid>
+      <description>&lt;p&gt;Width of the damage indicator at maximum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_minheight</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minheight/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minheight/</guid>
+      <description>&lt;p&gt;Height of the damage indicator at minimum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_minlifetime</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minlifetime/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minlifetime/</guid>
+      <description>&lt;p&gt;How long the damage indicator stays on screen at minimum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_minwidth</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minwidth/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_minwidth/</guid>
+      <description>&lt;p&gt;Width of the damage indicator at minimum damage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_damageindicator_radius</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_damageindicator_radius/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_damageindicator_radius/</guid>
+      <description>&lt;p&gt;How far away the damage indicators are from the crosshair.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_avatars_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_avatars_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_avatars_enable/</guid>
+      <description>&lt;p&gt;Toggles showing other player&amp;rsquo;s steam avatar panels.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_enable/</guid>
+      <description>&lt;p&gt;Toggles showing other player&amp;rsquo;s name and steam avatar panels.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_fade_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_dist/</guid>
+      <description>&lt;p&gt;The amount of units to linearly fade the entity panel over. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_enable/&#34; title=&#34;mom_hud_ghost_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_ghost_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_fade_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_enable/</guid>
+      <description>&lt;p&gt;Toggles the entity panels fading out based on distance. This distance is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_start/&#34; title=&#34;mom_hud_ghost_entpanels_fade_start&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_ghost_entpanels_fade_start&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_dist/&#34; title=&#34;mom_hud_ghost_entpanels_fade_dist&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_ghost_entpanels_fade_dist&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_fade_start</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_start/</guid>
+      <description>&lt;p&gt;The distance (in units) at which entity panels start to fade. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_fade_enable/&#34; title=&#34;mom_hud_ghost_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_ghost_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_names_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_names_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_names_enable/</guid>
+      <description>&lt;p&gt;Toggles showing other player&amp;rsquo;s name panels.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_ghost_entpanels_opacity</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_opacity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_ghost_entpanels_opacity/</guid>
+      <description>&lt;p&gt;Controls the baseline opacity for entity panels; distance fading fades from this opacity value to &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_author_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_author_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_author_enable/</guid>
+      <description>&lt;p&gt;Toggles showing author(s) in the map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_mapname_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_mapname_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_mapname_enable/</guid>
+      <description>&lt;p&gt;Toggles showing map name in map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_numzones_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_numzones_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_numzones_enable/</guid>
+      <description>&lt;p&gt;Toggles showing number of zones in the map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_tier_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_tier_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_tier_enable/</guid>
+      <description>&lt;p&gt;Toggles showing tier in map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_mapinfo_zonetype_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_mapinfo_zonetype_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_mapinfo_zonetype_enable/</guid>
+      <description>&lt;p&gt;Toggles showing zone type (staged or linear) in map info on the HUD.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_chargemeter_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the chargemeter when the sticky launcher is actively equipped.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_chargemeter_units</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_units/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_units/</guid>
+      <description>&lt;p&gt;Toggles showing the chargemeter units. Off = &lt;code&gt;0&lt;/code&gt;, UPS (900-2400) = &lt;code&gt;1&lt;/code&gt;, Percentage (0% = 900UPS, 100% = 2400UPS) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_stickycount_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_stickycount_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_stickycount_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb counter.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_spectator_info_name_count</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_spectator_info_name_count/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_spectator_info_name_count/</guid>
+      <description>&lt;p&gt;The max number of names to print of who is spectating you. Unlimited = &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_spectator_info_show</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_spectator_info_show/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_spectator_info_show/</guid>
+      <description>&lt;p&gt;Toggles showing the spectator panel. Off = &lt;code&gt;0&lt;/code&gt;, On when there are spectators = &lt;code&gt;1&lt;/code&gt;, Always on = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_spectator_info_show_names</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_spectator_info_show_names/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_spectator_info_show_names/</guid>
+      <description>&lt;p&gt;Toggles showing the names of who is spectating you.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_speedometer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_speedometer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_speedometer_enable/</guid>
+      <description>&lt;p&gt;Toggles the entire speedometer panel on or off.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_speedometer_fps</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_speedometer_fps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_speedometer_fps/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Setting this value to &lt;code&gt;0&lt;/code&gt; removes the limit (uncapped)&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Controls the rate at which the axis speedometers (absolute, horizontal, and vertical) update.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_status_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_status_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_status_enable/</guid>
+      <description>&lt;p&gt;Toggles showing hud status, which displays information about which zone you are in, which saveloc was last loaded, whether you are in practice mode, etc.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_colorize</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_colorize/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_colorize/</guid>
+      <description>&lt;p&gt;Toggles strafesync data colorization type. Off = &lt;code&gt;0&lt;/code&gt;, On (Based on acceleration) = &lt;code&gt;1&lt;/code&gt;, On (Based on percentage) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_draw</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_draw/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_draw/</guid>
+      <description>&lt;p&gt;Toggles displaying strafesync data. Off = &lt;code&gt;0&lt;/code&gt;, Only timer = &lt;code&gt;1&lt;/code&gt;, Always (apart from practice mode) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_drawbar</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_drawbar/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_drawbar/</guid>
+      <description>&lt;p&gt;Toggles displaying the visual strafe sync bar.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_strafesync_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_strafesync_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_strafesync_type/</guid>
+      <description>&lt;p&gt;Toggles the strafe sync type. Sync1 (perfect strafe ticks / total strafe ticks) = &lt;code&gt;1&lt;/code&gt;, Sync2 (accel ticks / total strafe ticks) = &lt;code&gt;0&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles displaying the timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_fail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_fail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_fail_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer fail.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_finish_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_finish_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_finish_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer finish.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_start_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_start_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_start_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer start.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_timer_sound_stop_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_timer_sound_stop_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_timer_sound_stop_enable/</guid>
+      <description>&lt;p&gt;Toggles sound on timer stop.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_versioninfo_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_versioninfo_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_versioninfo_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the current momentum version.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_weaponselection_sound_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_weaponselection_sound_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_weaponselection_sound_enable/</guid>
+      <description>&lt;p&gt;Toggles playing the weapon switch sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_max_players</title>
+      <link>https://docs.momentum-mod.org/var/mom_lobby_max_players/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_lobby_max_players/</guid>
+      <description>&lt;p&gt;Sets the maximum number of players allowed in lobbies you create.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_lobby_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_lobby_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_lobby_type/</guid>
+      <description>&lt;p&gt;Sets the type of lobby. Invite only = &lt;code&gt;0&lt;/code&gt;, Friends only = &lt;code&gt;1&lt;/code&gt;, Public = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_delete_queue</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_delete_queue/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_delete_queue/</guid>
+      <description>&lt;p&gt;If enabled, maps will be queued to be deleted upon game close. Otherwise, maps are deleted the moment they are confirmed to have been removed from the maps library.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_download_auto</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_download_auto/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_download_auto/</guid>
+      <description>&lt;p&gt;If enabled, maps will automatically download when updated/added to the library.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_download_cancel_confirm</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_download_cancel_confirm/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_download_cancel_confirm/</guid>
+      <description>&lt;p&gt;If enabled, a confirmation box will pop up when cancelling downloads.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_download_queue</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_download_queue/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_download_queue/</guid>
+      <description>&lt;p&gt;If enabled, maps will be queued to download, allowing parallel downloads. The number of parallel downloads is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_map_download_queue_parallel/&#34; title=&#34;mom_map_download_queue_parallel&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_map_download_queue_parallel&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_map_download_queue_parallel</title>
+      <link>https://docs.momentum-mod.org/var/mom_map_download_queue_parallel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_map_download_queue_parallel/</guid>
+      <description>&lt;p&gt;The number of parallel map downloads if &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_map_download_queue/&#34; title=&#34;mom_map_download_queue&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_map_download_queue&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mapfinished_movement_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_mapfinished_movement_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mapfinished_movement_enable/</guid>
+      <description>&lt;p&gt;Toggles being able to move after completing a run.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_menu_model_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_menu_model_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_menu_model_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the rotating model on the main menu is drawn.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_menu_model_path</title>
+      <link>https://docs.momentum-mod.org/var/mom_menu_model_path/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_menu_model_path/</guid>
+      <description>&lt;p&gt;Changes the model used in the main menu model panel.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_menu_model_rotation_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_menu_model_rotation_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_menu_model_rotation_speed/</guid>
+      <description>&lt;p&gt;Controls how fast the main menu model spins.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_allow_zero_gravity</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_allow_zero_gravity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_allow_zero_gravity/</guid>
+      <description>&lt;p&gt;Allows zero gravity scale instead of falling back on normal gravity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_cap</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_cap/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_cap/</guid>
+      <description>&lt;p&gt;The max horizontal speed the player can keep after a jump in conc. 0 is no speed cap.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_friction</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction/</guid>
+      <description>&lt;p&gt;The amount of friction to apply when jumping in conc, if over the minimum speed set in&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed&#34;&gt;&lt;code&gt;mom_mv_conc_bhop_friction_speed&lt;/code&gt;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_bhop_friction_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_bhop_friction_speed/</guid>
+      <description>&lt;p&gt;Minimum horizontal speed before friction starts applying while jumping in conc. 0 = no friction applied.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_cap_bhops_on_ramps</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_cap_bhops_on_ramps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_cap_bhops_on_ramps/</guid>
+      <description>&lt;p&gt;If bhop capping is enabled, this caps jump speed on ramps as well. 1 = ON, 0 = OFF.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_accelerate</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_accelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_accelerate/</guid>
+      <description>&lt;p&gt;The amount of ground acceleration to apply while crouchsliding in conc.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_friction</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_friction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_friction/</guid>
+      <description>&lt;p&gt;The amount of friction to apply in conc while crouchsliding.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_speed</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_speed/</guid>
+      <description>&lt;p&gt;Minimum speed to initiate a crouchslide in conc. 0 = OFF.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_crouchslide_use_airaccel</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_use_airaccel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_crouchslide_use_airaccel/</guid>
+      <description>&lt;p&gt;The type of acceleration to use when crouchsliding in conc. 0 = Ground, 1 = Air.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_conc_fast_ramps_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_conc_fast_ramps_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_conc_fast_ramps_enable/</guid>
+      <description>&lt;p&gt;Enables fast Quake 2-like rampslides in conc. 1 = ON, 0 = OFF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_considered_on_ground</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_considered_on_ground/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_considered_on_ground/</guid>
+      <description>&lt;p&gt;Amount of units off the ground the player needs to be before being considered on the ground.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_disable_impact_view_punch</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_disable_impact_view_punch/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_disable_impact_view_punch/</guid>
+      <description>&lt;p&gt;Disables view roll upon hitting objects at high speeds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_downhill_slopes</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_downhill_slopes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_downhill_slopes/</guid>
+      <description>&lt;p&gt;Fixes RNG in which the player would hit slopes in a downhill direction and not gain any horizontal speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_duck_collision</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_duck_collision/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_duck_collision/</guid>
+      <description>&lt;p&gt;Fixes headbugs by updating the player&amp;rsquo;s bounding box after the duck code instead of at the end of each tick.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_duck_key_desync</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_duck_key_desync/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_duck_key_desync/</guid>
+      <description>&lt;p&gt;Handle desync between the duck key being pressed and the real duck state better. (e.g. when the duck state is changed by a saveloc)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_duck_transitions</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_duck_transitions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_duck_transitions/</guid>
+      <description>&lt;p&gt;Fixes the Quantum Crouch glitch when reducking during stand animation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_edges</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_edges/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_edges/</guid>
+      <description>&lt;p&gt;Prevents undesired edgebugs, as well as removing RNG from intended edgebugs.&#xA;0 is off, 1 is on (don&amp;rsquo;t allow any trigger edgebugging), and 2 is on (allow teleport trigger edgebugging).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_nojump_slope_boosts</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_nojump_slope_boosts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_nojump_slope_boosts/</guid>
+      <description>&lt;p&gt;Fixes receiving free vertical velocity when hitting slopes without jumping.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_ramp_bugs</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_ramp_bugs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_ramp_bugs/</guid>
+      <description>&lt;p&gt;Fixes some movement trace errors that incorrectly stop the player.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_trigger_jumping</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_trigger_jumping/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_trigger_jumping/</guid>
+      <description>&lt;p&gt;Fixes the player being able to jump off the ground if grounded with a trigger under the player.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_unduck_instant_land</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_unduck_instant_land/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_unduck_instant_land/</guid>
+      <description>&lt;p&gt;Fixes being able to unduck in midair and land without activating triggers. (Also known as jumpbugs or duckbugs).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_fix_uphill_slopes</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_fix_uphill_slopes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_fix_uphill_slopes/</guid>
+      <description>&lt;p&gt;Removes RNG in which the player would hit a slope in an uphill direction and either land or cause a slide.&#xA;1 is to land and 2 is to slide.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_jump_z_offset</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_jump_z_offset/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_jump_z_offset/</guid>
+      <description>&lt;p&gt;The amount of units on the Z axis to offset each time the player jumps when jump height normalization is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_key_movement_ignores_roll</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_key_movement_ignores_roll/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_key_movement_ignores_roll/</guid>
+      <description>&lt;p&gt;Ignores view roll angle when determining the direction for applying force imposed by movement keys (e.g. +moveleft). This fixes accidental counter-strafing when being rolled by a portal.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_ladder_edge_grabbing</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_ladder_edge_grabbing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_ladder_edge_grabbing/</guid>
+      <description>&lt;p&gt;Enables automatically attaching to ladders when walking off a floor above them.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_normalize_jump_height</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_normalize_jump_height/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_normalize_jump_height/</guid>
+      <description>&lt;p&gt;Makes the player jump to the exact same height every jump. The height if affected by &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_mv_jump_z_offset/&#34; title=&#34;mom_mv_jump_z_offset&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_mv_jump_z_offset&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_ramp_bumpcount</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_ramp_bumpcount/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_ramp_bumpcount/</guid>
+      <description>&lt;p&gt;Helps with fixing some surf/ramp bugs.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_ramp_initial_retrace_length</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_ramp_initial_retrace_length/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_ramp_initial_retrace_length/</guid>
+      <description>&lt;p&gt;The amount of units used in the offset for retraces.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_use_old_gamemovement</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_use_old_gamemovement/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_use_old_gamemovement/</guid>
+      <description>&lt;p&gt;Use the old movement code from before the code refactor.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_paint_apply_sound</title>
+      <link>https://docs.momentum-mod.org/var/mom_paint_apply_sound/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_paint_apply_sound/</guid>
+      <description>&lt;p&gt;Toggles the paint apply sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_paint_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_paint_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_paint_color/</guid>
+      <description>&lt;p&gt;Paint decal color in RGBA.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_paint_limit_to_world</title>
+      <link>https://docs.momentum-mod.org/var/mom_paint_limit_to_world/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_paint_limit_to_world/</guid>
+      <description>&lt;p&gt;When enabled, limits applying the paint decals to only world geometry.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_paint_scale</title>
+      <link>https://docs.momentum-mod.org/var/mom_paint_scale/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_paint_scale/</guid>
+      <description>&lt;p&gt;Scale of the paint decals.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_player_weapon_spawn_desirability</title>
+      <link>https://docs.momentum-mod.org/var/mom_player_weapon_spawn_desirability/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_player_weapon_spawn_desirability/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  This convar has no effect on weapon-focused gamemodes such as Rocket Jump, Sticky Jump, Conc, and Defrag, and cannot be changed while the timer is running.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Sets the weapons desirability for when the player spawns, changing the convars value will also update the current carried weapons accordingly.&#xA;0 = None, 1 = Mode-recommended weapons, 2 = All allowed weapons.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_practice_warning_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_practice_warning_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_practice_warning_enable/</guid>
+      <description>&lt;p&gt;Toggles the warning for enabling practice mode during a run.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_release_forward_on_jump</title>
+      <link>https://docs.momentum-mod.org/var/mom_release_forward_on_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_release_forward_on_jump/</guid>
+      <description>&lt;p&gt;When enabled, the game will auto release the forward key after jumping. Can be used on all surf/bhop styles except HSW.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_debug</title>
+      <link>https://docs.momentum-mod.org/var/mom_replay_debug/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_replay_debug/</guid>
+      <description>&lt;p&gt;If enabled, prints out debug info when loading replays.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_selection</title>
+      <link>https://docs.momentum-mod.org/var/mom_replay_selection/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_replay_selection/</guid>
+      <description>&lt;p&gt;Going forward or backward in the ReplayUI. Pause = &lt;code&gt;0&lt;/code&gt;, Backwards = &lt;code&gt;1&lt;/code&gt;, Forwards =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_timescale</title>
+      <link>https://docs.momentum-mod.org/var/mom_replay_timescale/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_replay_timescale/</guid>
+      <description>&lt;p&gt;The timescale of a replay. Normal = &lt;code&gt;1&lt;/code&gt;, Slower is &amp;lt;&lt;code&gt;1&lt;/code&gt;, Faster is &amp;gt;&lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_replay_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_replay_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_replay_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the replay ghost&amp;rsquo;s trail.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_decals_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_decals_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_decals_enable/</guid>
+      <description>&lt;p&gt;Toggles creating decals on rocket explosion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_fire_angle</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_fire_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_fire_angle/</guid>
+      <description>&lt;p&gt;Decides where rockets are fired from, 0 is The Original (center), 1 is Stock (side), and 2 is the Cow Mangler (hybrid).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_particle_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_particle_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_particle_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the particles for rocket explosions.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_particle_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_particle_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_particle_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket trail particle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_rocket_drawdelay</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_rocket_drawdelay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_rocket_drawdelay/</guid>
+      <description>&lt;p&gt;Determines how long it takes for rockets to start being drawn after spawning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket explosion sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_shoot_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_shoot_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_shoot_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket shooting sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket trail sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ruler_duration</title>
+      <link>https://docs.momentum-mod.org/var/mom_ruler_duration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ruler_duration/</guid>
+      <description>&lt;p&gt;Sets the amount of seconds a measurement is shown for before fading out.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ruler_maxlength</title>
+      <link>https://docs.momentum-mod.org/var/mom_ruler_maxlength/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ruler_maxlength/</guid>
+      <description>&lt;p&gt;Sets the maximum length of the measuring tool.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ruler_width</title>
+      <link>https://docs.momentum-mod.org/var/mom_ruler_width/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ruler_width/</guid>
+      <description>&lt;p&gt;Sets the width of the beam that connects the two endpoints.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_change_map</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_change_map/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_change_map/</guid>
+      <description>&lt;p&gt;Toggles the safeguard for changing map during a run.&lt;/p&gt;&#xA;&lt;p&gt;Confirmation will be requested via a popup if set to 1 (on) and the timer is running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_chat_open</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_chat_open/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_chat_open/</guid>
+      <description>&lt;p&gt;Changes the safeguard for opening chat during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Open only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Open only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_doublepress_maxtime</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_doublepress_maxtime/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_doublepress_maxtime/</guid>
+      <description>&lt;p&gt;Controls the maximum amount time (in seconds) that a double press is registered for run safeguards with the doublepress safeguard mode active.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_practicemode</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_practicemode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_practicemode/</guid>
+      <description>&lt;p&gt;Changes the safeguard for enabling practice mode during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Enable only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Enable only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_quit_game</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_quit_game/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_quit_game/</guid>
+      <description>&lt;p&gt;Toggles the safeguard for quitting the game during a run.&lt;/p&gt;&#xA;&lt;p&gt;Confirmation will be requested via a popup if set to 1 (on) and the timer is running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_quit_map</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_quit_map/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_quit_map/</guid>
+      <description>&lt;p&gt;Toggles the safeguard for quitting to the main menu during a run.&lt;/p&gt;&#xA;&lt;p&gt;Confirmation will be requested via a popup if set to 1 (on) and the timer is running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_restart</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_restart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_restart/</guid>
+      <description>&lt;p&gt;Changes the safeguard for restarting the current run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Restart only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Restart only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_restart_stage</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_restart_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_restart_stage/</guid>
+      <description>&lt;p&gt;Changes the safeguard for teleporting to a stage during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Restart only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Restart only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_saveloc_tele</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_saveloc_tele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_saveloc_tele/</guid>
+      <description>&lt;p&gt;Changes the safeguard for teleporting to a saved location during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Teleport only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Teleport only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_warning_delay</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_warning_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_warning_delay/</guid>
+      <description>&lt;p&gt;Controls the amount of time (in seconds) between warning the player that the desired command is safeguarded.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_save_between_sessions</title>
+      <link>https://docs.momentum-mod.org/var/mom_saveloc_save_between_sessions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_saveloc_save_between_sessions/</guid>
+      <description>&lt;p&gt;If enabled, savelocs will be saved between sessions of the same map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_showkeypresses</title>
+      <link>https://docs.momentum-mod.org/var/mom_showkeypresses/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_showkeypresses/</guid>
+      <description>&lt;p&gt;Toggles showing keypresses and strafe/jump counter.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_decals_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_decals_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_decals_enable/</guid>
+      <description>&lt;p&gt;Toggles creating decals of stickybomb explosion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_particle_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_particle_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_particle_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the particles for stickybomb explosion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_particle_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_particle_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_particle_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb trail particle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_charge_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher charging sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_detonate_fail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_fail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_fail_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher detonate fail sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_detonate_success_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_success_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_success_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher detonate success sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb explosion sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_shot_charged_threshold</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_shot_charged_threshold/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_shot_charged_threshold/</guid>
+      <description>&lt;p&gt;Controls the amount of time (in seconds) a stickybomb needs to be charged before playing a more powerful version of the sticky shot sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_shot_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_shot_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_shot_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb launcher firing sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_stickybomb_drawdelay</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_stickybomb_drawdelay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_stickybomb_drawdelay/</guid>
+      <description>&lt;p&gt;Determines how long it takes for stickybombs to start being drawn after spawning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_steam_rich_presence</title>
+      <link>https://docs.momentum-mod.org/var/mom_steam_rich_presence/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_steam_rich_presence/</guid>
+      <description>&lt;p&gt;Toggles Steam rich presence.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_teledests_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_teledests_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_teledests_color/</guid>
+      <description>&lt;p&gt;Changes the color of drawn teleport destinations in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_teledests_dimensions</title>
+      <link>https://docs.momentum-mod.org/var/mom_teledests_dimensions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_teledests_dimensions/</guid>
+      <description>&lt;p&gt;Changes the width/length of drawn teleport destinations, which are drawn as squares.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_teledests_draw</title>
+      <link>https://docs.momentum-mod.org/var/mom_teledests_draw/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_teledests_draw/</guid>
+      <description>&lt;p&gt;Toggles drawing teleport destinations.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_trail_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_trail_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_trail_color/</guid>
+      <description>&lt;p&gt;The player&amp;rsquo;s trail color. Accepts color value in format RGBA.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the player&amp;rsquo;s trail (in seconds).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_trail_length</title>
+      <link>https://docs.momentum-mod.org/var/mom_trail_length/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_trail_length/</guid>
+      <description>&lt;p&gt;The length of the player&amp;rsquo;s trail (in seconds).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ui_time_default_precision</title>
+      <link>https://docs.momentum-mod.org/var/mom_ui_time_default_precision/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ui_time_default_precision/</guid>
+      <description>&lt;p&gt;Default time precision for UI displaying (g:time custom dialog variable handler).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_weapon_speed_lower</title>
+      <link>https://docs.momentum-mod.org/var/mom_weapon_speed_lower/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_weapon_speed_lower/</guid>
+      <description>&lt;p&gt;Controls the weapon lowering speed if &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/&#34; title=&#34;mom_weapon_speed_lower_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_weapon_speed_lower_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_weapon_speed_lower_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/</guid>
+      <description>&lt;p&gt;If enabled, changing weapons will lower the previous weapon at a speed set in &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_weapon_speed_lower/&#34; title=&#34;mom_weapon_speed_lower&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_weapon_speed_lower&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&#xA;When disabled, the weapon will be immediately lowered.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_auto_make_stage</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_auto_make_stage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_auto_make_stage/</guid>
+      <description>&lt;p&gt;Whether the &amp;ldquo;auto&amp;rdquo; setting for &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_type/&#34; title=&#34;mom_zone_type&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_type&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; should create a stage zone or an end zone (after initial start zone).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_checkpoint_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_color/</guid>
+      <description>&lt;p&gt;Color of the checkpoint zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_checkpoint_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_checkpoint_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the checkpoint zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_crosshair</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_crosshair/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_crosshair/</guid>
+      <description>&lt;p&gt;Toggles the draw of the zoning crosshair/reticle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_debug</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_debug/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_debug/</guid>
+      <description>&lt;p&gt;Toggles debugging mode for zoning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_draw_alpha_override_toggle</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/</guid>
+      <description>&lt;p&gt;Toggles the alpha override for drawing zone faces (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/&#34; title=&#34;mom_zone_draw_faces_alpha_override&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_draw_faces_alpha_override&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_draw_faces_alpha_override</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/</guid>
+      <description>&lt;p&gt;Alpha override for drawing zone faces.&#xA;To enable, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/&#34; title=&#34;mom_zone_draw_alpha_override_toggle&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_draw_alpha_override_toggle&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_edit</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_edit/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_edit/</guid>
+      <description>&lt;p&gt;Toggles zone editing&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_end_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</guid>
+      <description>&lt;p&gt;Color of the end zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_end_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the end zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_grid</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_grid/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_grid/</guid>
+      <description>&lt;p&gt;The grid size used to create zones.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_ignorewarning</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_ignorewarning/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_ignorewarning/</guid>
+      <description>&lt;p&gt;Toggles letting you create zones despite map already having both start and end zone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_outline_subdiv_count</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_outline_subdiv_count/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_outline_subdiv_count/</guid>
+      <description>&lt;p&gt;Controls how many sides each 3D zone line has.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_outline_thickness</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_outline_thickness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_outline_thickness/</guid>
+      <description>&lt;p&gt;Controls thickness of zone outlines.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_color/</guid>
+      <description>&lt;p&gt;Color of the stage zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_stage_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_stage_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_stage_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the stage zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_draw_color/</guid>
+      <description>&lt;p&gt;Color of the start zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the start zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_limitspdmethod</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_limitspdmethod/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_limitspdmethod/</guid>
+      <description>&lt;p&gt;Changes the limit speed method used in the start zone. Take into account player z-velocity = &lt;code&gt;0&lt;/code&gt;, Ignore z-velocity = &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_start_maxleavespeed</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_start_maxleavespeed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_start_maxleavespeed/</guid>
+      <description>&lt;p&gt;Max leave speed for the start trigger. &lt;code&gt;0&lt;/code&gt; to disable.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_track</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_track/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_track/</guid>
+      <description>&lt;p&gt;What track to create the zone for. Main track = &lt;code&gt;0&lt;/code&gt;, above &lt;code&gt;0&lt;/code&gt; is a bonus track.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_type/</guid>
+      <description>&lt;p&gt;Changes the type of zone to be created when using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_mark/&#34; title=&#34;mom_zone_mark&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_mark&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; / &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_create/&#34; title=&#34;mom_zone_create&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_create&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;ldquo;auto&amp;rdquo; - Creates a start zone unless one already exists, in which case an end zone is created.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;start&amp;rdquo; - Start zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;end&amp;rdquo; - End zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;stage&amp;rdquo; - Stage zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;checkpoint&amp;rdquo; - Checkpoint zone.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_usenewmethod</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_usenewmethod/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_usenewmethod/</guid>
+      <description>&lt;p&gt;Toggles using new point-based zoning method by Mehis.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_zonenum</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_zonenum/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_zonenum/</guid>
+      <description>&lt;p&gt;Sets the zone number. Use &lt;code&gt;0&lt;/code&gt; to automatically determine one, otherwise start from &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>r_viewmodel_opacity</title>
+      <link>https://docs.momentum-mod.org/var/r_viewmodel_opacity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/r_viewmodel_opacity/</guid>
+      <description>&lt;p&gt;Controls the opacity of viewmodels.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sleep_when_meeting_framerate</title>
+      <link>https://docs.momentum-mod.org/var/sleep_when_meeting_framerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sleep_when_meeting_framerate/</guid>
+      <description>&lt;p&gt;Disabling this option causes the main game thread to not call sleep() when meeting the value set by fps_max, instead opting to keep the thread active while waiting for the next frame to start. This results in higher cpu usage by the game, but a more consistent fps when at cap and improved game feel.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_ambient</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_ambient/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_ambient/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/ambient/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_footsteps</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_footsteps/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_footsteps/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/footsteps/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_menumusic</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_menumusic/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_menumusic/</guid>
+      <description>&lt;p&gt;Set the volume for sounds with the &lt;code&gt;mainmenu&lt;/code&gt; substring.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_music</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_music/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_music/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/music/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_physics</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_physics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_physics/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/physics/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_ui</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_ui/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_ui/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/ui/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_weapon_overall</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_weapon_overall/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_weapon_overall/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Unlike &lt;a href=&#34;https://docs.momentum-mod.org/var/snd_volume_weapon_player&#34;&gt;&lt;code&gt;snd_volume_weapon_player&lt;/code&gt;&lt;/a&gt;, this cvar is for &lt;em&gt;any&lt;/em&gt; weapon sounds&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/weapons/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_weapon_player</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_weapon_player/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_weapon_player/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Note that these sounds originate from the local player&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/weapons/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_airdecelerate</title>
+      <link>https://docs.momentum-mod.org/var/sv_airdecelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_airdecelerate/</guid>
+      <description>&lt;p&gt;Like &lt;code&gt;sv_airaccelerate&lt;/code&gt;, but for air slowdown only (&lt;code&gt;+back&lt;/code&gt;).&lt;/p&gt;&#xA;&lt;p&gt;Default value is the same as the mode&amp;rsquo;s default &lt;code&gt;sv_airaccelerate&lt;/code&gt; value in all gamemodes except for Conc, where it is set to &lt;code&gt;10&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_airjump_delta</title>
+      <link>https://docs.momentum-mod.org/var/sv_airjump_delta/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_airjump_delta/</guid>
+      <description>&lt;p&gt;Changes the velocity scaling amount for changing direction during an airjump.&#xA;Higher values allow the player to retain more speed when airjumping at angles further away from the direction of the player&amp;rsquo;s current velocity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_coyote_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_coyote_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_coyote_time/</guid>
+      <description>&lt;p&gt;Changes the time after leaving a surface that jumps are still allowed, in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_aircontrol</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_aircontrol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_aircontrol/</guid>
+      <description>&lt;p&gt;Defrag CPM aircontrol multiplier.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_aircontrolpower</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_aircontrolpower/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_aircontrolpower/</guid>
+      <description>&lt;p&gt;Defrag CPM airstrafe acceleration for A/D movement.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_df_airstrafeaccelerate</title>
+      <link>https://docs.momentum-mod.org/var/sv_df_airstrafeaccelerate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_df_airstrafeaccelerate/</guid>
+      <description>&lt;p&gt;Defrag CPM airstrafe acceleration for A/D movement.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_noclipspeed_duck_multiplier</title>
+      <link>https://docs.momentum-mod.org/var/sv_noclipspeed_duck_multiplier/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_noclipspeed_duck_multiplier/</guid>
+      <description>&lt;p&gt;Changes the speed multiplier when holding duck in noclip or practice mode.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_noclipspeed_sprint_multiplier</title>
+      <link>https://docs.momentum-mod.org/var/sv_noclipspeed_sprint_multiplier/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_noclipspeed_sprint_multiplier/</guid>
+      <description>&lt;p&gt;Changes the speed multiplier when holding sprint in noclip or practice mode.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_lock</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_lock/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_lock/</guid>
+      <description>&lt;p&gt;Changes whether to lock your move direction when sliding.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_speed_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_speed_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_speed_boost/</guid>
+      <description>&lt;p&gt;Changes the powerslide&amp;rsquo;s speed boost.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_slide_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_slide_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_slide_time/</guid>
+      <description>&lt;p&gt;Changes the max powerslide time, in milliseconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_accel</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_accel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_accel/</guid>
+      <description>&lt;p&gt;Changes the wallrun acceleration.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_anticipation</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_anticipation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_anticipation/</guid>
+      <description>&lt;p&gt;Changes the anticipation logic for wallrunning, 0 = None; 1 = Eye roll only, 2 - Full (bumps).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_boost/</guid>
+      <description>&lt;p&gt;Changes the wallrun speed boost.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_corner_stick_angle</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_corner_stick_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_corner_stick_angle/</guid>
+      <description>&lt;p&gt;Changes the max angle of the wall normal to end a wallrun. Higher values allow the player to wallrun across sharper turns.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_feet_z</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_feet_z/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_feet_z/</guid>
+      <description>&lt;p&gt;Changes the player&amp;rsquo;s min Z (up/down) position for starting a wallrun with the player&amp;rsquo;s feet below the bottom edge of the wall.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_inness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_inness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_inness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for how much to steer inward toward the wall when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_jump_boost</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_jump_boost/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_jump_boost/</guid>
+      <description>&lt;p&gt;Changes the fraction of wallrun speed to add to jump speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_jump_push</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_jump_push/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_jump_push/</guid>
+      <description>&lt;p&gt;Changes the fraction of player speed when they push off a wall.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_look_delay</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_look_delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_look_delay/</guid>
+      <description>&lt;p&gt;Changes how long to wait before aligning the player&amp;rsquo;s view with their move direction when wallrunning, in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_lookahead</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_lookahead/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_lookahead/</guid>
+      <description>&lt;p&gt;Changes the amount of time (in seconds) to lookahead for bumps or corners when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_lookness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_lookness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_lookness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for adjusting the player&amp;rsquo;s view to look where they&amp;rsquo;re going when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_max_rise</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_max_rise/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_max_rise/</guid>
+      <description>&lt;p&gt;Changes the limit on upward velocity for wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_min_rise</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_min_rise/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_min_rise/</guid>
+      <description>&lt;p&gt;Changes the limit on downward velocity for wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_outness</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_outness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_outness/</guid>
+      <description>&lt;p&gt;Changes the scaling factor for how much to steer outward around obstacles when wallrunning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_roll</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_roll/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_roll/</guid>
+      <description>&lt;p&gt;Changes the roll of the wallrun view angle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_scramble_z</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_scramble_z/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_scramble_z/</guid>
+      <description>&lt;p&gt;Changes the max height the player can climb to.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_speed</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_speed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_speed/</guid>
+      <description>&lt;p&gt;Changes the wallrun speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_stick_angle</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_stick_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_stick_angle/</guid>
+      <description>&lt;p&gt;Changes the min angle away from the wall normal for the player to wallrun.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sv_wallrun_time</title>
+      <link>https://docs.momentum-mod.org/var/sv_wallrun_time/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/sv_wallrun_time/</guid>
+      <description>&lt;p&gt;Changes the max wallrun duration, in milliseconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>viewmodel_offset_x</title>
+      <link>https://docs.momentum-mod.org/var/viewmodel_offset_x/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/viewmodel_offset_x/</guid>
+      <description>&lt;p&gt;Controls the offset of the viewmodel in the X coordinate. For other coordinates see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_y/&#34; title=&#34;viewmodel_offset_y&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_y&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_z/&#34; title=&#34;viewmodel_offset_z&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_z&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>viewmodel_offset_y</title>
+      <link>https://docs.momentum-mod.org/var/viewmodel_offset_y/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/viewmodel_offset_y/</guid>
+      <description>&lt;p&gt;Controls the offset of the viewmodel in the Y coordinate. For other coordinates see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_x/&#34; title=&#34;viewmodel_offset_x&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_x&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_z/&#34; title=&#34;viewmodel_offset_z&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_z&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>viewmodel_offset_z</title>
+      <link>https://docs.momentum-mod.org/var/viewmodel_offset_z/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/viewmodel_offset_z/</guid>
+      <description>&lt;p&gt;Controls the offset of the viewmodel in the Z coordinate. For other coordinates see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_x/&#34; title=&#34;viewmodel_offset_x&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_x&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_y/&#34; title=&#34;viewmodel_offset_y&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_y&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/docs/guide/gamemodes/</link>
+    <description>Recent content on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/docs/guide/gamemodes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/ahop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/ahop/</guid>
+      <description>&lt;h2 id=&#34;what-is-ahop&#34;&gt;&#xD;&#xA;  What is Ahop?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-ahop&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Ahop, short for &amp;ldquo;&lt;strong&gt;A&lt;/strong&gt;ccelerated &lt;strong&gt;Hop&lt;/strong&gt;&amp;rdquo;, comes from the Orange Box versions of Half-Life 2, its episodes, and Portal 1. Ahop comes from &lt;a href=&#34;#technical-explanation&#34;&gt;Valve&amp;rsquo;s attempt&lt;/a&gt; to remove bunnyhopping in an older version of the game. By either hopping completely backwards or holding/pressing the back movement key while hopping, players can gain extreme amounts of velocity.&lt;/p&gt;&#xA;&lt;p&gt;Ahop movement can be commonly found in Any% Speedruns for &lt;a href=&#34;https://www.youtube.com/watch?v=NV-AWxqYAgc&#34;&gt;Half-Life 2&lt;/a&gt;, &lt;a href=&#34;https://www.youtube.com/watch?v=pSe8RMcQHeY&#34;&gt;its episodes&lt;/a&gt; and &lt;a href=&#34;https://www.youtube.com/watch?v=mC47O6mKHJY&#34;&gt;Portal 1&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/bhop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/bhop/</guid>
+      <description>&lt;h2 id=&#34;what-is-bhop&#34;&gt;&#xD;&#xA;  What is Bhop?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-bhop&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Bhop, short for &amp;ldquo;&lt;strong&gt;B&lt;/strong&gt;unny &lt;strong&gt;Hop&lt;/strong&gt;&amp;rdquo;, is a very popular gamemode found in many games, such as CS:GO, TF2, and others.&lt;/p&gt;&#xA;&lt;p&gt;The core mechanic, &amp;ldquo;bhopping&amp;rdquo;, is when the player jumps repeatedly, the moment they hit the ground, allowing them to maintain their current velocity. In order to maximize the likelihood of inputting the jump exactly when you hit the ground, players used to bind jump to the scroll wheel, and then roll their mouse wheel very fast whenever they were about to hit the ground. This is sometimes known as &lt;em&gt;traditional&lt;/em&gt; style bhopping. This method has fallen out of favor though, as unless the player can frame-perfectly input every jump command the best the player can hope for is a 50% chance of not losing speed. It&amp;rsquo;s more common now to rely on &lt;em&gt;autobhop&lt;/em&gt;, an addon or mod which inputs a jump on the exact frame the player hits the ground every time. This functionality is built into MomentumMod&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/climb/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/climb/</guid>
+      <description>&lt;h2 id=&#34;what-is-climb&#34;&gt;&#xD;&#xA;  What is Climb?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-climb&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Climb, also known as &lt;strong&gt;Kreedz&lt;/strong&gt; (KZ) in CS 1.6 and CSGO, or &lt;strong&gt;Xtreme Climb&lt;/strong&gt; (XC) in CSS, is a popular community game mode found in every Counter-Strike game.&lt;br&gt;&#xA;Climb is a series of platforming challenges that can be best simplified as &amp;ldquo;trick jumps&amp;rdquo; which pull from the big 3 movement disciplines in source:&lt;br&gt;&#xA;&lt;strong&gt;Strafe&lt;/strong&gt;, &lt;strong&gt;Bunnyhop&lt;/strong&gt; (Bhop), and &lt;strong&gt;Surf&lt;/strong&gt; to challenge players in scaling its maps as fast as possible.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/conc/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/conc/</guid>
+      <description>&lt;h2 id=&#34;what-is-conc&#34;&gt;&#xD;&#xA;  What is Conc?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-conc&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Conc, short for &amp;ldquo;&lt;strong&gt;Conc&lt;/strong&gt;ussion Grenade Jumping&amp;rdquo;, is a classic game mode from the classic Team Fortress, involving priming a concussion grenade to explode at just the right time to propel the player throughout the map.&lt;/p&gt;&#xA;&lt;p&gt;Momentum Mod&amp;rsquo;s implementation of Conc comes from a mix of &lt;a href=&#34;https://github.com/fortressforever/fortressforever&#34;&gt;Fortress Forever&amp;rsquo;s implementation&lt;/a&gt; combined with reverse engineering specific values from Team Fortress Classic.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-conc&#34;&gt;&#xD;&#xA;  History of Conc&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-conc&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Conc comes from Team Fortress Classic, which was based on the Quake mod &amp;ldquo;Quake Fortress&amp;rdquo; by the same developers. Team Fortress Classic is the precursor to the beloved Team Fortress 2, but runs on Valve&amp;rsquo;s Goldsrc engine.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/defrag/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/defrag/</guid>
+      <description>&lt;h2 id=&#34;what-is-defrag&#34;&gt;&#xD;&#xA;  What is Defrag?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-defrag&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Defrag is considered the grandfather mode for all of Momentum Mod&amp;rsquo;s supported modes. Defrag is based on the movement found in Quake, specifically Quake 3 Arena, and is broken into two modes, &amp;ldquo;VQ3&amp;rdquo; and &amp;ldquo;CPM&amp;rdquo;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-defrag&#34;&gt;&#xD;&#xA;  History of Defrag&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-defrag&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;TODO gotta whip out the VCR tapes&lt;/p&gt;&#xA;&lt;h2 id=&#34;how-defrag-works&#34;&gt;&#xD;&#xA;  How Defrag Works&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#how-defrag-works&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;TODO&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/parkour/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/parkour/</guid>
+      <description>&lt;h2 id=&#34;what-is-parkour&#34;&gt;&#xD;&#xA;  What is Parkour?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-parkour&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Parkour is the movement from Titanfall 2, which sees players slide jumping, wallrunning and preserving speed.&lt;/p&gt;&#xA;&lt;p&gt;Momentum Mod&amp;rsquo;s implementation of Parkour comes from &lt;a href=&#34;https://www.moddb.com/mods/mobility-mod-for-half-life-2&#34;&gt;the implementation found in Half-Life 2 Mobility Mod&lt;/a&gt;, with adjustments from feedback from the Titanfall 2 speedrunning community.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-parkour&#34;&gt;&#xD;&#xA;  History of Parkour&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-parkour&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Parkour is an athletic pursuit originating in France in the 20th century. Originally it began as a form of athletic training for soldiers called the &amp;ldquo;méthode naturelle&amp;rdquo; (natural method). These exercises were very effective at training balance, strength, and agility. The courses they would run were known as &amp;ldquo;parcours du combant&amp;rdquo;, from which the word &amp;ldquo;parkour&amp;rdquo; originates. This information has nothing to do with video games, however, and is therefore worthless.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/rocket_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/rocket_jump/</guid>
+      <description>&lt;h2 id=&#34;what-is-rocket-jump&#34;&gt;&#xD;&#xA;  What is Rocket Jump?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-rocket-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Based on the Soldier class from Team Fortress 2, players shoot unidirectional, fixed-speed rockets and take advantage of the explosion they create to propel themselves throughout maps.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-rocket-jump&#34;&gt;&#xD;&#xA;  History of Rocket Jump&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-rocket-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The origins of rocket jumping can be traced all the way back to the release of Doom in 1993. Players could sacrifice health to cross gaps not originally intended to be crossed by firing a rocket at a wall nearby and use the outward horizontal velocity emitted by the explosion of the rocket (sometimes called the &amp;ldquo;splash&amp;rdquo; or &amp;ldquo;splash damage&amp;rdquo;) to strafe across a gap. Other games, like Rise of the Triad (1994) and Marathon (1995), also had similar mechanics, leading to the rise of Rocket Jumping as a &amp;ldquo;Pro Strategy&amp;rdquo; for beating certain levels fast or showing off in deathmatch. This was refined in Quake, where the verticality offered by the Quake Engine allowed for players to be able to launch themselves upwards using the rocket launcher, skipping parts of levels, finding secrets, or gaining height advantages in classic Deathmatch gamemodes. Quake is arguably the true beginning of Rocket Jumping as we know it, as it was the most popular early example of rocket jumping, and the first to truly demonstrate how large the skill ceiling for rocket jumping could be due to it utilizing a full true 3D environment. This is also the beginning of players making maps specifically dedicated to practicing rocket jumping.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/sticky_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/sticky_jump/</guid>
+      <description>&lt;h2 id=&#34;what-is-sticky-jump&#34;&gt;&#xD;&#xA;  What is Sticky Jump?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-sticky-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Based on the Demoman class from Team Fortress 2, players shoot explosives that stick to surfaces and must be detonated manually, which players can then use to propel themselves around the map. Up to 3 of these arcing bombs can be used at once to go at extremely high speeds, or used in alternation to &amp;ldquo;pogo&amp;rdquo; on the floor, walls, or even in the air.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/surf/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/surf/</guid>
+      <description>&lt;h2 id=&#34;what-is-surf&#34;&gt;&#xD;&#xA;  What is Surf?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-surf&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Surf is a very popular gamemode in which a player slides down a ramp to gain speed.&lt;/p&gt;&#xA;&lt;h2 id=&#34;history-of-surf&#34;&gt;&#xD;&#xA;  History of Surf&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#history-of-surf&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;3kliksphilip has created an excellent video going over the history of Surf with Mariowned, the creator of the gamemode:&lt;/p&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/qw3V7ohU3-U?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;    &lt;/div&gt;&#xA;&#xA;&lt;h2 id=&#34;how-surf-works&#34;&gt;&#xD;&#xA;  How Surf Works&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#how-surf-works&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;In Source, a player can only stand on a angled surface if it is less than 45.573° from the horizontal. If the slope is greater than this, the player slides down it. However, if the player holds the direction key pointing into the slope, they can stall themselves from falling and remain &amp;ldquo;airborne&amp;rdquo; without actually moving downwards. This can be exploited by increasing the air acceleration value to allow the player to convert their downwards speed into horizontal speed, and their horizontal speed into upwards speed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/tricksurf/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/tricksurf/</guid>
+      <description>&lt;h2 id=&#34;what-is-tricksurf&#34;&gt;&#xD;&#xA;  What is Tricksurf?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-tricksurf&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;A spinoff mode formed from the Surf game mode, players can create and complete sequences of locations to surf to, known as tricks, for XP and bragging rights.&lt;/p&gt;&#xA;&lt;p&gt;Unlike regular surf, tricksurf typically has loosely defined goals that are not intentionally placed by the author of the surf map. Sometimes the most fun part of tricksurf is developing new tricks that are flashy and difficult, and then challenging your friends.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

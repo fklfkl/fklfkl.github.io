@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pbr on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/pbr/</link>
+    <description>Recent content in Pbr on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/pbr/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The PBR Shader</title>
+      <link>https://docs.momentum-mod.org/shaders/physically_based_rendering/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/shaders/physically_based_rendering/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/guide_headers/guide_pbr_shader.jpg&#34; alt=&#34;PBR Guide&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;The Physically Based Rendering (PBR) shader is a powerful new shader that provides more realistic and versatile rendering of brushes and models within Momentum Mod whilst using fewer textures and needing fewer VMT tweaks.&lt;/p&gt;&#xA;&lt;p&gt;PBR extends Source&amp;rsquo;s shading capacity by storing additional Metalness, Roughness and Ambient Occlusion maps in independent channels of an additional texture called the MRAO.&lt;/p&gt;&#xA;&lt;p&gt;Additionally, it uses the alpha channel of the normal map as a height input for parallax maps.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

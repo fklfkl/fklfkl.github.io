@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Discord on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/discord/</link>
+    <description>Recent content in Discord on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/discord/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_discord_debug</title>
+      <link>https://docs.momentum-mod.org/command/mom_discord_debug/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_discord_debug/</guid>
+      <description>&lt;p&gt;Helps debug Discord integration. Prints out the party ID (steam lobby ID), spectate secret, and join secret.&lt;/p&gt;&#xA;&lt;h3 id=&#34;join-secret&#34;&gt;&#xD;&#xA;  Join secret&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#join-secret&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;This includes the steam lobby ID and player&amp;rsquo;s steam ID in the format &lt;code&gt;SteamLobbyID;SteamID&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h3 id=&#34;spectate-secret&#34;&gt;&#xD;&#xA;  Spectate secret&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#spectate-secret&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The same as the join secret but is only updated when in a map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_discord_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_discord_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_discord_enable/</guid>
+      <description>&lt;p&gt;Toggles the Discord rich-presence (RPC) functionality.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

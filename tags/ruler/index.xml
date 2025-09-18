@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ruler on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/ruler/</link>
+    <description>Recent content in Ruler on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/ruler/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>hud_menu_show</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_show/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_show/</guid>
+      <description>&lt;p&gt;Opens a hud menu. Accepts the hud menu itself.&lt;/p&gt;&#xA;&lt;p&gt;Calling this again with the same hud menu name will close the menu. Calling it with a different hud menu name will open that one after closing the currently opened one, if there is any.&lt;/p&gt;&#xA;&lt;p&gt;Has parameter completion that corresponds to the filenames in &lt;code&gt;cfg/menus&lt;/code&gt;, skipping those that end with &lt;code&gt;_default&lt;/code&gt;.&#xA;To parse the filenames again, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/hud_menu_reload/&#34; title=&#34;hud_menu_reload&#34;&gt;&#xD;&#xA;  &lt;code&gt;hud_menu_reload&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;hud_menu_show savelocmenu&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ruler_duration</title>
+      <link>https://docs.momentum-mod.org/var/mom_ruler_duration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ruler_duration/</guid>
+      <description>&lt;p&gt;Sets the amount of seconds a measurement is shown for before fading out.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ruler_maxlength</title>
+      <link>https://docs.momentum-mod.org/var/mom_ruler_maxlength/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ruler_maxlength/</guid>
+      <description>&lt;p&gt;Sets the maximum length of the measuring tool.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ruler_width</title>
+      <link>https://docs.momentum-mod.org/var/mom_ruler_width/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ruler_width/</guid>
+      <description>&lt;p&gt;Sets the width of the beam that connects the two endpoints.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

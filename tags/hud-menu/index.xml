@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>HUD Menu on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/hud-menu/</link>
+    <description>Recent content in HUD Menu on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/hud-menu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>hud_menu_hide</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_hide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_hide/</guid>
+      <description>&lt;p&gt;Hides the currently open hud menu, if there is one.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_menu_reload</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_reload/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_reload/</guid>
+      <description>&lt;p&gt;Reloads the hud menu names for parameter completion for &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/hud_menu_show/&#34; title=&#34;hud_menu_show&#34;&gt;&#xD;&#xA;  &lt;code&gt;hud_menu_show&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;p&gt;The menu names are the file names of the files in &lt;code&gt;cfg/menus/&lt;/code&gt;, skipping those that end with &lt;code&gt;_default&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hud_menu_show</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_show/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_show/</guid>
+      <description>&lt;p&gt;Opens a hud menu. Accepts the hud menu itself.&lt;/p&gt;&#xA;&lt;p&gt;Calling this again with the same hud menu name will close the menu. Calling it with a different hud menu name will open that one after closing the currently opened one, if there is any.&lt;/p&gt;&#xA;&lt;p&gt;Has parameter completion that corresponds to the filenames in &lt;code&gt;cfg/menus&lt;/code&gt;, skipping those that end with &lt;code&gt;_default&lt;/code&gt;.&#xA;To parse the filenames again, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/hud_menu_reload/&#34; title=&#34;hud_menu_reload&#34;&gt;&#xD;&#xA;  &lt;code&gt;hud_menu_reload&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;hud_menu_show savelocmenu&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Static HUD Menus</title>
+      <link>https://docs.momentum-mod.org/guide/custom_hud_menus/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/custom_hud_menus/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/custom-hud-menus_guide/custom-hud-menus-header.png&#34; alt=&#34;HUD Menu&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;This guide covers how to make a custom HUD menu, such as the saveloc or ruler menus.&#xA;Note that this does &lt;em&gt;not&lt;/em&gt; cover how to make custom Panorama menus more generally, just &lt;strong&gt;Static HUD menus&lt;/strong&gt;, which are controlled by &lt;code&gt;slot0-9&lt;/code&gt; keys and mimick the VGUI panels commonly used on game servers for e.g. &lt;code&gt;!nominate&lt;/code&gt;, &lt;code&gt;!votemap&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;hud-menus-overview&#34;&gt;&#xD;&#xA;  HUD menus overview&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#hud-menus-overview&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;HUD menus are a nice way to add many commands/cvars into a single menu.&#xA;There are a few HUD menus that ship with the game:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

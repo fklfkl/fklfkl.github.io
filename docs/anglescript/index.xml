@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Angelscript (Strata Hammer) on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/docs/anglescript/</link>
+    <description>Recent content in Angelscript (Strata Hammer) on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/docs/anglescript/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/anglescript/anglescript/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/anglescript/anglescript/</guid>
+      <description>&lt;h1 id=&#34;angelscript&#34;&gt;&#xD;&#xA;  Angelscript&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#angelscript&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;The Angelscript documentation has moved over to the &lt;a href=&#34;https://wiki.stratasource.org/shared/angelscript/overview&#34;&gt;Strata Wiki.&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Saveloc on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/saveloc/</link>
+    <description>Recent content in Saveloc on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/saveloc/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>hud_menu_show</title>
+      <link>https://docs.momentum-mod.org/command/hud_menu_show/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/hud_menu_show/</guid>
+      <description>&lt;p&gt;Opens a hud menu. Accepts the hud menu itself.&lt;/p&gt;&#xA;&lt;p&gt;Calling this again with the same hud menu name will close the menu. Calling it with a different hud menu name will open that one after closing the currently opened one, if there is any.&lt;/p&gt;&#xA;&lt;p&gt;Has parameter completion that corresponds to the filenames in &lt;code&gt;cfg/menus&lt;/code&gt;, skipping those that end with &lt;code&gt;_default&lt;/code&gt;.&#xA;To parse the filenames again, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/command/hud_menu_reload/&#34; title=&#34;hud_menu_reload&#34;&gt;&#xD;&#xA;  &lt;code&gt;hud_menu_reload&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;hud_menu_show savelocmenu&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_run_safeguard_saveloc_tele</title>
+      <link>https://docs.momentum-mod.org/var/mom_run_safeguard_saveloc_tele/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_run_safeguard_saveloc_tele/</guid>
+      <description>&lt;p&gt;Changes the safeguard for teleporting to a saved location during a run.&lt;/p&gt;&#xA;&lt;p&gt;Off = &lt;code&gt;0&lt;/code&gt;, Teleport only when not pressing any movement keys = &lt;code&gt;1&lt;/code&gt;, Teleport only on double press =&lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_close</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_close/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_close/</guid>
+      <description>&lt;p&gt;Closes the saveloc menu.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_create</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_create/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_create/</guid>
+      <description>&lt;p&gt;Creates a saveloc which saves the player&amp;rsquo;s state.&#xA;When called in a start zone, creates a start mark instead (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_start_mark_create/&#34; title=&#34;mom_start_mark_create&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_start_mark_create&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_current</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_current/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_current/</guid>
+      <description>&lt;p&gt;Teleports the player to their current saved location. Binding +mom_saveloc_current and holding the set key down, freezes the player and loads the saveloc. Releasing the set key (-mom_saveloc_current) will unfreeze the player.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_import</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_import/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_import/</guid>
+      <description>&lt;p&gt;Imports savelocs from another map into the current map.&#xA;Includes parameter autocompletion, which fills with maps that have at least one saveloc.&lt;/p&gt;&#xA;&lt;p&gt;Does nothing if the player is not in a map.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-example&#34;&gt;&#xD;&#xA;  Usage Example&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-example&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_saveloc_import surf_example&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Imports &lt;code&gt;surf_example&lt;/code&gt;&amp;rsquo;s savelocs into the current map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_first</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_first/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_first/</guid>
+      <description>&lt;p&gt;Goes to the first saveloc in the list and teleports the player to it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_goto</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_goto/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_goto/</guid>
+      <description>&lt;p&gt;Goes to the given saveloc number in the list, teleporting the player to it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;usage-examples&#34;&gt;&#xD;&#xA;  Usage Examples&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#usage-examples&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;&lt;a href=&#34;https://docs.momentum-mod.org/command/mom_saveloc_create&#34;&gt;&lt;code&gt;mom_saveloc_create&lt;/code&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Creates a save, starting at the number 1&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;mom_saveloc_nav_goto 1&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Teleports the player to the first save created.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_last</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_last/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_last/</guid>
+      <description>&lt;p&gt;Goes to the last saveloc in the list and teleports the player to it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_next</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_next/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_next/</guid>
+      <description>&lt;p&gt;Goes forwards through the saveloc list, while teleporting the player to each.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_nav_prev</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_nav_prev/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_nav_prev/</guid>
+      <description>&lt;p&gt;Goes backwards through the saveloc list, while teleporting the player to each.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_remove_all</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_remove_all/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_remove_all/</guid>
+      <description>&lt;p&gt;Removes all of the created savelocs for the current map.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_remove_current</title>
+      <link>https://docs.momentum-mod.org/command/mom_saveloc_remove_current/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/mom_saveloc_remove_current/</guid>
+      <description>&lt;p&gt;Removes the current saveloc.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_saveloc_save_between_sessions</title>
+      <link>https://docs.momentum-mod.org/var/mom_saveloc_save_between_sessions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_saveloc_save_between_sessions/</guid>
+      <description>&lt;p&gt;If enabled, savelocs will be saved between sessions of the same map.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

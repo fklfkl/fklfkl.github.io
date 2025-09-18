@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Stop on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/stop/</link>
+    <description>Recent content in Stop on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/stop/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_zone_end_draw_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_color/</guid>
+      <description>&lt;p&gt;Color of the end zone(s) in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_end_draw_mode</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_end_draw_mode/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_end_draw_mode/</guid>
+      <description>&lt;p&gt;Changes the draw mode of the end zone(s).&#xA;0 = Off; invisible, 1 = Outlines, 2 = Outlines as overlays (see through walls), 3 = Faces, 4 = Faces as overlays (see through walls).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_type</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_type/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_type/</guid>
+      <description>&lt;p&gt;Changes the type of zone to be created when using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_mark/&#34; title=&#34;mom_zone_mark&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_mark&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; / &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_create/&#34; title=&#34;mom_zone_create&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_create&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;ldquo;auto&amp;rdquo; - Creates a start zone unless one already exists, in which case an end zone is created.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;start&amp;rdquo; - Start zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;end&amp;rdquo; - End zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;stage&amp;rdquo; - Stage zone.&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;checkpoint&amp;rdquo; - Checkpoint zone.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_cancel</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_cancel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_cancel/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Zone that cancels the timer.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;filter-name-filter_namefilterclass&#34;&gt;&#xD;&#xA;  Filter Name (&lt;code&gt;filter_name&amp;lt;filterclass&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#filter-name-filter_namefilterclass&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;filter_activator entity to use for this zone.&lt;/p&gt;&#xA;&lt;h3 id=&#34;track-number-track_numberinteger&#34;&gt;&#xD;&#xA;  Track Number (&lt;code&gt;track_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#track-number-track_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Track number that this entity belongs to. 0 = main map, 1+ = bonus (of that number).&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;stage-number-stage_numberinteger&#34;&gt;&#xD;&#xA;  Stage Number (&lt;code&gt;stage_number&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stage-number-stage_numberinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The stage this cancel zone is part of. If this track has no stages, leave this as Stage 1.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;1&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>zone_timer_stop</title>
+      <link>https://docs.momentum-mod.org/entity/zone_timer_stop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/zone_timer_stop/</guid>
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;&#x9;&lt;img src=&#34;https://docs.momentum-mod.org/images/trigger_momentum_timer_stop/stop.jpg&#34; alt=&#34;Stop tool texture&#34;&gt;&#xD;&#xA;&lt;/p&gt;&lt;p&gt;A &lt;a href=&#34;https://developer.valvesoftware.com/wiki/Triggers&#34;&gt;trigger&lt;/a&gt; entity in Momentum Mod that ends the map or bonus upon entering it.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Looking for more general info on Zones?&lt;br&gt;&#xA;Check the &lt;a href=&#34;https://docs.momentum-mod.org/guide/zone-types/&#34;&gt;Zone Types page&lt;/a&gt;.&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  Keyvalues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Track Number&lt;/strong&gt; (track_number&amp;lt;&lt;strong&gt;integer&lt;/strong&gt;&amp;gt;)&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;The track that this zone belongs to:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;-1&lt;/strong&gt;: All Tracks&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;0&lt;/strong&gt;: Main Map&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;1+&lt;/strong&gt;: Bonus Tracks&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Zone Number&lt;/strong&gt; (zone_number&amp;lt;&lt;strong&gt;integer&lt;/strong&gt;&amp;gt;)&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;The zone number of the trigger:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Zone number 0 is reserved for invalid and stop triggers.&lt;/li&gt;&#xA;&lt;li&gt;Zone number 1 is reserved for start triggers.&lt;/li&gt;&#xA;&lt;li&gt;Zone numbers 2 and up are for stage / checkpoint triggers.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Cancel Timer&lt;/strong&gt; (cancel&amp;lt;&lt;strong&gt;choices&lt;/strong&gt;&amp;gt;)&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

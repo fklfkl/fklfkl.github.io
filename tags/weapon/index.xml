@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Weapon on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/weapon/</link>
+    <description>Recent content in Weapon on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/weapon/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_hud_conc_entpanels_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_enable/</guid>
+      <description>&lt;p&gt;Toggles whether concs have their fuse timer displayed above them as an entity panel.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_dist</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/</guid>
+      <description>&lt;p&gt;The amount of units to linearly fade the conc ent panel over. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels fade after a certain distance. This distance is set using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/&#34; title=&#34;mom_hud_conc_entpanels_fade_start&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_start&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_dist/&#34; title=&#34;mom_hud_conc_entpanels_fade_dist&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_dist&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_fade_start</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_start/</guid>
+      <description>&lt;p&gt;The distance (in units) at which conc entity panels start to fade. This fade is enabled using &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_fade_enable/&#34; title=&#34;mom_hud_conc_entpanels_fade_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_hud_conc_entpanels_fade_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_label_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_label_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_label_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the conc entity panels display a label with the remaining fuse timer in seconds.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_entpanels_panel_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_panel_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_entpanels_panel_enable/</guid>
+      <description>&lt;p&gt;Toggles whether the cont entity panels display the panel with the remaining fuse timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_countdown</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_countdown/</guid>
+      <description>&lt;p&gt;Toggles whether the countdown for the conc timer is shown.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_conc_timer_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_conc_timer_enable/</guid>
+      <description>&lt;p&gt;Toggles the conc timer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_mv_ramp_bumpcount</title>
+      <link>https://docs.momentum-mod.org/var/mom_mv_ramp_bumpcount/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_mv_ramp_bumpcount/</guid>
+      <description>&lt;p&gt;Helps with fixing some surf/ramp bugs.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_player_weapon_spawn_desirability</title>
+      <link>https://docs.momentum-mod.org/var/mom_player_weapon_spawn_desirability/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_player_weapon_spawn_desirability/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  This convar has no effect on weapon-focused gamemodes such as Rocket Jump, Sticky Jump, Conc, and Defrag, and cannot be changed while the timer is running.&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Sets the weapons desirability for when the player spawns, changing the convars value will also update the current carried weapons accordingly.&#xA;0 = None, 1 = Mode-recommended weapons, 2 = All allowed weapons.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_fire_angle</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_fire_angle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_fire_angle/</guid>
+      <description>&lt;p&gt;Decides where rockets are fired from, 0 is The Original (center), 1 is Stock (side), and 2 is the Cow Mangler (hybrid).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_rj_sound_shoot_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_rj_sound_shoot_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_rj_sound_shoot_enable/</guid>
+      <description>&lt;p&gt;Toggles the rocket shooting sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_charge_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher charging sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_detonate_fail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_fail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_fail_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher detonate fail sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_detonate_success_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_success_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_success_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher detonate success sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_weapon_speed_lower</title>
+      <link>https://docs.momentum-mod.org/var/mom_weapon_speed_lower/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_weapon_speed_lower/</guid>
+      <description>&lt;p&gt;Controls the weapon lowering speed if &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/&#34; title=&#34;mom_weapon_speed_lower_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_weapon_speed_lower_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_weapon_speed_lower_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/</guid>
+      <description>&lt;p&gt;If enabled, changing weapons will lower the previous weapon at a speed set in &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_weapon_speed_lower/&#34; title=&#34;mom_weapon_speed_lower&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_weapon_speed_lower&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&#xA;When disabled, the weapon will be immediately lowered.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Overriding Custom Assets</title>
+      <link>https://docs.momentum-mod.org/guide/override_custom_assets/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/override_custom_assets/</guid>
+      <description>&lt;p&gt;When the game boots, it scans the &lt;code&gt;momentum/custom/&lt;/code&gt; folder for VPK files and subfolders.&#xA;For steam users, this will be&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;Steam/steamapps/common/Momentum Mod/momentum/custom/&lt;/code&gt;&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;under the steam install path.&lt;/p&gt;&#xA;&lt;p&gt;Each VPK and subfolder is added as a &amp;ldquo;search custom&amp;rdquo;, meaning that the files inside them will override the default game&amp;rsquo;s files.&#xA;Using this is recommended over modifying the game&amp;rsquo;s files, as the &lt;code&gt;custom&lt;/code&gt; folder will persist when installing an update or using Steam&amp;rsquo;s &amp;ldquo;verify integrity of game files&amp;rdquo; feature.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_weapon_overall</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_weapon_overall/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_weapon_overall/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Unlike &lt;a href=&#34;https://docs.momentum-mod.org/var/snd_volume_weapon_player&#34;&gt;&lt;code&gt;snd_volume_weapon_player&lt;/code&gt;&lt;/a&gt;, this cvar is for &lt;em&gt;any&lt;/em&gt; weapon sounds&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/weapons/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_weapon_player</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_weapon_player/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_weapon_player/</guid>
+      <description>&lt;blockquote class=&#34;book-hint info&#34;&gt;&#xD;&#xA;  Note that these sounds originate from the local player&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&#xA;&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/weapons/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>weapon_reload_script_current</title>
+      <link>https://docs.momentum-mod.org/command/weapon_reload_script_current/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/weapon_reload_script_current/</guid>
+      <description>&lt;p&gt;Reloads the weapon script for the current weapon.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>weapon_reload_scripts</title>
+      <link>https://docs.momentum-mod.org/command/weapon_reload_scripts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/command/weapon_reload_scripts/</guid>
+      <description>&lt;p&gt;Reloads all weapon scripts.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

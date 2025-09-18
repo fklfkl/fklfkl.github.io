@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Push on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/push/</link>
+    <description>Recent content in Push on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/push/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>trigger_push</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_push/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_push/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; A trigger volume that pushes entities that touch it.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;push-direction-pitch-yaw-roll-pushdirangle&#34;&gt;&#xD;&#xA;  Push Direction (Pitch Yaw Roll) (&lt;code&gt;pushdir&amp;lt;angle&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#push-direction-pitch-yaw-roll-pushdirangle&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Angles indicating the direction to push touched entities.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;0 0 0&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;spawnflags-spawnflagsflags&#34;&gt;&#xD;&#xA;  spawnflags (&lt;code&gt;spawnflags&amp;lt;flags&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#spawnflags-spawnflagsflags&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Description&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;          &lt;th&gt;Set by default&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Once Only&lt;/td&gt;&#xA;          &lt;td&gt;128&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Affects Ladders (Half-Life 2)&lt;/td&gt;&#xA;          &lt;td&gt;256&lt;/td&gt;&#xA;          &lt;td&gt;&lt;span style=&#34;color: tomato&#34;&gt;No&lt;/span&gt;&#xD;&#xA;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h3 id=&#34;speed-of-push-speedinteger&#34;&gt;&#xD;&#xA;  Speed of Push (&lt;code&gt;speed&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#speed-of-push-speedinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The speed at which to push entities away, in units / second.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

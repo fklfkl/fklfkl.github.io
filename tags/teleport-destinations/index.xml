@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Teleport Destinations on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/teleport-destinations/</link>
+    <description>Recent content in Teleport Destinations on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/teleport-destinations/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_teledests_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_teledests_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_teledests_color/</guid>
+      <description>&lt;p&gt;Changes the color of drawn teleport destinations in RGBA format.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_teledests_dimensions</title>
+      <link>https://docs.momentum-mod.org/var/mom_teledests_dimensions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_teledests_dimensions/</guid>
+      <description>&lt;p&gt;Changes the width/length of drawn teleport destinations, which are drawn as squares.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_teledests_draw</title>
+      <link>https://docs.momentum-mod.org/var/mom_teledests_draw/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_teledests_draw/</guid>
+      <description>&lt;p&gt;Toggles drawing teleport destinations.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

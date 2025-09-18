@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Viewmodel on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/viewmodel/</link>
+    <description>Recent content in Viewmodel on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/viewmodel/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_weapon_speed_lower</title>
+      <link>https://docs.momentum-mod.org/var/mom_weapon_speed_lower/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_weapon_speed_lower/</guid>
+      <description>&lt;p&gt;Controls the weapon lowering speed if &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/&#34; title=&#34;mom_weapon_speed_lower_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_weapon_speed_lower_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_weapon_speed_lower_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_weapon_speed_lower_enable/</guid>
+      <description>&lt;p&gt;If enabled, changing weapons will lower the previous weapon at a speed set in &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_weapon_speed_lower/&#34; title=&#34;mom_weapon_speed_lower&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_weapon_speed_lower&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&#xA;When disabled, the weapon will be immediately lowered.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>r_viewmodel_opacity</title>
+      <link>https://docs.momentum-mod.org/var/r_viewmodel_opacity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/r_viewmodel_opacity/</guid>
+      <description>&lt;p&gt;Controls the opacity of viewmodels.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>viewmodel_offset_x</title>
+      <link>https://docs.momentum-mod.org/var/viewmodel_offset_x/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/viewmodel_offset_x/</guid>
+      <description>&lt;p&gt;Controls the offset of the viewmodel in the X coordinate. For other coordinates see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_y/&#34; title=&#34;viewmodel_offset_y&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_y&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_z/&#34; title=&#34;viewmodel_offset_z&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_z&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>viewmodel_offset_y</title>
+      <link>https://docs.momentum-mod.org/var/viewmodel_offset_y/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/viewmodel_offset_y/</guid>
+      <description>&lt;p&gt;Controls the offset of the viewmodel in the Y coordinate. For other coordinates see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_x/&#34; title=&#34;viewmodel_offset_x&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_x&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_z/&#34; title=&#34;viewmodel_offset_z&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_z&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>viewmodel_offset_z</title>
+      <link>https://docs.momentum-mod.org/var/viewmodel_offset_z/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/viewmodel_offset_z/</guid>
+      <description>&lt;p&gt;Controls the offset of the viewmodel in the Z coordinate. For other coordinates see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_x/&#34; title=&#34;viewmodel_offset_x&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_x&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; and &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/viewmodel_offset_y/&#34; title=&#34;viewmodel_offset_y&#34;&gt;&#xD;&#xA;  &lt;code&gt;viewmodel_offset_y&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

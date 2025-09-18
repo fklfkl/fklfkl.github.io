@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Alpha on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/alpha/</link>
+    <description>Recent content in Alpha on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/alpha/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>cl_crosshair_alpha_enable</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_alpha_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_alpha_enable/</guid>
+      <description>&lt;p&gt;Toggles the crosshair transparency.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cl_crosshair_color</title>
+      <link>https://docs.momentum-mod.org/var/cl_crosshair_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/cl_crosshair_color/</guid>
+      <description>&lt;p&gt;Set the crosshair&amp;rsquo;s color. Accepts color value in format RGBA. If RGB is supplied, alpha is set to 255.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_color</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_color/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_color/</guid>
+      <description>&lt;p&gt;The color &amp;amp; alpha of the player&amp;rsquo;s ghost. Accepts color value in format RGBA. If RGB is supplied, the alpha is set to 255.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_alpha_override</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/</guid>
+      <description>&lt;p&gt;Overrides ghost alphas to be this value if &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/&#34; title=&#34;mom_ghost_online_alpha_override_enable&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_ghost_online_alpha_override_enable&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA; is enabled.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_alpha_override_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override_enable/</guid>
+      <description>&lt;p&gt;Toggle overriding other player&amp;rsquo;s ghost alpha values to the one defined in &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_ghost_online_alpha_override/&#34; title=&#34;mom_ghost_online_alpha_override&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_ghost_online_alpha_override&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_conc_alpha</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_conc_alpha/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_conc_alpha/</guid>
+      <description>&lt;p&gt;Sets the ghost conc grenade alpha value. 10 = more transparent, 255 = opaque.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_sticky_alpha</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_sticky_alpha/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_sticky_alpha/</guid>
+      <description>&lt;p&gt;Sets the ghost stickybomb alpha value.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_draw_alpha_override_toggle</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/</guid>
+      <description>&lt;p&gt;Toggles the alpha override for drawing zone faces (see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/&#34; title=&#34;mom_zone_draw_faces_alpha_override&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_draw_faces_alpha_override&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_zone_draw_faces_alpha_override</title>
+      <link>https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_zone_draw_faces_alpha_override/</guid>
+      <description>&lt;p&gt;Alpha override for drawing zone faces.&#xA;To enable, see &#xD;&#xA;&lt;a href=&#34;https://docs.momentum-mod.org/var/mom_zone_draw_alpha_override_toggle/&#34; title=&#34;mom_zone_draw_alpha_override_toggle&#34;&gt;&#xD;&#xA;  &lt;code&gt;mom_zone_draw_alpha_override_toggle&lt;/code&gt;&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xD;&#xA;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>r_viewmodel_opacity</title>
+      <link>https://docs.momentum-mod.org/var/r_viewmodel_opacity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/r_viewmodel_opacity/</guid>
+      <description>&lt;p&gt;Controls the opacity of viewmodels.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

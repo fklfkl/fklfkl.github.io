@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Charge Meter on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/charge-meter/</link>
+    <description>Recent content in Charge Meter on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/charge-meter/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_hud_sj_chargemeter_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the chargemeter when the sticky launcher is actively equipped.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_chargemeter_units</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_units/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_units/</guid>
+      <description>&lt;p&gt;Toggles showing the chargemeter units. Off = &lt;code&gt;0&lt;/code&gt;, UPS (900-2400) = &lt;code&gt;1&lt;/code&gt;, Percentage (0% = 900UPS, 100% = 2400UPS) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_charge_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher charging sound.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

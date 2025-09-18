@@ -1,0 +1,7039 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="
+  Ranked-Points System
+  #
+
+The points you earn from your time on a map is the sum of the points awarded from each of these 3 systems described below: WR/top10 points &#43; formula points &#43; group points.
+
+  The systems described here are complete; we are in agreement that this is what the Ranked-Points should look like. The values chosen for percentiles, WR points, etc. are still up for debate; however, these should be simple to change later, should we decide to change them, because of the design of the system. For now, we consider the values to be informed-guess placeholders.
+
+
+
+There are no &lsquo;base completion points&rsquo;; the formula system somewhat accounts for this, but we&rsquo;ve determined that it is not worth having a system of its own">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#343a40">
+<meta name="color-scheme" content="light dark"><meta property="og:url" content="https://docs.momentum-mod.org/guide/ranking_cosmetic_xp/">
+  <meta property="og:site_name" content="Momentum Mod Documentation">
+  <meta property="og:title" content="XP Systems">
+  <meta property="og:description" content="Ranked-Points System#The points you earn from your time on a map is the sum of the points awarded from each of these 3 systems described below: WR/top10 points &#43; formula points &#43; group points.
+The systems described here are complete; we are in agreement that this is what the Ranked-Points should look like. The values chosen for percentiles, WR points, etc. are still up for debate; however, these should be simple to change later, should we decide to change them, because of the design of the system. For now, we consider the values to be informed-guess placeholders.There are no ‘base completion points’; the formula system somewhat accounts for this, but we’ve determined that it is not worth having a system of its own">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="docs">
+    <meta property="article:modified_time" content="2025-02-10T09:18:46+00:00">
+    <meta property="article:tag" content="Rank">
+    <meta property="article:tag" content="Xp">
+    <meta property="article:tag" content="Cosmetic">
+<title>
+  XP Systems | Momentum Mod Documentation
+
+</title>
+<link rel="icon" href="/favicon.png" >
+<link rel="manifest" href="/manifest.json">
+<link rel="canonical" href="https://docs.momentum-mod.org/guide/ranking_cosmetic_xp/">
+<link rel="stylesheet" href="/book.min.164d12e3456310a29e89d16f47e2d17ae8d5952db3b24642c9f7bd0820e30599.css" integrity="sha256-Fk0S40VjEKKeidFvR&#43;LReujVlS2zskZCyfe9CCDjBZk=" crossorigin="anonymous">
+  <script defer src="/fuse.min.js"></script>
+  <script defer src="/en.search.min.28dadae9e0a0b6cc570d1908729cfbe34cbf44746afe53043d8c0de40b0627a4.js" integrity="sha256-KNra6eCgtsxXDRkIcpz740y/RHRq/lMEPYwN5AsGJ6Q=" crossorigin="anonymous"></script>
+<!--
+Made with Book Theme
+https://github.com/alex-shpak/hugo-book
+-->
+  
+<link rel="stylesheet" href="/katex@0.16.7/katex.min.css" />
+<script defer src="/katex@0.16.7/katex.min.js"></script>
+<script defer src="/katex@0.16.7/auto-render.min.js"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+            delimiters: [
+                {left: "$$", right: "$$", display: true},
+                {left: "$", right: "$", display: false}
+            ]
+        });
+    });
+</script>
+</head>
+<body dir="ltr">
+  <input type="checkbox" class="hidden toggle" id="menu-control" />
+  <input type="checkbox" class="hidden toggle" id="toc-control" />
+  <main class="container flex">
+    <aside class="book-menu">
+      <div class="book-menu-content">
+        
+  <nav>
+
+<h2 class="book-brand">
+  <a
+    class="flex align-center"
+    href="/"
+  ><img src="/images/masthead.png" alt="Logo" /><span>Documentation</span>
+  </a>
+</h2>
+
+
+<div class="book-search hidden">
+  <input type="text" id="book-search-input" placeholder="Search" aria-label="Search" maxlength="64" data-hotkeys="s/" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <ul>
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-a1ffee8c29a00afe4a3aebde3c00a3b0" class="toggle" checked />
+    <label for="section-a1ffee8c29a00afe4a3aebde3c00a3b0" class="flex justify-between">
+      <a role="button" class="">Guide</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Map Submission</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_submission/" class="">Map Submission</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_porting/" class="">Map Porting</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/map_submission/map_zoning/" class="">Map Zoning</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Mapping</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/adding_slick_to_your_map/" class="">Adding Slick to Your Map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/ammo_system/" class="">Ammo System</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/create_surf_ramps/" class="">Creating Surf Ramps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/giving_players_powerups/" class="">Giving Players Powerups</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/hammer_plus_plus_setup/" class="">Hammer&#43;&#43; Setup</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/porting_goldsrc_to_source/" class="">Porting Goldsrc maps to Source</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/porting_quake3_to_source/" class="">Porting Quake 3 maps to Source</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/weapon_system/" class="">Weapon System</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/mapping/using_portals/" class="">World Portals</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <span>Gamemodes</span>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/ahop/" class="">Ahop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/bhop/" class="">Bhop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/climb/" class="">Climb</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/conc/" class="">Conc</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/defrag/" class="">Defrag</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/parkour/" class="">Parkour</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/rocket_jump/" class="">Rocket Jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/sticky_jump/" class="">Sticky Jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/surf/" class="">Surf</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemodes/tricksurf/" class="">Tricksurf</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/chat_commands/" class="">Chat Commands</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/collectibles/" class="">Collectibles</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/create_docs_page/" class="">Creating Docs Pages</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/gamemode_specific_cfgs/" class="">Gamemode Specific CFGs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/localization/" class="">Localization</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/override_custom_assets/" class="">Overriding Custom Assets</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/custom_hud_menus/" class="">Static HUD Menus</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/guide/ranking_cosmetic_xp/" class="active">XP Systems</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-76dcf2c03301ceb9c12315e20f2bd3a9" class="toggle"  />
+    <label for="section-76dcf2c03301ceb9c12315e20f2bd3a9" class="flex justify-between">
+      <a role="button" class="">Shaders</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/modulate_shader/" class="">Modulate Shader</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/parallax_corrected_cubemaps/" class="">Parallax Corrected Cubemaps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/shaders/physically_based_rendering/" class="">The PBR Shader</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-11731ca07f86c1f83edcda0b4c1ef161" class="toggle"  />
+    <label for="section-11731ca07f86c1f83edcda0b4c1ef161" class="flex justify-between">
+      <a role="button" class="">Commands</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/chat_open/" class="">chat_open</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_hide/" class="">hud_menu_hide</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_reload/" class="">hud_menu_reload</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_menu_show/" class="">hud_menu_show</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/hud_reloadcontrols/" class="">hud_reloadcontrols</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_discord_debug/" class="">mom_discord_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_eyetele/" class="">mom_eyetele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_hud_speedometer_loadcfg/" class="">mom_hud_speedometer_loadcfg</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_create/" class="">mom_lobby_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_invite/" class="">mom_lobby_invite</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_leave/" class="">mom_lobby_leave</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_lobby_teleport/" class="">mom_lobby_teleport</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_add/" class="">mom_mapcfg_add</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_clear/" class="">mom_mapcfg_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_mapcfg_print/" class="">mom_mapcfg_print</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_practice/" class="">mom_practice</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_print_gamemode_vars/" class="">mom_print_gamemode_vars</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_prog_tele/" class="">mom_prog_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_goto/" class="">mom_replay_goto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_goto_end/" class="">mom_replay_goto_end</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_pause/" class="">mom_replay_pause</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play/" class="">mom_replay_play</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play_ghost/" class="">mom_replay_play_ghost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_play_loaded/" class="">mom_replay_play_loaded</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_restart/" class="">mom_replay_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_replay_stop/" class="">mom_replay_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_restart/" class="">mom_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_restart_stage/" class="">mom_restart_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_close/" class="">mom_saveloc_close</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_create/" class="">mom_saveloc_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_current/" class="">mom_saveloc_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_import/" class="">mom_saveloc_import</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_first/" class="">mom_saveloc_nav_first</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_goto/" class="">mom_saveloc_nav_goto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_last/" class="">mom_saveloc_nav_last</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_next/" class="">mom_saveloc_nav_next</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_nav_prev/" class="">mom_saveloc_nav_prev</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_remove_all/" class="">mom_saveloc_remove_all</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_saveloc_remove_current/" class="">mom_saveloc_remove_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_spectate/" class="">mom_spectate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_spectate_stop/" class="">mom_spectate_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_stage_mark_clear/" class="">mom_stage_mark_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_start_mark_clear/" class="">mom_start_mark_clear</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_start_mark_create/" class="">mom_start_mark_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_strafesync_reset/" class="">mom_strafesync_reset</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_timer_stop/" class="">mom_timer_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_map_tele/" class="">mom_tricks_map_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_map_tele_create/" class="">mom_tricks_map_tele_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_record/" class="">mom_tricks_record</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_record_stop/" class="">mom_tricks_record_stop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_tele_to_trick/" class="">mom_tricks_tele_to_trick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_tricks_track_trick/" class="">mom_tricks_track_trick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_version/" class="">mom_version</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_back/" class="">mom_zone_back</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_cancel/" class="">mom_zone_cancel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_create/" class="">mom_zone_create</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_delete/" class="">mom_zone_delete</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_edit_existing/" class="">mom_zone_edit_existing</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_generate/" class="">mom_zone_generate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_mark/" class="">mom_zone_mark</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_showmenu/" class="">mom_zone_showmenu</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_start_setlook/" class="">mom_zone_start_setlook</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_zoomin/" class="">mom_zone_zoomin</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/mom_zone_zoomout/" class="">mom_zone_zoomout</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_duck/" class="">toggle_duck</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_jump/" class="">toggle_jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_speed/" class="">toggle_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/toggle_walk/" class="">toggle_walk</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/weapon_reload_script_current/" class="">weapon_reload_script_current</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/command/weapon_reload_scripts/" class="">weapon_reload_scripts</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-cd7bcff6f02e91b55b7a23cc0ef2f60f" class="toggle"  />
+    <label for="section-cd7bcff6f02e91b55b7a23cc0ef2f60f" class="flex justify-between">
+      <a role="button" class="">Console Variables</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_alpha_enable/" class="">cl_crosshair_alpha_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_color/" class="">cl_crosshair_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dot/" class="">cl_crosshair_dot</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dynamic_fire/" class="">cl_crosshair_dynamic_fire</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_dynamic_move/" class="">cl_crosshair_dynamic_move</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_file/" class="">cl_crosshair_file</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_gap/" class="">cl_crosshair_gap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_gap_use_weapon_value/" class="">cl_crosshair_gap_use_weapon_value</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_outline_enable/" class="">cl_crosshair_outline_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_outline_thickness/" class="">cl_crosshair_outline_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_scale/" class="">cl_crosshair_scale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_scale_enable/" class="">cl_crosshair_scale_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_size/" class="">cl_crosshair_size</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_style/" class="">cl_crosshair_style</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_t/" class="">cl_crosshair_t</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/cl_crosshair_thickness/" class="">cl_crosshair_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_advanced/" class="">mat_error_texture_advanced</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_advanced_basetexture/" class="">mat_error_texture_advanced_basetexture</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_replace/" class="">mat_error_texture_replace</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_type/" class="">mat_error_texture_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mat_error_texture_type_cubemap/" class="">mat_error_texture_type_cubemap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ahop_sound_sprint_enable/" class="">mom_ahop_sound_sprint_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_base_url/" class="">mom_api_base_url</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_log_requests/" class="">mom_api_log_requests</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_api_log_requests_sensitive/" class="">mom_api_log_requests_sensitive</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_bhop_playblocksound/" class="">mom_bhop_playblocksound</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_sound_enable/" class="">mom_chat_sound_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_spectate_tag/" class="">mom_chat_spectate_tag</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_timestamps_enable/" class="">mom_chat_timestamps_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_chat_typing_status_enable/" class="">mom_chat_typing_status_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_debug_show_radius/" class="">mom_conc_debug_show_radius</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_particle_explosion_enable/" class="">mom_conc_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_particle_trail_enable/" class="">mom_conc_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_delay/" class="">mom_conc_sound_bounce_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_enable/" class="">mom_conc_sound_bounce_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_min_dist/" class="">mom_conc_sound_bounce_min_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_bounce_min_speed/" class="">mom_conc_sound_bounce_min_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_explosion_enable/" class="">mom_conc_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_fizzle_enable/" class="">mom_conc_sound_fizzle_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_conc_sound_timer_enable/" class="">mom_conc_sound_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_df_autoswitch/" class="">mom_df_autoswitch</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_df_physics/" class="">mom_df_physics</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_discord_enable/" class="">mom_discord_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_enable_overlapping_keys/" class="">mom_enable_overlapping_keys</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_gamemode_override/" class="">mom_gamemode_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_bodygroup/" class="">mom_ghost_bodygroup</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_color/" class="">mom_ghost_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_interp_ticks/" class="">mom_ghost_interp_ticks</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_alpha_override/" class="">mom_ghost_online_alpha_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_alpha_override_enable/" class="">mom_ghost_online_alpha_override_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_conc_alpha/" class="">mom_ghost_online_conc_alpha</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_flashlights_enable/" class="">mom_ghost_online_flashlights_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_lerp/" class="">mom_ghost_online_lerp</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_rotations/" class="">mom_ghost_online_rotations</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_sounds/" class="">mom_ghost_online_sounds</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_sticky_alpha/" class="">mom_ghost_online_sticky_alpha</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ghost_online_trail_enable/" class="">mom_ghost_online_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_comparisons_enable/" class="">mom_hud_comparisons_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_enable/" class="">mom_hud_conc_entpanels_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_dist/" class="">mom_hud_conc_entpanels_fade_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_enable/" class="">mom_hud_conc_entpanels_fade_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_fade_start/" class="">mom_hud_conc_entpanels_fade_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_label_enable/" class="">mom_hud_conc_entpanels_label_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_entpanels_panel_enable/" class="">mom_hud_conc_entpanels_panel_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_timer_countdown/" class="">mom_hud_conc_timer_countdown</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_conc_timer_enable/" class="">mom_hud_conc_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_color/" class="">mom_hud_damageindicator_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_enable/" class="">mom_hud_damageindicator_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxheight/" class="">mom_hud_damageindicator_maxheight</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxlifetime/" class="">mom_hud_damageindicator_maxlifetime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_maxwidth/" class="">mom_hud_damageindicator_maxwidth</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minheight/" class="">mom_hud_damageindicator_minheight</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minlifetime/" class="">mom_hud_damageindicator_minlifetime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_minwidth/" class="">mom_hud_damageindicator_minwidth</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_damageindicator_radius/" class="">mom_hud_damageindicator_radius</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_avatars_enable/" class="">mom_hud_ghost_entpanels_avatars_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_enable/" class="">mom_hud_ghost_entpanels_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_dist/" class="">mom_hud_ghost_entpanels_fade_dist</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_enable/" class="">mom_hud_ghost_entpanels_fade_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_fade_start/" class="">mom_hud_ghost_entpanels_fade_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_names_enable/" class="">mom_hud_ghost_entpanels_names_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_ghost_entpanels_opacity/" class="">mom_hud_ghost_entpanels_opacity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_author_enable/" class="">mom_hud_mapinfo_author_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_enable/" class="">mom_hud_mapinfo_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_mapname_enable/" class="">mom_hud_mapinfo_mapname_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_numzones_enable/" class="">mom_hud_mapinfo_numzones_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_tier_enable/" class="">mom_hud_mapinfo_tier_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_mapinfo_zonetype_enable/" class="">mom_hud_mapinfo_zonetype_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_chargemeter_enable/" class="">mom_hud_sj_chargemeter_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_chargemeter_units/" class="">mom_hud_sj_chargemeter_units</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_sj_stickycount_enable/" class="">mom_hud_sj_stickycount_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_name_count/" class="">mom_hud_spectator_info_name_count</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_show/" class="">mom_hud_spectator_info_show</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_spectator_info_show_names/" class="">mom_hud_spectator_info_show_names</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_speedometer_enable/" class="">mom_hud_speedometer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_speedometer_fps/" class="">mom_hud_speedometer_fps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_status_enable/" class="">mom_hud_status_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_colorize/" class="">mom_hud_strafesync_colorize</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_draw/" class="">mom_hud_strafesync_draw</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_drawbar/" class="">mom_hud_strafesync_drawbar</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_strafesync_type/" class="">mom_hud_strafesync_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_enable/" class="">mom_hud_timer_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_fail_enable/" class="">mom_hud_timer_sound_fail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_finish_enable/" class="">mom_hud_timer_sound_finish_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_start_enable/" class="">mom_hud_timer_sound_start_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_timer_sound_stop_enable/" class="">mom_hud_timer_sound_stop_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_versioninfo_enable/" class="">mom_hud_versioninfo_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_hud_weaponselection_sound_enable/" class="">mom_hud_weaponselection_sound_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_lobby_max_players/" class="">mom_lobby_max_players</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_lobby_type/" class="">mom_lobby_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_delete_queue/" class="">mom_map_delete_queue</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_auto/" class="">mom_map_download_auto</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_cancel_confirm/" class="">mom_map_download_cancel_confirm</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_queue/" class="">mom_map_download_queue</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_map_download_queue_parallel/" class="">mom_map_download_queue_parallel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mapfinished_movement_enable/" class="">mom_mapfinished_movement_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_enable/" class="">mom_menu_model_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_path/" class="">mom_menu_model_path</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_menu_model_rotation_speed/" class="">mom_menu_model_rotation_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_allow_zero_gravity/" class="">mom_mv_allow_zero_gravity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_cap/" class="">mom_mv_conc_bhop_cap</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_friction/" class="">mom_mv_conc_bhop_friction</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_bhop_friction_speed/" class="">mom_mv_conc_bhop_friction_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_cap_bhops_on_ramps/" class="">mom_mv_conc_cap_bhops_on_ramps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_accelerate/" class="">mom_mv_conc_crouchslide_accelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_friction/" class="">mom_mv_conc_crouchslide_friction</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_speed/" class="">mom_mv_conc_crouchslide_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_crouchslide_use_airaccel/" class="">mom_mv_conc_crouchslide_use_airaccel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_conc_fast_ramps_enable/" class="">mom_mv_conc_fast_ramps_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_considered_on_ground/" class="">mom_mv_considered_on_ground</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_disable_impact_view_punch/" class="">mom_mv_disable_impact_view_punch</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_downhill_slopes/" class="">mom_mv_fix_downhill_slopes</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_collision/" class="">mom_mv_fix_duck_collision</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_key_desync/" class="">mom_mv_fix_duck_key_desync</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_duck_transitions/" class="">mom_mv_fix_duck_transitions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_edges/" class="">mom_mv_fix_edges</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_nojump_slope_boosts/" class="">mom_mv_fix_nojump_slope_boosts</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_ramp_bugs/" class="">mom_mv_fix_ramp_bugs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_trigger_jumping/" class="">mom_mv_fix_trigger_jumping</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_unduck_instant_land/" class="">mom_mv_fix_unduck_instant_land</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_fix_uphill_slopes/" class="">mom_mv_fix_uphill_slopes</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_jump_z_offset/" class="">mom_mv_jump_z_offset</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_key_movement_ignores_roll/" class="">mom_mv_key_movement_ignores_roll</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ladder_edge_grabbing/" class="">mom_mv_ladder_edge_grabbing</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_normalize_jump_height/" class="">mom_mv_normalize_jump_height</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ramp_bumpcount/" class="">mom_mv_ramp_bumpcount</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_ramp_initial_retrace_length/" class="">mom_mv_ramp_initial_retrace_length</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_mv_use_old_gamemovement/" class="">mom_mv_use_old_gamemovement</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_apply_sound/" class="">mom_paint_apply_sound</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_color/" class="">mom_paint_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_limit_to_world/" class="">mom_paint_limit_to_world</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_paint_scale/" class="">mom_paint_scale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_player_weapon_spawn_desirability/" class="">mom_player_weapon_spawn_desirability</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_practice_warning_enable/" class="">mom_practice_warning_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_release_forward_on_jump/" class="">mom_release_forward_on_jump</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_debug/" class="">mom_replay_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_selection/" class="">mom_replay_selection</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_timescale/" class="">mom_replay_timescale</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_replay_trail_enable/" class="">mom_replay_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_decals_enable/" class="">mom_rj_decals_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_fire_angle/" class="">mom_rj_fire_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_particle_explosion_enable/" class="">mom_rj_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_particle_trail_enable/" class="">mom_rj_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_rocket_drawdelay/" class="">mom_rj_rocket_drawdelay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_explosion_enable/" class="">mom_rj_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_shoot_enable/" class="">mom_rj_sound_shoot_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_rj_sound_trail_enable/" class="">mom_rj_sound_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_duration/" class="">mom_ruler_duration</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_maxlength/" class="">mom_ruler_maxlength</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ruler_width/" class="">mom_ruler_width</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_change_map/" class="">mom_run_safeguard_change_map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_chat_open/" class="">mom_run_safeguard_chat_open</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_doublepress_maxtime/" class="">mom_run_safeguard_doublepress_maxtime</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_practicemode/" class="">mom_run_safeguard_practicemode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_quit_game/" class="">mom_run_safeguard_quit_game</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_quit_map/" class="">mom_run_safeguard_quit_map</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_restart/" class="">mom_run_safeguard_restart</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_restart_stage/" class="">mom_run_safeguard_restart_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_saveloc_tele/" class="">mom_run_safeguard_saveloc_tele</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_run_safeguard_warning_delay/" class="">mom_run_safeguard_warning_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_saveloc_save_between_sessions/" class="">mom_saveloc_save_between_sessions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_showkeypresses/" class="">mom_showkeypresses</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_decals_enable/" class="">mom_sj_decals_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_particle_explosion_enable/" class="">mom_sj_particle_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_particle_trail_enable/" class="">mom_sj_particle_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_charge_enable/" class="">mom_sj_sound_charge_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_detonate_fail_enable/" class="">mom_sj_sound_detonate_fail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_detonate_success_enable/" class="">mom_sj_sound_detonate_success_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_explosion_enable/" class="">mom_sj_sound_explosion_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_shot_charged_threshold/" class="">mom_sj_sound_shot_charged_threshold</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_sound_shot_enable/" class="">mom_sj_sound_shot_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_sj_stickybomb_drawdelay/" class="">mom_sj_stickybomb_drawdelay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_steam_rich_presence/" class="">mom_steam_rich_presence</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_color/" class="">mom_teledests_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_dimensions/" class="">mom_teledests_dimensions</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_teledests_draw/" class="">mom_teledests_draw</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_color/" class="">mom_trail_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_enable/" class="">mom_trail_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_trail_length/" class="">mom_trail_length</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_ui_time_default_precision/" class="">mom_ui_time_default_precision</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_weapon_speed_lower/" class="">mom_weapon_speed_lower</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_weapon_speed_lower_enable/" class="">mom_weapon_speed_lower_enable</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_auto_make_stage/" class="">mom_zone_auto_make_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_checkpoint_draw_color/" class="">mom_zone_checkpoint_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_checkpoint_draw_mode/" class="">mom_zone_checkpoint_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_crosshair/" class="">mom_zone_crosshair</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_debug/" class="">mom_zone_debug</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_draw_alpha_override_toggle/" class="">mom_zone_draw_alpha_override_toggle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_draw_faces_alpha_override/" class="">mom_zone_draw_faces_alpha_override</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_edit/" class="">mom_zone_edit</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_end_draw_color/" class="">mom_zone_end_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_end_draw_mode/" class="">mom_zone_end_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_grid/" class="">mom_zone_grid</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_ignorewarning/" class="">mom_zone_ignorewarning</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_outline_subdiv_count/" class="">mom_zone_outline_subdiv_count</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_outline_thickness/" class="">mom_zone_outline_thickness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_stage_draw_color/" class="">mom_zone_stage_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_stage_draw_mode/" class="">mom_zone_stage_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_draw_color/" class="">mom_zone_start_draw_color</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_draw_mode/" class="">mom_zone_start_draw_mode</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_limitspdmethod/" class="">mom_zone_start_limitspdmethod</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_start_maxleavespeed/" class="">mom_zone_start_maxleavespeed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_track/" class="">mom_zone_track</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_type/" class="">mom_zone_type</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_usenewmethod/" class="">mom_zone_usenewmethod</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/mom_zone_zonenum/" class="">mom_zone_zonenum</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/r_viewmodel_opacity/" class="">r_viewmodel_opacity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sleep_when_meeting_framerate/" class="">sleep_when_meeting_framerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_ambient/" class="">snd_volume_ambient</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_footsteps/" class="">snd_volume_footsteps</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_menumusic/" class="">snd_volume_menumusic</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_music/" class="">snd_volume_music</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_physics/" class="">snd_volume_physics</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_ui/" class="">snd_volume_ui</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_weapon_overall/" class="">snd_volume_weapon_overall</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/snd_volume_weapon_player/" class="">snd_volume_weapon_player</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_airdecelerate/" class="">sv_airdecelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_airjump_delta/" class="">sv_airjump_delta</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_coyote_time/" class="">sv_coyote_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_aircontrol/" class="">sv_df_aircontrol</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_aircontrolpower/" class="">sv_df_aircontrolpower</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_df_airstrafeaccelerate/" class="">sv_df_airstrafeaccelerate</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_noclipspeed_duck_multiplier/" class="">sv_noclipspeed_duck_multiplier</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_noclipspeed_sprint_multiplier/" class="">sv_noclipspeed_sprint_multiplier</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_lock/" class="">sv_slide_lock</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_speed_boost/" class="">sv_slide_speed_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_slide_time/" class="">sv_slide_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_accel/" class="">sv_wallrun_accel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_anticipation/" class="">sv_wallrun_anticipation</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_boost/" class="">sv_wallrun_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_corner_stick_angle/" class="">sv_wallrun_corner_stick_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_feet_z/" class="">sv_wallrun_feet_z</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_inness/" class="">sv_wallrun_inness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_jump_boost/" class="">sv_wallrun_jump_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_jump_push/" class="">sv_wallrun_jump_push</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_look_delay/" class="">sv_wallrun_look_delay</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_lookahead/" class="">sv_wallrun_lookahead</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_lookness/" class="">sv_wallrun_lookness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_max_rise/" class="">sv_wallrun_max_rise</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_min_rise/" class="">sv_wallrun_min_rise</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_outness/" class="">sv_wallrun_outness</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_roll/" class="">sv_wallrun_roll</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_scramble_z/" class="">sv_wallrun_scramble_z</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_speed/" class="">sv_wallrun_speed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_stick_angle/" class="">sv_wallrun_stick_angle</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/sv_wallrun_time/" class="">sv_wallrun_time</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_x/" class="">viewmodel_offset_x</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_y/" class="">viewmodel_offset_y</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/var/viewmodel_offset_z/" class="">viewmodel_offset_z</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-14de23a5f6557a30a89685daa80b2a91" class="toggle"  />
+    <label for="section-14de23a5f6557a30a89685daa80b2a91" class="flex justify-between">
+      <a role="button" class="">Entities</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_collectibles/" class="">filter_momentum_collectibles</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_player_state/" class="">filter_momentum_player_state</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_progress/" class="">filter_momentum_progress</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_momentum_track_number/" class="">filter_momentum_track_number</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/filter_velocity/" class="">filter_velocity</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_bhop/" class="">func_bhop</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_nogrenades/" class="">func_nogrenades</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_slick/" class="">func_slick</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/func_slide/" class="">func_slide</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/mapbase_enhancements/" class="">mapbase_enhancements</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_generic_bomb/" class="">momentum_generic_bomb</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_pickup_ammo/" class="">momentum_pickup_ammo</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_powerup_damage_boost/" class="">momentum_powerup_damage_boost</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_powerup_haste/" class="">momentum_powerup_haste</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/momentum_weapon_spawner/" class="">momentum_weapon_spawner</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_bounce_stickybombs/" class="">trigger_bounce_stickybombs</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_catapult/" class="">trigger_catapult</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_limitmovement/" class="">trigger_momentum_limitmovement</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_progress/" class="">trigger_momentum_progress</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_momentum_promptinput/" class="">trigger_momentum_promptinput</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_push/" class="">trigger_push</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_setspeed/" class="">trigger_setspeed</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_stick_explosive/" class="">trigger_stick_explosive</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_stickybomb_limit/" class="">trigger_stickybomb_limit</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_teleport/" class="">trigger_teleport</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/trigger_userinput/" class="">trigger_userinput</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_cancel/" class="">zone_timer_cancel</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_checkpoint/" class="">zone_timer_checkpoint</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_stage/" class="">zone_timer_stage</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_start/" class="">zone_timer_start</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/entity/zone_timer_stop/" class="">zone_timer_stop</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li class="book-section-flat" >
+          
+  
+  
+
+  
+    <input type="checkbox" id="section-c5ab09ac7c308207c6322ee60dfc6442" class="toggle"  />
+    <label for="section-c5ab09ac7c308207c6322ee60dfc6442" class="flex justify-between">
+      <a role="button" class="">Angelscript (Strata Hammer)</a>
+    </label>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/anglescript/anglescript/" class="">Anglescript</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+  </ul>
+
+
+
+
+
+
+
+
+
+
+  
+<ul>
+  
+  <li>
+    <a href="/tags/"  >
+        Tags
+      </a>
+  </li>
+  
+  <li>
+    <a href="/categories/"  >
+        Categories
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://momentum-mod.org"  target="_blank" rel="noopener">
+        Main Site
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://github.com/momentum-mod"  target="_blank" rel="noopener">
+        Github
+      </a>
+  </li>
+  
+  <li>
+    <a href="https://discord.gg/momentummod"  target="_blank" rel="noopener">
+        Discord
+      </a>
+  </li>
+  
+</ul>
+
+
+
+
+
+
+</nav>
+
+
+
+
+  <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
+
+
+ 
+      </div>
+    </aside>
+
+    <div class="book-page">
+      <header class="book-header">
+        
+  <div class="flex align-center justify-between">
+  <label for="menu-control">
+    <img src="/svg/menu.svg" class="book-icon" alt="Menu" />
+  </label>
+
+  <h3>XP Systems</h3>
+
+  <label for="toc-control">
+    
+    <img src="/svg/toc.svg" class="book-icon" alt="Table of Contents" />
+    
+  </label>
+</div>
+
+
+  
+  <aside class="hidden clearfix">
+    
+  
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#ranked-points-system">Ranked-Points System</a>
+          <ul>
+            <li><a href="#aside--motivation">Aside &ndash; Motivation</a></li>
+            <li><a href="#wrs-and-top10s-system">WRs and Top10s system</a></li>
+            <li><a href="#formula-system">Formula system</a></li>
+            <li><a href="#new-group-system">(New) Group System</a></li>
+            <li><a href="#group-points">Group Points</a></li>
+          </ul>
+        </li>
+        <li><a href="#cosmetic-xp">Cosmetic XP</a>
+          <ul>
+            <li><a href="#0---50">0 - 50</a></li>
+            <li><a href="#50---100">50 - 100</a></li>
+            <li><a href="#100---150">100 - 150</a></li>
+            <li><a href="#150---200">150 - 200</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+
+
+  </aside>
+  
+ 
+      </header>
+
+      
+
+	
+
+
+	
+
+
+
+	<h1 class="page-title">XP Systems</h1>
+
+	<div class="horizontal-separator"></div>
+
+	
+
+
+      
+  <article class="markdown book-article"><h2 id="ranked-points-system">
+  Ranked-Points System
+  <a class="anchor" href="#ranked-points-system">#</a>
+</h2>
+<p><strong>The points you earn from your time on a map is the sum of the points awarded from each of these 3 systems described below: WR/top10 points + formula points + group points.</strong></p>
+<blockquote class="book-hint info">
+  The systems described here are complete; we are in agreement that this is what the Ranked-Points should look like. The values chosen for percentiles, WR points, etc. are still up for debate; however, these should be simple to change later, should we decide to change them, because of the design of the system. For now, we consider the values to be informed-guess placeholders.
+</blockquote>
+
+<blockquote>
+<p>There are no &lsquo;base completion points&rsquo;; the formula system somewhat accounts for this, but we&rsquo;ve determined that it is not worth having a system of its own</p></blockquote>
+<h3 id="aside--motivation">
+  Aside &ndash; Motivation
+  <a class="anchor" href="#aside--motivation">#</a>
+</h3>
+<p>Times ranked beyond the top10 are awarded points according to 2 systems: the Group system, and a Formula system. The group system rewards discrete bundles of points for players ranking within certain &lsquo;percentile&rsquo; blocks. The formula system awards points simply according to a formula with a single parameter &ndash; the player&rsquo;s rank.
+The group system should award more points than the formula system; it should be the primary goal of the player to improve to the next group. The formula system simply provides bonus ranked points for improving within a group, so the player does not feel like intermediate improvements are a waste of effort.</p>
+<h3 id="wrs-and-top10s-system">
+  WRs and Top10s system
+  <a class="anchor" href="#wrs-and-top10s-system">#</a>
+</h3>
+<p>WRs award a fixed number of points for all maps. For now, we set this to be 3,000 points.
+Ranks 2-10 award some percentage of the WR points.</p>
+<pre tabindex="0"><code>Rank 1 = 3000 points = 100% of WR
+Rank 2 = 2250 points = 75% of WR
+Rank 3 = 2040 points = 68% of WR
+Rank 4 = 1830 points = 61% of WR
+Rank 5 = 1710 points = 57% of WR
+Rank 6 = 1590 points = 53% of WR
+Rank 7 = 1515 points = 50.5% of WR
+Rank 8 = 1440 points = 48% of WR
+Rank 9 = 1365 points = 45.5% of WR
+Rank 10 = 1290 points = 43% of WR
+</code></pre><h3 id="formula-system">
+  Formula system
+  <a class="anchor" href="#formula-system">#</a>
+</h3>
+<p>Points awarded is some equation of the form <code>A / (rank + B)</code>, where <code>A</code> is a scaling constant, and <code>B</code> is a smoothing constant.<br>
+We choose <code>A</code> = 50000, <code>B</code> = 49.<br>
+In this case the graph shows our equation <code>Points = 50000 / (rank + 49)</code><br>
+<p style="text-align: center;">
+	<img src="https://i.imgur.com/wjoJYNg.png" alt="Formula Graph">
+</p></p>
+<blockquote class="book-hint info">
+  X axis designates player rank on a map,<br>
+y axis designates points awarded
+</blockquote>
+
+<h4 id="example">
+  Example
+  <a class="anchor" href="#example">#</a>
+</h4>
+<p>Player sets a time of rank 468 on a map with 1333 completions.
+Formula points awarded = <code>50000 / (468 + 49)</code> = 96.7 =&gt; 97 points. (Note that the # of completions on the map did not affect the points awarded!)</p>
+<h3 id="new-group-system">
+  (New) Group System
+  <a class="anchor" href="#new-group-system">#</a>
+</h3>
+<p>(based on @Joe&rsquo;s &amp; Jux&rsquo;s comments about minimum group sizes)<br>
+(plus lots of help from Jux and Aux)</p>
+<p>4 groups, loosely &lsquo;percentile&rsquo;-based (in fact, a function of #completions, but not as simple as a percentage). Instead of calculating group boundaries directly from percentiles, we calculate group <em>sizes</em> based on a simple maximizing function &ndash;</p>
+<p>$$ Group\space Size = max(A(x), minSize) $$</p>
+<p>$ max(A, B) $ simply returns the value of the larger parameter.
+<em>A is a function of #completions, minSize</em></p>
+<p>Group 1 always starts at rank 11, and its size is determined from its group size formula.</p>
+<p>The formula to determine group size, $ A(x) $ (where $ x $ is the # of completions of the map), is
+$$ A(x) = SF * (x^E) $$
+where $ SF $ and $ E $ are defined uniquely for each group:
+$ SF = Scale factor $, $ E = Exponent $</p>
+<pre tabindex="0"><code>Group 1: E = 0.5, SF = 1
+Group 2: E = 0.56, SF = 1.5
+Group 3: E = 0.62, SF = 2
+Group 4: E = 0.68, SF = 2.5
+</code></pre><p>minSize is another parameter which varies per group:</p>
+<pre tabindex="0"><code>Group 1: minSize = 10
+Group 2: minSize = 45
+Group 3: minSize = 125
+Group 4: minSize = 250
+</code></pre><h4 id="example-1">
+  Example
+  <a class="anchor" href="#example-1">#</a>
+</h4>
+<p>On a map with 400 completions:</p>
+<pre tabindex="0"><code>Group 1 size = max(1 * 400^0.5, 10) = max(20, 10) = 20
+Group 2 size = max(1.5 * 400^0.56, 45) = max(42.98, 45) = 45
+Group 3 size = max(2 * 400^0.62, 125) = max(82, 125) = 125
+Group 4 size = max(2.5 * 400^0.68, 250) = max(147, 250) = 250
+</code></pre><h4 id="example-2">
+  Example
+  <a class="anchor" href="#example-2">#</a>
+</h4>
+<pre tabindex="0"><code>Group 1 = ranks 11-30 (begins from rank 11, contains 20 spots)
+Group 2 = ranks 31-75 (begins from rank 31 = end of G1, contains 45 spots)
+Group 3 = ranks 76-200 (begins from rank 76 = end of G2, contains 125 spots)
+Group 4 = ranks 201-450 -- note this exceeds #completions (400)! So it extends all the way to rank 400, and anyone who completes the map is automatically in at least group 4.
+</code></pre><h3 id="group-points">
+  Group Points
+  <a class="anchor" href="#group-points">#</a>
+</h3>
+<h5 id="going-by-wr-points--3000-no-particular-pattern-eyeballed-keep-in-mind-that-you-also-get-points-from-the-formula">
+  (going by WR points = 3000) (no particular pattern; eyeballed). Keep in mind that you also get points from the formula!
+  <a class="anchor" href="#going-by-wr-points--3000-no-particular-pattern-eyeballed-keep-in-mind-that-you-also-get-points-from-the-formula">#</a>
+</h5>
+<pre tabindex="0"><code>Group 4 = 90 points = 3% of WR
+Group 3 = 210 points = 7% of WR
+Group 2 = 390 points = 13% of WR
+Group 1 = 600 points = 20% of WR
+</code></pre><h2 id="cosmetic-xp">
+  Cosmetic XP
+  <a class="anchor" href="#cosmetic-xp">#</a>
+</h2>
+<blockquote>
+<p>For more advanced info about cosmetics make a copy of <a href="https://docs.google.com/spreadsheets/d/1JiHJYsxlGPXAZqCPh7-paJI6U_TH-Ro0H0OWDFCiA74">The spreadsheet</a></p></blockquote>
+<h3 id="0---50">
+  0 - 50
+  <a class="anchor" href="#0---50">#</a>
+</h3>
+<table>
+  <thead>
+      <tr>
+          <th>Level</th>
+          <th>Exp in level</th>
+          <th>Total exp</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>001</td>
+          <td>21,000</td>
+          <td>21,000</td>
+      </tr>
+      <tr>
+          <td>002</td>
+          <td>22,000</td>
+          <td>43,000</td>
+      </tr>
+      <tr>
+          <td>003</td>
+          <td>23,000</td>
+          <td>66,000</td>
+      </tr>
+      <tr>
+          <td>004</td>
+          <td>24,000</td>
+          <td>90,000</td>
+      </tr>
+      <tr>
+          <td>005</td>
+          <td>25,000</td>
+          <td>115,000</td>
+      </tr>
+      <tr>
+          <td>006</td>
+          <td>26,000</td>
+          <td>141,000</td>
+      </tr>
+      <tr>
+          <td>007</td>
+          <td>27,000</td>
+          <td>168,000</td>
+      </tr>
+      <tr>
+          <td>008</td>
+          <td>28,000</td>
+          <td>196,000</td>
+      </tr>
+      <tr>
+          <td>009</td>
+          <td>29,000</td>
+          <td>225,000</td>
+      </tr>
+      <tr>
+          <td>010</td>
+          <td>30,000</td>
+          <td>255,000</td>
+      </tr>
+      <tr>
+          <td>011</td>
+          <td>42,000</td>
+          <td>297,000</td>
+      </tr>
+      <tr>
+          <td>012</td>
+          <td>44,000</td>
+          <td>341,000</td>
+      </tr>
+      <tr>
+          <td>013</td>
+          <td>46,000</td>
+          <td>387,000</td>
+      </tr>
+      <tr>
+          <td>014</td>
+          <td>48,000</td>
+          <td>435,000</td>
+      </tr>
+      <tr>
+          <td>015</td>
+          <td>50,000</td>
+          <td>485,000</td>
+      </tr>
+      <tr>
+          <td>016</td>
+          <td>52,000</td>
+          <td>537,000</td>
+      </tr>
+      <tr>
+          <td>017</td>
+          <td>54,000</td>
+          <td>591,000</td>
+      </tr>
+      <tr>
+          <td>018</td>
+          <td>56,000</td>
+          <td>647,000</td>
+      </tr>
+      <tr>
+          <td>019</td>
+          <td>58,000</td>
+          <td>705,000</td>
+      </tr>
+      <tr>
+          <td>020</td>
+          <td>60,000</td>
+          <td>765,000</td>
+      </tr>
+      <tr>
+          <td>021</td>
+          <td>83,000</td>
+          <td>848,000</td>
+      </tr>
+      <tr>
+          <td>022</td>
+          <td>86,000</td>
+          <td>934,000</td>
+      </tr>
+      <tr>
+          <td>023</td>
+          <td>89,000</td>
+          <td>1,023,000</td>
+      </tr>
+      <tr>
+          <td>024</td>
+          <td>92,000</td>
+          <td>1,115,000</td>
+      </tr>
+      <tr>
+          <td>025</td>
+          <td>95,000</td>
+          <td>1,210,000</td>
+      </tr>
+      <tr>
+          <td>026</td>
+          <td>98,000</td>
+          <td>1,308,000</td>
+      </tr>
+      <tr>
+          <td>027</td>
+          <td>101,000</td>
+          <td>1,409,000</td>
+      </tr>
+      <tr>
+          <td>028</td>
+          <td>104,000</td>
+          <td>1,513,000</td>
+      </tr>
+      <tr>
+          <td>029</td>
+          <td>107,000</td>
+          <td>1,620,000</td>
+      </tr>
+      <tr>
+          <td>030</td>
+          <td>110,000</td>
+          <td>1,730,000</td>
+      </tr>
+      <tr>
+          <td>031</td>
+          <td>144,000</td>
+          <td>1,874,000</td>
+      </tr>
+      <tr>
+          <td>032</td>
+          <td>148,000</td>
+          <td>2,022,000</td>
+      </tr>
+      <tr>
+          <td>033</td>
+          <td>152,000</td>
+          <td>2,174,000</td>
+      </tr>
+      <tr>
+          <td>034</td>
+          <td>156,000</td>
+          <td>2,330,000</td>
+      </tr>
+      <tr>
+          <td>035</td>
+          <td>160,000</td>
+          <td>2,490,000</td>
+      </tr>
+      <tr>
+          <td>036</td>
+          <td>164,000</td>
+          <td>2,654,000</td>
+      </tr>
+      <tr>
+          <td>037</td>
+          <td>168,000</td>
+          <td>2,822,000</td>
+      </tr>
+      <tr>
+          <td>038</td>
+          <td>172,000</td>
+          <td>2,994,000</td>
+      </tr>
+      <tr>
+          <td>039</td>
+          <td>176,000</td>
+          <td>3,170,000</td>
+      </tr>
+      <tr>
+          <td>040</td>
+          <td>180,000</td>
+          <td>3,350,000</td>
+      </tr>
+      <tr>
+          <td>041</td>
+          <td>225,000</td>
+          <td>3,575,000</td>
+      </tr>
+      <tr>
+          <td>042</td>
+          <td>230,000</td>
+          <td>3,805,000</td>
+      </tr>
+      <tr>
+          <td>043</td>
+          <td>235,000</td>
+          <td>4,040,000</td>
+      </tr>
+      <tr>
+          <td>044</td>
+          <td>240,000</td>
+          <td>4,280,000</td>
+      </tr>
+      <tr>
+          <td>045</td>
+          <td>245,000</td>
+          <td>4,525,000</td>
+      </tr>
+      <tr>
+          <td>046</td>
+          <td>250,000</td>
+          <td>4,775,000</td>
+      </tr>
+      <tr>
+          <td>047</td>
+          <td>255,000</td>
+          <td>5,030,000</td>
+      </tr>
+      <tr>
+          <td>048</td>
+          <td>260,000</td>
+          <td>5,290,000</td>
+      </tr>
+      <tr>
+          <td>049</td>
+          <td>265,000</td>
+          <td>5,555,000</td>
+      </tr>
+      <tr>
+          <td>050</td>
+          <td>270,000</td>
+          <td>5,825,000</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="50---100">
+  50 - 100
+  <a class="anchor" href="#50---100">#</a>
+</h3>
+<table>
+  <thead>
+      <tr>
+          <th>Type</th>
+          <th>Amount</th>
+          <th>Percentage</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Per-level increase</td>
+          <td>750,000</td>
+          <td>277.78%</td>
+      </tr>
+      <tr>
+          <td>Total exp difference</td>
+          <td>31,180,000</td>
+          <td>635.28%</td>
+      </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+      <tr>
+          <th>Level</th>
+          <th>Exp in level</th>
+          <th>Total exp</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>051</td>
+          <td>326,000</td>
+          <td>6,151,000</td>
+      </tr>
+      <tr>
+          <td>052</td>
+          <td>332,000</td>
+          <td>6,483,000</td>
+      </tr>
+      <tr>
+          <td>053</td>
+          <td>338,000</td>
+          <td>6,821,000</td>
+      </tr>
+      <tr>
+          <td>054</td>
+          <td>344,000</td>
+          <td>7,165,000</td>
+      </tr>
+      <tr>
+          <td>055</td>
+          <td>350,000</td>
+          <td>7,515,000</td>
+      </tr>
+      <tr>
+          <td>056</td>
+          <td>356,000</td>
+          <td>7,871,000</td>
+      </tr>
+      <tr>
+          <td>057</td>
+          <td>362,000</td>
+          <td>8,233,000</td>
+      </tr>
+      <tr>
+          <td>058</td>
+          <td>368,000</td>
+          <td>8,601,000</td>
+      </tr>
+      <tr>
+          <td>059</td>
+          <td>374,000</td>
+          <td>8,975,000</td>
+      </tr>
+      <tr>
+          <td>060</td>
+          <td>380,000</td>
+          <td>9,355,000</td>
+      </tr>
+      <tr>
+          <td>061</td>
+          <td>447,000</td>
+          <td>9,802,000</td>
+      </tr>
+      <tr>
+          <td>062</td>
+          <td>454,000</td>
+          <td>10,256,000</td>
+      </tr>
+      <tr>
+          <td>063</td>
+          <td>461,000</td>
+          <td>10,717,000</td>
+      </tr>
+      <tr>
+          <td>064</td>
+          <td>468,000</td>
+          <td>11,185,000</td>
+      </tr>
+      <tr>
+          <td>065</td>
+          <td>475,000</td>
+          <td>11,660,000</td>
+      </tr>
+      <tr>
+          <td>066</td>
+          <td>482,000</td>
+          <td>12,142,000</td>
+      </tr>
+      <tr>
+          <td>067</td>
+          <td>489,000</td>
+          <td>12,631,000</td>
+      </tr>
+      <tr>
+          <td>068</td>
+          <td>496,000</td>
+          <td>13,127,000</td>
+      </tr>
+      <tr>
+          <td>069</td>
+          <td>503,000</td>
+          <td>13,630,000</td>
+      </tr>
+      <tr>
+          <td>070</td>
+          <td>510,000</td>
+          <td>14,140,000</td>
+      </tr>
+      <tr>
+          <td>071</td>
+          <td>588,000</td>
+          <td>14,728,000</td>
+      </tr>
+      <tr>
+          <td>072</td>
+          <td>596,000</td>
+          <td>15,324,000</td>
+      </tr>
+      <tr>
+          <td>073</td>
+          <td>604,000</td>
+          <td>15,928,000</td>
+      </tr>
+      <tr>
+          <td>074</td>
+          <td>612,000</td>
+          <td>16,540,000</td>
+      </tr>
+      <tr>
+          <td>075</td>
+          <td>620,000</td>
+          <td>17,160,000</td>
+      </tr>
+      <tr>
+          <td>076</td>
+          <td>628,000</td>
+          <td>17,788,000</td>
+      </tr>
+      <tr>
+          <td>077</td>
+          <td>636,000</td>
+          <td>18,424,000</td>
+      </tr>
+      <tr>
+          <td>078</td>
+          <td>644,000</td>
+          <td>19,068,000</td>
+      </tr>
+      <tr>
+          <td>079</td>
+          <td>652,000</td>
+          <td>19,720,000</td>
+      </tr>
+      <tr>
+          <td>080</td>
+          <td>660,000</td>
+          <td>20,380,000</td>
+      </tr>
+      <tr>
+          <td>081</td>
+          <td>749,000</td>
+          <td>21,129,000</td>
+      </tr>
+      <tr>
+          <td>082</td>
+          <td>758,000</td>
+          <td>21,887,000</td>
+      </tr>
+      <tr>
+          <td>083</td>
+          <td>767,000</td>
+          <td>22,654,000</td>
+      </tr>
+      <tr>
+          <td>084</td>
+          <td>776,000</td>
+          <td>23,430,000</td>
+      </tr>
+      <tr>
+          <td>085</td>
+          <td>785,000</td>
+          <td>24,215,000</td>
+      </tr>
+      <tr>
+          <td>086</td>
+          <td>794,000</td>
+          <td>25,009,000</td>
+      </tr>
+      <tr>
+          <td>087</td>
+          <td>803,000</td>
+          <td>25,812,000</td>
+      </tr>
+      <tr>
+          <td>088</td>
+          <td>812,000</td>
+          <td>26,624,000</td>
+      </tr>
+      <tr>
+          <td>089</td>
+          <td>821,000</td>
+          <td>27,445,000</td>
+      </tr>
+      <tr>
+          <td>090</td>
+          <td>830,000</td>
+          <td>28,275,000</td>
+      </tr>
+      <tr>
+          <td>091</td>
+          <td>930,000</td>
+          <td>29,205,000</td>
+      </tr>
+      <tr>
+          <td>092</td>
+          <td>940,000</td>
+          <td>30,145,000</td>
+      </tr>
+      <tr>
+          <td>093</td>
+          <td>950,000</td>
+          <td>31,095,000</td>
+      </tr>
+      <tr>
+          <td>094</td>
+          <td>960,000</td>
+          <td>32,055,000</td>
+      </tr>
+      <tr>
+          <td>095</td>
+          <td>970,000</td>
+          <td>33,025,000</td>
+      </tr>
+      <tr>
+          <td>096</td>
+          <td>980,000</td>
+          <td>34,005,000</td>
+      </tr>
+      <tr>
+          <td>097</td>
+          <td>990,000</td>
+          <td>34,995,000</td>
+      </tr>
+      <tr>
+          <td>098</td>
+          <td>1,000,000</td>
+          <td>35,995,000</td>
+      </tr>
+      <tr>
+          <td>099</td>
+          <td>1,010,000</td>
+          <td>37,005,000</td>
+      </tr>
+      <tr>
+          <td>100</td>
+          <td>1,020,000</td>
+          <td>38,025,000</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="100---150">
+  100 - 150
+  <a class="anchor" href="#100---150">#</a>
+</h3>
+<table>
+  <thead>
+      <tr>
+          <th>Type</th>
+          <th>Amount</th>
+          <th>Percentage</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Per-level increase</td>
+          <td>1,000,000</td>
+          <td>98.04%</td>
+      </tr>
+      <tr>
+          <td>Total exp difference</td>
+          <td>86,480,000</td>
+          <td>327.43%</td>
+      </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+      <tr>
+          <th>Level</th>
+          <th>Exp in level</th>
+          <th>Total exp</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>101</td>
+          <td>1,520,000</td>
+          <td>39,545,000</td>
+      </tr>
+      <tr>
+          <td>102</td>
+          <td>1,520,000</td>
+          <td>41,065,000</td>
+      </tr>
+      <tr>
+          <td>103</td>
+          <td>1,520,000</td>
+          <td>42,585,000</td>
+      </tr>
+      <tr>
+          <td>104</td>
+          <td>1,520,000</td>
+          <td>44,105,000</td>
+      </tr>
+      <tr>
+          <td>105</td>
+          <td>1,520,000</td>
+          <td>45,625,000</td>
+      </tr>
+      <tr>
+          <td>106</td>
+          <td>1,520,000</td>
+          <td>47,145,000</td>
+      </tr>
+      <tr>
+          <td>107</td>
+          <td>1,520,000</td>
+          <td>48,665,000</td>
+      </tr>
+      <tr>
+          <td>108</td>
+          <td>1,520,000</td>
+          <td>50,185,000</td>
+      </tr>
+      <tr>
+          <td>109</td>
+          <td>1,520,000</td>
+          <td>51,705,000</td>
+      </tr>
+      <tr>
+          <td>110</td>
+          <td>1,520,000</td>
+          <td>53,225,000</td>
+      </tr>
+      <tr>
+          <td>111</td>
+          <td>1,520,000</td>
+          <td>54,745,000</td>
+      </tr>
+      <tr>
+          <td>112</td>
+          <td>1,520,000</td>
+          <td>56,265,000</td>
+      </tr>
+      <tr>
+          <td>113</td>
+          <td>1,520,000</td>
+          <td>57,785,000</td>
+      </tr>
+      <tr>
+          <td>114</td>
+          <td>1,520,000</td>
+          <td>59,305,000</td>
+      </tr>
+      <tr>
+          <td>115</td>
+          <td>1,520,000</td>
+          <td>60,825,000</td>
+      </tr>
+      <tr>
+          <td>116</td>
+          <td>1,520,000</td>
+          <td>62,345,000</td>
+      </tr>
+      <tr>
+          <td>117</td>
+          <td>1,520,000</td>
+          <td>63,865,000</td>
+      </tr>
+      <tr>
+          <td>118</td>
+          <td>1,520,000</td>
+          <td>65,385,000</td>
+      </tr>
+      <tr>
+          <td>119</td>
+          <td>1,520,000</td>
+          <td>66,905,000</td>
+      </tr>
+      <tr>
+          <td>120</td>
+          <td>1,520,000</td>
+          <td>68,425,000</td>
+      </tr>
+      <tr>
+          <td>121</td>
+          <td>1,520,000</td>
+          <td>69,945,000</td>
+      </tr>
+      <tr>
+          <td>122</td>
+          <td>1,520,000</td>
+          <td>71,465,000</td>
+      </tr>
+      <tr>
+          <td>123</td>
+          <td>1,520,000</td>
+          <td>72,985,000</td>
+      </tr>
+      <tr>
+          <td>124</td>
+          <td>1,520,000</td>
+          <td>74,505,000</td>
+      </tr>
+      <tr>
+          <td>125</td>
+          <td>1,520,000</td>
+          <td>76,025,000</td>
+      </tr>
+      <tr>
+          <td>126</td>
+          <td>2,020,000</td>
+          <td>78,045,000</td>
+      </tr>
+      <tr>
+          <td>127</td>
+          <td>2,020,000</td>
+          <td>80,065,000</td>
+      </tr>
+      <tr>
+          <td>128</td>
+          <td>2,020,000</td>
+          <td>82,085,000</td>
+      </tr>
+      <tr>
+          <td>129</td>
+          <td>2,020,000</td>
+          <td>84,105,000</td>
+      </tr>
+      <tr>
+          <td>130</td>
+          <td>2,020,000</td>
+          <td>86,125,000</td>
+      </tr>
+      <tr>
+          <td>131</td>
+          <td>2,020,000</td>
+          <td>88,145,000</td>
+      </tr>
+      <tr>
+          <td>132</td>
+          <td>2,020,000</td>
+          <td>90,165,000</td>
+      </tr>
+      <tr>
+          <td>133</td>
+          <td>2,020,000</td>
+          <td>92,185,000</td>
+      </tr>
+      <tr>
+          <td>134</td>
+          <td>2,020,000</td>
+          <td>94,205,000</td>
+      </tr>
+      <tr>
+          <td>135</td>
+          <td>2,020,000</td>
+          <td>96,225,000</td>
+      </tr>
+      <tr>
+          <td>136</td>
+          <td>2,020,000</td>
+          <td>98,245,000</td>
+      </tr>
+      <tr>
+          <td>137</td>
+          <td>2,020,000</td>
+          <td>100,265,000</td>
+      </tr>
+      <tr>
+          <td>138</td>
+          <td>2,020,000</td>
+          <td>102,285,000</td>
+      </tr>
+      <tr>
+          <td>139</td>
+          <td>2,020,000</td>
+          <td>104,305,000</td>
+      </tr>
+      <tr>
+          <td>140</td>
+          <td>2,020,000</td>
+          <td>106,325,000</td>
+      </tr>
+      <tr>
+          <td>141</td>
+          <td>2,020,000</td>
+          <td>108,345,000</td>
+      </tr>
+      <tr>
+          <td>142</td>
+          <td>2,020,000</td>
+          <td>110,365,000</td>
+      </tr>
+      <tr>
+          <td>143</td>
+          <td>2,020,000</td>
+          <td>112,385,000</td>
+      </tr>
+      <tr>
+          <td>144</td>
+          <td>2,020,000</td>
+          <td>114,405,000</td>
+      </tr>
+      <tr>
+          <td>145</td>
+          <td>2,020,000</td>
+          <td>116,425,000</td>
+      </tr>
+      <tr>
+          <td>146</td>
+          <td>2,020,000</td>
+          <td>118,445,000</td>
+      </tr>
+      <tr>
+          <td>147</td>
+          <td>2,020,000</td>
+          <td>120,465,000</td>
+      </tr>
+      <tr>
+          <td>148</td>
+          <td>2,020,000</td>
+          <td>122,485,000</td>
+      </tr>
+      <tr>
+          <td>149</td>
+          <td>2,020,000</td>
+          <td>124,505,000</td>
+      </tr>
+      <tr>
+          <td>150</td>
+          <td>2,020,000</td>
+          <td>126,525,000</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="150---200">
+  150 - 200
+  <a class="anchor" href="#150---200">#</a>
+</h3>
+<table>
+  <thead>
+      <tr>
+          <th>Type</th>
+          <th>Amount</th>
+          <th>Percentage</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Per-level increase</td>
+          <td>1,000,000</td>
+          <td>49.50%</td>
+      </tr>
+      <tr>
+          <td>Total exp difference</td>
+          <td>135,480,000</td>
+          <td>207.08%</td>
+      </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+      <tr>
+          <th>Level</th>
+          <th>Exp in level</th>
+          <th>Total exp</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>151</td>
+          <td>2,520,000</td>
+          <td>129,045,000</td>
+      </tr>
+      <tr>
+          <td>152</td>
+          <td>2,520,000</td>
+          <td>131,565,000</td>
+      </tr>
+      <tr>
+          <td>153</td>
+          <td>2,520,000</td>
+          <td>134,085,000</td>
+      </tr>
+      <tr>
+          <td>154</td>
+          <td>2,520,000</td>
+          <td>136,605,000</td>
+      </tr>
+      <tr>
+          <td>155</td>
+          <td>2,520,000</td>
+          <td>139,125,000</td>
+      </tr>
+      <tr>
+          <td>156</td>
+          <td>2,520,000</td>
+          <td>141,645,000</td>
+      </tr>
+      <tr>
+          <td>157</td>
+          <td>2,520,000</td>
+          <td>144,165,000</td>
+      </tr>
+      <tr>
+          <td>158</td>
+          <td>2,520,000</td>
+          <td>146,685,000</td>
+      </tr>
+      <tr>
+          <td>159</td>
+          <td>2,520,000</td>
+          <td>149,205,000</td>
+      </tr>
+      <tr>
+          <td>160</td>
+          <td>2,520,000</td>
+          <td>151,725,000</td>
+      </tr>
+      <tr>
+          <td>161</td>
+          <td>2,520,000</td>
+          <td>154,245,000</td>
+      </tr>
+      <tr>
+          <td>162</td>
+          <td>2,520,000</td>
+          <td>156,765,000</td>
+      </tr>
+      <tr>
+          <td>163</td>
+          <td>2,520,000</td>
+          <td>159,285,000</td>
+      </tr>
+      <tr>
+          <td>164</td>
+          <td>2,520,000</td>
+          <td>161,805,000</td>
+      </tr>
+      <tr>
+          <td>165</td>
+          <td>2,520,000</td>
+          <td>164,325,000</td>
+      </tr>
+      <tr>
+          <td>166</td>
+          <td>2,520,000</td>
+          <td>166,845,000</td>
+      </tr>
+      <tr>
+          <td>167</td>
+          <td>2,520,000</td>
+          <td>169,365,000</td>
+      </tr>
+      <tr>
+          <td>168</td>
+          <td>2,520,000</td>
+          <td>171,885,000</td>
+      </tr>
+      <tr>
+          <td>169</td>
+          <td>2,520,000</td>
+          <td>174,405,000</td>
+      </tr>
+      <tr>
+          <td>170</td>
+          <td>2,520,000</td>
+          <td>176,925,000</td>
+      </tr>
+      <tr>
+          <td>171</td>
+          <td>2,520,000</td>
+          <td>179,445,000</td>
+      </tr>
+      <tr>
+          <td>172</td>
+          <td>2,520,000</td>
+          <td>181,965,000</td>
+      </tr>
+      <tr>
+          <td>173</td>
+          <td>2,520,000</td>
+          <td>184,485,000</td>
+      </tr>
+      <tr>
+          <td>174</td>
+          <td>2,520,000</td>
+          <td>187,005,000</td>
+      </tr>
+      <tr>
+          <td>175</td>
+          <td>2,520,000</td>
+          <td>189,525,000</td>
+      </tr>
+      <tr>
+          <td>176</td>
+          <td>3,020,000</td>
+          <td>192,545,000</td>
+      </tr>
+      <tr>
+          <td>177</td>
+          <td>3,020,000</td>
+          <td>195,565,000</td>
+      </tr>
+      <tr>
+          <td>178</td>
+          <td>3,020,000</td>
+          <td>198,585,000</td>
+      </tr>
+      <tr>
+          <td>179</td>
+          <td>3,020,000</td>
+          <td>201,605,000</td>
+      </tr>
+      <tr>
+          <td>180</td>
+          <td>3,020,000</td>
+          <td>204,625,000</td>
+      </tr>
+      <tr>
+          <td>181</td>
+          <td>3,020,000</td>
+          <td>207,645,000</td>
+      </tr>
+      <tr>
+          <td>182</td>
+          <td>3,020,000</td>
+          <td>210,665,000</td>
+      </tr>
+      <tr>
+          <td>183</td>
+          <td>3,020,000</td>
+          <td>213,685,000</td>
+      </tr>
+      <tr>
+          <td>184</td>
+          <td>3,020,000</td>
+          <td>216,705,000</td>
+      </tr>
+      <tr>
+          <td>185</td>
+          <td>3,020,000</td>
+          <td>219,725,000</td>
+      </tr>
+      <tr>
+          <td>186</td>
+          <td>3,020,000</td>
+          <td>222,745,000</td>
+      </tr>
+      <tr>
+          <td>187</td>
+          <td>3,020,000</td>
+          <td>225,765,000</td>
+      </tr>
+      <tr>
+          <td>188</td>
+          <td>3,020,000</td>
+          <td>228,785,000</td>
+      </tr>
+      <tr>
+          <td>189</td>
+          <td>3,020,000</td>
+          <td>231,805,000</td>
+      </tr>
+      <tr>
+          <td>190</td>
+          <td>3,020,000</td>
+          <td>234,825,000</td>
+      </tr>
+      <tr>
+          <td>191</td>
+          <td>3,020,000</td>
+          <td>237,845,000</td>
+      </tr>
+      <tr>
+          <td>192</td>
+          <td>3,020,000</td>
+          <td>240,865,000</td>
+      </tr>
+      <tr>
+          <td>193</td>
+          <td>3,020,000</td>
+          <td>243,885,000</td>
+      </tr>
+      <tr>
+          <td>194</td>
+          <td>3,020,000</td>
+          <td>246,905,000</td>
+      </tr>
+      <tr>
+          <td>195</td>
+          <td>3,020,000</td>
+          <td>249,925,000</td>
+      </tr>
+      <tr>
+          <td>196</td>
+          <td>3,020,000</td>
+          <td>252,945,000</td>
+      </tr>
+      <tr>
+          <td>197</td>
+          <td>3,020,000</td>
+          <td>255,965,000</td>
+      </tr>
+      <tr>
+          <td>198</td>
+          <td>3,020,000</td>
+          <td>258,985,000</td>
+      </tr>
+      <tr>
+          <td>199</td>
+          <td>3,020,000</td>
+          <td>262,005,000</td>
+      </tr>
+      <tr>
+          <td>200</td>
+          <td>3,020,000</td>
+          <td>265,025,000</td>
+      </tr>
+  </tbody>
+</table>
+</article>
+ 
+      
+
+
+
+
+
+<div class="horizontal-separator"></div>
+
+
+  <div class="tags">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>tag-outline</title><path d="M21.41 11.58L12.41 2.58A2 2 0 0 0 11 2H4A2 2 0 0 0 2 4V11A2 2 0 0 0 2.59 12.42L11.59 21.42A2 2 0 0 0 13 22A2 2 0 0 0 14.41 21.41L21.41 14.41A2 2 0 0 0 22 13A2 2 0 0 0 21.41 11.58M13 20L4 11V4H11L20 13M6.5 5A1.5 1.5 0 1 1 5 6.5A1.5 1.5 0 0 1 6.5 5Z" /></svg>
+    <span>Tags:</span>
+    
+      <a href="/tags/rank">
+        rank
+      </a>
+    
+      <a href="/tags/xp">
+        xp
+      </a>
+    
+      <a href="/tags/cosmetic">
+        cosmetic
+      </a>
+    
+  </div>
+  <div class="categories">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>folder-open-outline</title><path d="M6.1,10L4,18V8H21A2,2 0 0,0 19,6H12L10,4H4A2,2 0 0,0 2,6V18A2,2 0 0,0 4,20H19C19.9,20 20.7,19.4 20.9,18.5L23.2,10H6.1M19,18H6L7.6,12H20.6L19,18Z" /></svg>
+    <span>Categories:</span>
+    
+      <a href="/categories/guide">
+        guide
+      </a>
+    
+  </div>
+
+
+
+      <footer class="book-footer">
+        
+  <div class="flex flex-wrap justify-between">
+
+
+  <div><a class="flex align-center" href="https://github.com/momentum-mod/docs/commit/6eaf75a4410f1321bea830199ef33b39babb19d3" title='Last modified by Tom Ashford | Feb 10, 2025' target="_blank" rel="noopener">
+      <img src="/svg/calendar.svg" class="book-icon" alt="" />
+      <span>Feb 10, 2025</span>
+    </a>
+  </div>
+
+
+
+  <div>
+    <a class="flex align-center" href="https://github.com/momentum-mod/docs/edit/master/content/docs/guide/ranking_cosmetic_xp.md" target="_blank" rel="noopener">
+      <img src="/svg/edit.svg" class="book-icon" alt="" />
+      <span>Edit this page</span>
+    </a>
+  </div>
+
+
+</div>
+
+
+
+  <script>(function(){function e(e){const t=window.getSelection(),n=document.createRange();n.selectNodeContents(e),t.removeAllRanges(),t.addRange(n)}document.querySelectorAll("pre code").forEach(t=>{t.addEventListener("click",function(){if(window.getSelection().toString())return;e(t.parentElement),navigator.clipboard&&navigator.clipboard.writeText(t.parentElement.textContent)})})})()</script>
+
+
+ 
+        
+      </footer>
+
+      
+  
+ 
+
+      <label for="menu-control" class="hidden book-menu-overlay"></label>
+    </div>
+
+    
+    <aside class="book-toc">
+      <div class="book-toc-content">
+        
+  
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#ranked-points-system">Ranked-Points System</a>
+          <ul>
+            <li><a href="#aside--motivation">Aside &ndash; Motivation</a></li>
+            <li><a href="#wrs-and-top10s-system">WRs and Top10s system</a></li>
+            <li><a href="#formula-system">Formula system</a></li>
+            <li><a href="#new-group-system">(New) Group System</a></li>
+            <li><a href="#group-points">Group Points</a></li>
+          </ul>
+        </li>
+        <li><a href="#cosmetic-xp">Cosmetic XP</a>
+          <ul>
+            <li><a href="#0---50">0 - 50</a></li>
+            <li><a href="#50---100">50 - 100</a></li>
+            <li><a href="#100---150">100 - 150</a></li>
+            <li><a href="#150---200">150 - 200</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+
+ 
+      </div>
+    </aside>
+    
+  </main>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

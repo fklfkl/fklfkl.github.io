@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Flashlight on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/flashlight/</link>
+    <description>Recent content in Flashlight on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/flashlight/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mom_ghost_online_flashlights_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_flashlights_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_flashlights_enable/</guid>
+      <description>&lt;p&gt;Toggles drawing other ghosts&amp;rsquo; flashlights.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_sounds</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_sounds/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_sounds/</guid>
+      <description>&lt;p&gt;Toggle other player&amp;rsquo;s flashlight sounds.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

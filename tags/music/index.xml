@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Music on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/music/</link>
+    <description>Recent content in Music on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/music/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>snd_volume_menumusic</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_menumusic/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_menumusic/</guid>
+      <description>&lt;p&gt;Set the volume for sounds with the &lt;code&gt;mainmenu&lt;/code&gt; substring.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>snd_volume_music</title>
+      <link>https://docs.momentum-mod.org/var/snd_volume_music/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/snd_volume_music/</guid>
+      <description>&lt;p&gt;Set the volume for sounds located in the &lt;code&gt;momentum/sound/music/&lt;/code&gt; directory.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

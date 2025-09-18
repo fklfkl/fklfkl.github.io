@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sticky Jump on Momentum Mod Documentation</title>
+    <link>https://docs.momentum-mod.org/tags/sticky-jump/</link>
+    <description>Recent content in Sticky Jump on Momentum Mod Documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://docs.momentum-mod.org/tags/sticky-jump/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://docs.momentum-mod.org/guide/gamemodes/sticky_jump/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/guide/gamemodes/sticky_jump/</guid>
+      <description>&lt;h2 id=&#34;what-is-sticky-jump&#34;&gt;&#xD;&#xA;  What is Sticky Jump?&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#what-is-sticky-jump&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Based on the Demoman class from Team Fortress 2, players shoot explosives that stick to surfaces and must be detonated manually, which players can then use to propel themselves around the map. Up to 3 of these arcing bombs can be used at once to go at extremely high speeds, or used in alternation to &amp;ldquo;pogo&amp;rdquo; on the floor, walls, or even in the air.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>func_nogrenades</title>
+      <link>https://docs.momentum-mod.org/entity/func_nogrenades/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/func_nogrenades/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Rockets, stickybombs, conc grenades, and other explosives will not detonate/explode inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;method-of-explosive-prevention-explosion_prevention_typechoices&#34;&gt;&#xD;&#xA;  Method of explosive prevention. (&lt;code&gt;explosion_prevention_type&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#method-of-explosive-prevention-explosion_prevention_typechoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;[Default] Fizzle explosives upon detonation.&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle only airborne (handheld concs included) explosives upon detonation.&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle upon landing instead of on attempted detonation.&lt;/td&gt;&#xA;          &lt;td&gt;2&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Fizzle explosive immediately upon it entering the trigger.&lt;/td&gt;&#xA;          &lt;td&gt;3&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;[Default] Fizzle explosives upon detonation. (0)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_ghost_online_sticky_alpha</title>
+      <link>https://docs.momentum-mod.org/var/mom_ghost_online_sticky_alpha/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_ghost_online_sticky_alpha/</guid>
+      <description>&lt;p&gt;Sets the ghost stickybomb alpha value.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_chargemeter_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_enable/</guid>
+      <description>&lt;p&gt;Toggles showing the chargemeter when the sticky launcher is actively equipped.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_chargemeter_units</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_units/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_chargemeter_units/</guid>
+      <description>&lt;p&gt;Toggles showing the chargemeter units. Off = &lt;code&gt;0&lt;/code&gt;, UPS (900-2400) = &lt;code&gt;1&lt;/code&gt;, Percentage (0% = 900UPS, 100% = 2400UPS) = &lt;code&gt;2&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_hud_sj_stickycount_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_hud_sj_stickycount_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_hud_sj_stickycount_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb counter.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_decals_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_decals_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_decals_enable/</guid>
+      <description>&lt;p&gt;Toggles creating decals of stickybomb explosion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_particle_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_particle_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_particle_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the particles for stickybomb explosion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_particle_trail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_particle_trail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_particle_trail_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb trail particle.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_charge_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_charge_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher charging sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_detonate_fail_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_fail_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_fail_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher detonate fail sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_detonate_success_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_success_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_detonate_success_enable/</guid>
+      <description>&lt;p&gt;Toggles the sticky launcher detonate success sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_explosion_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_explosion_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_explosion_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb explosion sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_shot_charged_threshold</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_shot_charged_threshold/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_shot_charged_threshold/</guid>
+      <description>&lt;p&gt;Controls the amount of time (in seconds) a stickybomb needs to be charged before playing a more powerful version of the sticky shot sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_sound_shot_enable</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_sound_shot_enable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_sound_shot_enable/</guid>
+      <description>&lt;p&gt;Toggles the stickybomb launcher firing sound.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mom_sj_stickybomb_drawdelay</title>
+      <link>https://docs.momentum-mod.org/var/mom_sj_stickybomb_drawdelay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/var/mom_sj_stickybomb_drawdelay/</guid>
+      <description>&lt;p&gt;Determines how long it takes for stickybombs to start being drawn after spawning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_bounce_stickybombs</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_bounce_stickybombs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_bounce_stickybombs/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Stickybombs bounce when hitting anything in this trigger&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_stick_explosive</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_stick_explosive/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_stick_explosive/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Conc grenades, stickybombs, and other explosives will stick to or inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;method-of-explosive-stick-stick_typechoices&#34;&gt;&#xD;&#xA;  Method of explosive stick. (&lt;code&gt;stick_type&amp;lt;choices&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#method-of-explosive-stick-stick_typechoices&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Choice&lt;/th&gt;&#xA;          &lt;th&gt;Value&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Stick on collision inside this area.&lt;/td&gt;&#xA;          &lt;td&gt;0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Stick on entering this area.&lt;/td&gt;&#xA;          &lt;td&gt;1&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;Stick on collision inside this area. (0)&lt;/code&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>trigger_stickybomb_limit</title>
+      <link>https://docs.momentum-mod.org/entity/trigger_stickybomb_limit/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://docs.momentum-mod.org/entity/trigger_stickybomb_limit/</guid>
+      <description>&lt;p&gt;&lt;code&gt;BRUSH&lt;/code&gt; Controls the maximum number of stickybombs the player is able to shoot or have present while inside this area.&lt;/p&gt;&#xA;&lt;h1 id=&#34;keyvalues&#34;&gt;&#xD;&#xA;  KeyValues&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#keyvalues&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h3 id=&#34;stickybomb-limit-stickybomb_limitinteger&#34;&gt;&#xD;&#xA;  Stickybomb Limit (&lt;code&gt;stickybomb_limit&amp;lt;integer&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#stickybomb-limit-stickybomb_limitinteger&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The maximum number of stickybombs the player is allowed to shoot and have present while in this trigger. Absolute min/max is 1 and 20. Defaults to 3 if set outside min/max bounds.&lt;/p&gt;&#xA;&lt;p&gt;Default: &lt;code&gt;3&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;persist-persistboolean&#34;&gt;&#xD;&#xA;  Persist (&lt;code&gt;persist&amp;lt;boolean&amp;gt;&lt;/code&gt;)&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#persist-persistboolean&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;Whether the set limit persists on exitting the trigger. Set to 0 to reset the players stickybomb count to default on exitting the trigger.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
